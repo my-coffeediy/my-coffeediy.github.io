@@ -1,77 +1,1223 @@
 {
-  "updated_at": "2026-12-18T18:19:46.145505+08:00",
-  "markets_updated_at": "2026-12-18T18:19:46.145505+08:00",
-  "top5": [],
+  "updated_at": "2026-12-19T01:35:39.455136+08:00",
+  "markets_updated_at": "2026-12-19T01:35:39.455136+08:00",
+  "top5": [
+    {
+      "title": "千岛群岛发生7.0级地震 我驻札幌总领馆提醒领区中国公民防范余震",
+      "summary": "央视网报道，千岛群岛发生7.0级地震 我驻札幌总领馆提醒领区中国公民防范余震。目前可确认的信息以相关部门和权威媒体后续发布为准。",
+      "category": "国内",
+      "source": "央视网",
+      "published_at": "2026-12-18T22:04:39+08:00",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5UWGJjNmtESnVrZmxEVFVuNWpsUE5Scl8xaUNrcnBJa1BQQ01ScGlmaTh6X0xNVFNDbS01LWN1MXpWM3hnY2tWZUgxeDdvckc1OXd0bktWc1hIaHR5MlR6ZGFtT0RPWDl3WE00ZGhNMGxqUl8tTlg0Yg?oc=5",
+      "image_url": "",
+      "quick_summary": "央视网这篇报道主要讲的是：千岛群岛发生7.0级地震 我驻札幌总领馆提醒领区中国公民防范余震。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+      "key_points": [
+        "核心事件：千岛群岛发生7.0级地震 我驻札幌总领馆提醒领区中国公民防范余震",
+        "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
+      ]
+    },
+    {
+      "title": "新华社快讯：千岛群岛发生7.0级地震",
+      "summary": "新华网报道，新华社快讯：千岛群岛发生7.0级地震。目前可确认的信息以相关部门和权威媒体后续发布为准。",
+      "category": "国内",
+      "source": "新华网",
+      "published_at": "2026-12-18T21:30:44+08:00",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yNERldHdRWldtWlB4czNyMzVrUkRjWGdQdzBzTXZmcVRXeVYzeDZEM0FDbUd0UE9lOG9RejFNeGx6U2Q5YW5Nenc1VUx4VzczRnNmeGI1ZVJ5bjRBY0xzdkU0eW83MEFpUHdaLWRVdXRhbHR2VXQ0Xzk1ZnZZSGc?oc=5",
+      "image_url": "",
+      "quick_summary": "新华网这篇报道主要讲的是：新华社快讯：千岛群岛发生7.0级地震。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+      "key_points": [
+        "核心事件：新华社快讯：千岛群岛发生7.0级地震",
+        "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
+      ]
+    },
+    {
+      "title": "俄外交部批评欧盟新一轮对俄制裁措施",
+      "summary": "新华网报道，俄外交部批评欧盟新一轮对俄制裁措施。俄罗斯外交部发言人扎哈罗娃18日在例行记者会上说，欧盟对俄实施的非法单边限制“不可接受”，俄方将对欧盟任何新的不友好行为作出“同等且及时”的回应。欧盟本月17日通过第22轮对俄制裁措施，进一步扩大对俄能源、金融和体育等领域的限制，并将对俄经济制裁延长至2029年。",
+      "category": "国际",
+      "source": "新华网",
+      "published_at": "2026-12-18T23:22:38+08:00",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zZDhFUGkyNWJSbC1hWUwtRERHd3BIbDRmYU5oZnhFb2U2bG9UR00xUy11d2cxc2FvcXZaTjByQW1IdnE3TzFDWHYycFhCdjBSclgycjBsS0RuY1VLOGR1YUFWSmRQMkl6Ul9ZWFVmWTZOMF8zSk1WUEpwQ19QVHM?oc=5",
+      "image_url": "",
+      "quick_summary": "新华网这篇报道主要讲的是：俄外交部批评欧盟新一轮对俄制裁措施。俄罗斯外交部发言人扎哈罗娃18日在例行记者会上说，欧盟对俄实施的非法单边限制“不可接受”，俄方将对欧盟任何新的不友好行为作出“同等且及时”的回应。欧盟本月17日通过第22轮对俄制裁措施，进一步扩大对俄能源、金融和体育等领域的限制，并将对俄经济制裁延长至2029年。",
+      "key_points": [
+        "核心事件：俄外交部批评欧盟新一轮对俄制裁措施",
+        "俄罗斯外交部发言人扎哈罗娃18日在例行记者会上说，欧盟对俄实施的非法单边限制“不可接受”，俄方将对欧盟任何新的不友好行为作出“同等且及时”的回应",
+        "欧盟本月17日通过第22轮对俄制裁措施，进一步扩大对俄能源、金融和体育等领域的限制，并将对俄经济制裁延长至2029年"
+      ]
+    },
+    {
+      "title": "中国青少年发展基金会拨付资金支援甘肃地震灾区",
+      "summary": "新华网报道，中国青少年发展基金会拨付资金支援甘肃地震灾区。新华社北京12月18日电（记者王明玉）记者18日从中国青少年发展基金会获悉，中国青基会向甘肃地震灾区拨付资金30万元，捐赠御寒物资1.2万余件；同时组织各地青基会广泛动员社会各界力量，向灾区捐赠资金138…据悉，甘肃白银市会宁县发生5.8级地震后，中国青基会在共青团…",
+      "category": "社会",
+      "source": "新华网",
+      "published_at": "2026-12-18T19:03:54+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ0w1RU9LajRVSkNPTEliV0d1ZVZUNktDQThHbXp4V3hUdlFLczJlcElVMzRHUVRtb21ENGVTM2lhVzBOTHA5RVllNmdJdTh5a1N4Ymh5bGNtcXdZTTFRT0xRT2ZRX085MlhjUWdFN21BMlYtWE9NWGVMeGhsTktpa1Vn?oc=5",
+      "image_url": "",
+      "quick_summary": "新华网这篇报道主要讲的是：中国青少年发展基金会拨付资金支援甘肃地震灾区。新华社北京12月18日电（记者王明玉）记者18日从中国青少年发展基金会获悉，中国青基会向甘肃地震灾区拨付资金30万元，捐赠御寒物资1.2万余件；同时组织各地青基会广泛动员社会各界力量，向灾区捐赠资金138…据悉，甘肃白银市会宁县发生5.8级地震后，中国青基会在共青团…",
+      "key_points": [
+        "核心事件：中国青少年发展基金会拨付资金支援甘肃地震灾区",
+        "新华社北京12月18日电（记者王明玉）记者18日从中国青少年发展基金会获悉，中国青基会向甘肃地震灾区拨付资金30万元，捐赠御寒物资1.2万余件",
+        "同时组织各地青基会广泛动员社会各界力量，向灾区捐赠资金138…据悉，甘肃白银市会宁县发生5.8级地震后，中国青基会在共青团…"
+      ]
+    },
+    {
+      "title": "日本核心CPI连续63个月上涨",
+      "summary": "新华网报道，日本核心CPI连续63个月上涨。日本总务省18日公布的数据显示，剔除生鲜食品后，日本11月核心消费价格指数（CPI）为103.7，同比上涨2.6%，为2025年11月以来的最高水平。至此，日本核心CPI已连续63个月同比上涨。",
+      "category": "财经",
+      "source": "新华网",
+      "published_at": "2026-12-18T15:01:15+08:00",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVXk2LVpzLUNEaTlSamxYTGlRNXRZQjZHcW9wM01KV2tFM0x1M0JGMm5oR0cwMmlNcU9KMmJHYS1TdDZvRWVZdlRYdVljN0twcGRjWUtab1FDY09NODIwYjdabE9YclNWZlk4WTJuaTZ3cUZfbjlUX2xrQXdSeC1fV1FuUks0Zw?oc=5",
+      "image_url": "http://www.bing.com/th?id=ONUT.ltCPuv4KO7CTjypG4-E3sw&pid=News",
+      "quick_summary": "新华网这篇报道主要讲的是：日本核心CPI连续63个月上涨。日本总务省18日公布的数据显示，剔除生鲜食品后，日本11月核心消费价格指数（CPI）为103.7，同比上涨2.6%，为2025年11月以来的最高水平。",
+      "key_points": [
+        "核心事件：日本核心CPI连续63个月上涨",
+        "日本总务省18日公布的数据显示，剔除生鲜食品后，日本11月核心消费价格指数（CPI）为103.7，同比上涨2.6%，为2025年11月以来的最高水平",
+        "后续可继续关注政策落地、市场价格反应、资金流向以及对居民和企业成本的影响。"
+      ]
+    }
+  ],
   "sections": {
-    "china": [],
-    "world": [],
-    "finance": [],
-    "tech": [],
-    "society": [],
-    "ai": []
+    "china": [
+      {
+        "category": "国内",
+        "title": "千岛群岛发生7.0级地震 我驻札幌总领馆提醒领区中国公民防范余震",
+        "summary": "",
+        "source": "央视网",
+        "published_at": "2026-12-18T22:04:39+08:00",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5UWGJjNmtESnVrZmxEVFVuNWpsUE5Scl8xaUNrcnBJa1BQQ01ScGlmaTh6X0xNVFNDbS01LWN1MXpWM3hnY2tWZUgxeDdvckc1OXd0bktWc1hIaHR5MlR6ZGFtT0RPWDl3WE00ZGhNMGxqUl8tTlg0Yg?oc=5",
+        "image_url": "",
+        "hot": true,
+        "verified": true,
+        "quick_summary": "央视网这篇报道主要讲的是：千岛群岛发生7.0级地震 我驻札幌总领馆提醒领区中国公民防范余震。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：千岛群岛发生7.0级地震 我驻札幌总领馆提醒领区中国公民防范余震",
+          "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
+        ]
+      },
+      {
+        "category": "国内",
+        "title": "新华社快讯：千岛群岛发生7.0级地震",
+        "summary": "",
+        "source": "新华网",
+        "published_at": "2026-12-18T21:30:44+08:00",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yNERldHdRWldtWlB4czNyMzVrUkRjWGdQdzBzTXZmcVRXeVYzeDZEM0FDbUd0UE9lOG9RejFNeGx6U2Q5YW5Nenc1VUx4VzczRnNmeGI1ZVJ5bjRBY0xzdkU0eW83MEFpUHdaLWRVdXRhbHR2VXQ0Xzk1ZnZZSGc?oc=5",
+        "image_url": "",
+        "hot": true,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：新华社快讯：千岛群岛发生7.0级地震。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：新华社快讯：千岛群岛发生7.0级地震",
+          "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
+        ]
+      },
+      {
+        "category": "国内",
+        "title": "日本央行年内第三次加息 利率达1995年以来最高",
+        "summary": "日本央行在18日举行的货币政策会议上决定，将政策利率从1.25%左右上调至1.5%左右。 此次加息为日本央行今年第三次加息，加息速度创1989年泡沫经济时期以来最快纪录，政策利率也达到31年来的最高水平。 日本央行认为，当前金融环境仍较为宽松，上调政策利率旨在抑制因原油价格上涨和日元贬值导致物…",
+        "source": "新华网",
+        "published_at": "2026-12-18T16:36:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CN3VvZkRTSl9FQWR0ZUlGc3hFTlNvOGNCV1RsN2VGUmlfUTl3VEFJMkczZEU3QW1oQW1NbHUyeHlicVpmdGpncHJ4M2JZQTlCWlVfNHBPbUdVbVI2ZEVTaUpsNWQxQXBhNTZEQm9LSTVqT2NaNmEw?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.l-kTShzt6is-_0N9NoY2pw&pid=News",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：日本央行年内第三次加息 利率达1995年以来最高。日本央行在18日举行的货币政策会议上决定，将政策利率从1.25%左右上调至1.5%左右。此次加息为日本央行今年第三次加息，加息速度创1989年泡沫经济时期以来最快纪录，政策利率也达到31年来的最高水平。日本央行认为，当前金融环境仍较为宽松，上调政策利率旨在抑制因原油价格上涨和日元贬值导致物…",
+        "key_points": [
+          "核心事件：日本央行年内第三次加息 利率达1995年以来最高",
+          "日本央行在18日举行的货币政策会议上决定，将政策利率从1.25%左右上调至1.5%左右",
+          "此次加息为日本央行今年第三次加息，加息速度创1989年泡沫经济时期以来最快纪录，政策利率也达到31年来的最高水平",
+          "日本央行认为，当前金融环境仍较为宽松，上调政策利率旨在抑制因原油价格上涨和日元贬值导致物…"
+        ]
+      },
+      {
+        "category": "国内",
+        "title": "中国青少年发展基金会拨付资金支援甘肃地震灾区",
+        "summary": "新华社北京12月18日电 记者18日从中国青少年发展基金会获悉，中国青基会向甘肃地震灾区拨付资金30万元，捐赠御寒物资1.2万余件；同时组织各地青基会广泛动员社会各界力量，向灾区捐赠资金138万元、救灾物资3.3万余件。 据悉，甘肃白银市会宁县发生5.8级地震后，中国青基会在共青团中央指导下，…",
+        "source": "新华网",
+        "published_at": "2026-12-18T19:03:52+08:00",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85QTF4ZkxZd3N0SDRtYjdfVXAyZUQ5cl9rMWVpa1V0clRBYmNLcVF0TndJeGd6OEVld18zUFl4Mi1CU1JYLWc1STFYbFE5bjFQMFlOenZabmJQS1g2OWItWVhrUU0tcHRZS0RrQXJkYkIwUVB1Smpv?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.D2WVk9flRmDSf1QUlqRYQA&pid=News",
+        "hot": true,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：中国青少年发展基金会拨付资金支援甘肃地震灾区。新华社北京12月18日电 记者18日从中国青少年发展基金会获悉，中国青基会向甘肃地震灾区拨付资金30万元，捐赠御寒物资1.2万余件；同时组织各地青基会广泛动员社会各界力量，向灾区捐赠资金138万元、救灾物资3.3万余件。据悉，甘肃白银市会宁县发生5.8级地震后，中国青基会在共青团中央指导下，…",
+        "key_points": [
+          "核心事件：中国青少年发展基金会拨付资金支援甘肃地震灾区",
+          "新华社北京12月18日电 记者18日从中国青少年发展基金会获悉，中国青基会向甘肃地震灾区拨付资金30万元，捐赠御寒物资1.2万余件",
+          "同时组织各地青基会广泛动员社会各界力量，向灾区捐赠资金138万元、救灾物资3.3万余件",
+          "据悉，甘肃白银市会宁县发生5.8级地震后，中国青基会在共青团中央指导下，…"
+        ]
+      },
+      {
+        "category": "国内",
+        "title": "印尼萨武海海域发生6.8级地震 无海啸风险",
+        "summary": "",
+        "source": "新华网",
+        "published_at": "2026-12-18T16:05:48+08:00",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TNnVrVnRDVFdqYUVqU2ROWmxqLWJzLTRvUDR4UnpxaFVyaXprWWVLRGJONE1YbTN0a3FsX1FUM3BZWGFSX3NSY2Exa19FRTBNV3I2ZlRLZWZsRTFqVlBlYlE1emhDZVhRR0Z6T2NJRUo1bkF5Ykw3aUJjM0NBdEk?oc=5",
+        "image_url": "",
+        "hot": true,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：印尼萨武海海域发生6.8级地震 无海啸风险。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：印尼萨武海海域发生6.8级地震 无海啸风险",
+          "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
+        ]
+      },
+      {
+        "category": "国内",
+        "title": "日本央行将政策利率上调至1.5%左右",
+        "summary": "",
+        "source": "央视网",
+        "published_at": "2026-12-18T10:59:05+08:00",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uaEtxVzFkelBEYnhWMWlDTlh0UG5aR3hvWTg5aVdWZmszZU90elhNX25CWUU4V3RSNEd5aFlLOTF3V2lNUTM1TjVnWEhiSUZDV096TzFoVm51SGpYaDVpN2NPcWIzTlBEaWlDSmVQaHNCclRCb25qRg?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "央视网这篇报道主要讲的是：日本央行将政策利率上调至1.5%左右。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：日本央行将政策利率上调至1.5%左右",
+          "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
+        ]
+      },
+      {
+        "category": "国内",
+        "title": "印度东部煤矿爆炸事故遇难人数升至42人",
+        "summary": "每经AI快讯，12月18日消息，印度东部西孟加拉邦13日晚发生的煤矿爆炸事故遇难人数升至42人。（新华社） 每日经济新闻 ...",
+        "source": "新华网",
+        "published_at": "2026-12-18T16:21:53+08:00",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JMkN4dGNEekM3QzR5T01RZ1NjYmNlQXF5NHo3d05SVzBzZU9BbXZvc2stdjBMT195ekFpLVdETlJoUXRxczZwNmdrdFRlT1lIVm1pd1VHdElscmJkUWJPQU9FbXhyWk5OOEVSa3ZwMWFvN1V5M3gtd3JhMkFmZkU?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.40tHvP8Fg15ARd7mUz5MlQ&pid=News",
+        "hot": true,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：印度东部煤矿爆炸事故遇难人数升至42人。每经AI快讯，12月18日消息，印度东部西孟加拉邦13日晚发生的煤矿爆炸事故遇难人数升至42人。（新华社） 每日经济新闻 ...。",
+        "key_points": [
+          "核心事件：印度东部煤矿爆炸事故遇难人数升至42人",
+          "每经AI快讯，12月18日消息，印度东部西孟加拉邦13日晚发生的煤矿爆炸事故遇难人数升至42人",
+          "（新华社） 每日经济新闻 ..."
+        ]
+      },
+      {
+        "category": "国内",
+        "title": "阿里木大叔从新疆来啦 会宁地震安置点的群众 吃到热乎乎的新疆手抓饭了！",
+        "summary": "",
+        "source": "中国新闻网",
+        "published_at": "2026-12-18T22:14:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMUThmWDhjRFJyMEdJYVFKN2t1aS1FbElFcU5vYnFBVHg1QnFraTJ5eXMxalM2aTA3bXVkMndjaHV1eklnVHZSaTU2TVpUT2hfZTRFdmtWNk5rdWJJaGpuX2tja3J6UGRSbmpCeEpHbTZ3WWlKUHc?oc=5",
+        "image_url": "",
+        "hot": true,
+        "verified": true,
+        "quick_summary": "中国新闻网这篇报道主要讲的是：阿里木大叔从新疆来啦 会宁地震安置点的群众 吃到热乎乎的新疆手抓饭了！。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：阿里木大叔从新疆来啦 会宁地震安置点的群众 吃到热乎乎的新疆手抓饭了！",
+          "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
+        ]
+      },
+      {
+        "category": "国内",
+        "title": "中央军委主席习近平签署命令 发布《中外联合军事训练条例》",
+        "summary": "",
+        "source": "国务院港澳事务办公室",
+        "published_at": "2026-12-18T18:31:35+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OanNaOU1KcUMtVV9ER1k0TEc4NkJ5R0NKeUI2QW9XZnJMZmpmU3pZOF9tWTIxSldkMlFlZThxSllBX1hUejVROTJ6UDFCMkx3a3FWaWJpQTBDYWFoM01MMWlFeXpVeVhzSDBUMzhhOV9WdXNjT3p5b053?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "国务院港澳事务办公室这篇报道主要讲的是：中央军委主席习近平签署命令 发布《中外联合军事训练条例》。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：中央军委主席习近平签署命令 发布《中外联合军事训练条例》",
+          "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
+        ]
+      },
+      {
+        "category": "国内",
+        "title": "加纳东部省发生交通事故致18人死亡",
+        "summary": "",
+        "source": "新华网",
+        "published_at": "2026-12-18T04:47:09+08:00",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5seF9HNnlYNmdfY0dxVFRObEdkbmVfOFBSeHJIZHAtN2RxdkJkOFBxWE91NVFiYXkyazk1SmFuRjZCSUpxVVp3SXhhMnN4aUNQOF9NSVBHWW5IUW9IamhrWEhvTFdYMi1iejFPY2p5NkllSWc2dnZKcjZPc0R3RlU?oc=5",
+        "image_url": "",
+        "hot": true,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：加纳东部省发生交通事故致18人死亡。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：加纳东部省发生交通事故致18人死亡",
+          "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
+        ]
+      },
+      {
+        "category": "国内",
+        "title": "省委常委会召开会议认真学习贯彻习近平总书记对甘肃白银市会宁县5.8级地震作出的重要指示精神研究做好我省安全生产和防灾减灾救灾工作部署防范应对低温冰冻灾害黄坤明主持会议",
+        "summary": "",
+        "source": "南粤清风网",
+        "published_at": "2026-12-18T17:03:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtMGJ2bnBsMVNEWjQ0NzNwcTFjOXk0YjNlOHdaWFJaN29SdXpaaW5obXRpV0E5aW0tNWRqTV9DVTlPeVduRjU5R2xENlNCNGxnZ0h5WXp4SlRwS0tDQ0ZTSExSNkhseUlF?oc=5",
+        "image_url": "",
+        "hot": true,
+        "verified": false,
+        "quick_summary": "南粤清风网这篇报道主要讲的是：省委常委会召开会议认真学习贯彻习近平总书记对甘肃白银市会宁县5.8级地震作出的重要指示精神研究做好我省安全生产和防灾减灾救灾工作部署防范应对低温冰冻灾害黄坤明主持会议。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：省委常委会召开会议认真学习贯彻习近平总书记对甘肃白银市会宁县5.8级地震作出的重要指示精神研究做好我省安全生产和防灾减灾救灾工作部署防范应对低温冰冻灾害黄坤明主持会议",
+          "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
+        ]
+      },
+      {
+        "category": "国内",
+        "title": "国务院任免国家工作人员",
+        "summary": "",
+        "source": "新华网",
+        "published_at": "2026-12-18T18:28:18+08:00",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TeE8yQktiMy1OTWlUamZ5Rm10X1VmeW9SeklWUVJwR3hpSHRVMzl1dENTemF2WUJRR3hGa2tNLXg0SS15V09ORkhqZ002ZlpUcmU2b1gzY2VURDBrQVpobVc2Z3NKWlc5LWJ0VkM5NEsweEV6RXQ4?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：国务院任免国家工作人员。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：国务院任免国家工作人员",
+          "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
+        ]
+      },
+      {
+        "category": "国内",
+        "title": "驰援甘肃地震灾区物资在漳州装车发运",
+        "summary": "",
+        "source": "中新网福建",
+        "published_at": "2026-12-18T11:37:03+08:00",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUZENnQ3c0czF3QlAtQjAzZnpsdHBYV2d5eWJvdGZ3RnF1dkdfTHh3Z2ZwZFpzQ2NIYXVVRXlBOUVkaEhxM1FfaTNyTXJOT2NqVkUyYVlsbUxHWWpheVpKSlNWNHFrMVg0S0lBMHFEaXJhQQ?oc=5",
+        "image_url": "",
+        "hot": true,
+        "verified": true,
+        "quick_summary": "中新网福建这篇报道主要讲的是：驰援甘肃地震灾区物资在漳州装车发运。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：驰援甘肃地震灾区物资在漳州装车发运",
+          "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
+        ]
+      },
+      {
+        "category": "国内",
+        "title": "会宁5.8级地震：县道333线恢复双向通行 道路保畅持续开展",
+        "summary": "",
+        "source": "中国新闻网",
+        "published_at": "2026-12-18T09:53:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xd0FzTjdzRmg4bkRJLUJHS2l4eUlQVEUwMWwzd3J1RFJTRklqR3p4SzJlVFhhU25fQkYwb01oZVpBQmMxbDQ0NXJlcHVDS1ZDQXg0S0tHMngyekRXYVNqU1RSb2JFUzlMQ1QyWG5jWDFqUQ?oc=5",
+        "image_url": "",
+        "hot": true,
+        "verified": true,
+        "quick_summary": "中国新闻网这篇报道主要讲的是：会宁5.8级地震：县道333线恢复双向通行 道路保畅持续开展。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：会宁5.8级地震：县道333线恢复双向通行 道路保畅持续开展",
+          "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
+        ]
+      }
+    ],
+    "world": [
+      {
+        "category": "国际",
+        "title": "俄外交部批评欧盟新一轮对俄制裁措施",
+        "summary": "俄罗斯外交部发言人扎哈罗娃18日在例行记者会上说，欧盟对俄实施的非法单边限制“不可接受”，俄方将对欧盟任何新的不友好行为作出“同等且及时”的回应。 欧盟本月17日通过第22轮对俄制裁措施，进一步扩大对俄能源、金融和体育等领域的限制，并将对俄经济制裁延长至2029年。（央视新闻） ...",
+        "source": "新华网",
+        "published_at": "2026-12-18T23:22:38+08:00",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zZDhFUGkyNWJSbC1hWUwtRERHd3BIbDRmYU5oZnhFb2U2bG9UR00xUy11d2cxc2FvcXZaTjByQW1IdnE3TzFDWHYycFhCdjBSclgycjBsS0RuY1VLOGR1YUFWSmRQMkl6Ul9ZWFVmWTZOMF8zSk1WUEpwQ19QVHM?oc=5",
+        "image_url": "",
+        "hot": true,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：俄外交部批评欧盟新一轮对俄制裁措施。俄罗斯外交部发言人扎哈罗娃18日在例行记者会上说，欧盟对俄实施的非法单边限制“不可接受”，俄方将对欧盟任何新的不友好行为作出“同等且及时”的回应。欧盟本月17日通过第22轮对俄制裁措施，进一步扩大对俄能源、金融和体育等领域的限制，并将对俄经济制裁延长至2029年。",
+        "key_points": [
+          "核心事件：俄外交部批评欧盟新一轮对俄制裁措施",
+          "俄罗斯外交部发言人扎哈罗娃18日在例行记者会上说，欧盟对俄实施的非法单边限制“不可接受”，俄方将对欧盟任何新的不友好行为作出“同等且及时”的回应",
+          "欧盟本月17日通过第22轮对俄制裁措施，进一步扩大对俄能源、金融和体育等领域的限制，并将对俄经济制裁延长至2029年"
+        ]
+      },
+      {
+        "category": "国际",
+        "title": "千岛群岛发生7.0级地震，我驻札幌总领馆提醒领区中国公民，特别是北海道、岩手县中国公民，高度警惕余震发生及次生灾害",
+        "summary": "",
+        "source": "ThePaper.cn",
+        "published_at": "2026-12-18T22:33:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LUHdxdVA0bEU0S0VOaUN6T1hnaGR0cHg4R2pqUXZjdFltZk12dy1GSzJFXzg1T0o3NVNjWnlnTDVJbW5nSzhIcmgxeGJWekx2YTFZdFNJUWMzZElSNy0tSQ?oc=5",
+        "image_url": "",
+        "hot": true,
+        "verified": true,
+        "quick_summary": "ThePaper.cn这篇报道主要讲的是：千岛群岛发生7.0级地震，我驻札幌总领馆提醒领区中国公民，特别是北海道、岩手县中国公民，高度警惕余震发生及次生灾害。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：千岛群岛发生7.0级地震，我驻札幌总领馆提醒领区中国公民，特别是北海道、岩手县中国公民，高度警惕余震发生及次生灾害",
+          "后续可继续关注各方官方表态、局势是否升级，以及对能源、贸易和全球市场的外溢影响。"
+        ]
+      },
+      {
+        "category": "国际",
+        "title": "塞尔维亚军工厂爆炸事故死亡人数升至16人",
+        "summary": "新华社贝尔格莱德12月18日电（记者石中玉 金丹依）塞尔维亚内务部18日发表声明表示，塞首都贝尔格莱德附近巴里奇地区军工厂爆炸事故死亡人数已升至16人。 塞内务部说，遇难者包括一名消防救援人员和15名民众。塞内务部应急管理部门累计投入979名人员参与救援，事故现场明火已于16日扑灭。 目前，事…",
+        "source": "新华网客户端",
+        "published_at": "2026-12-19T01:03:03+08:00",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPXzF4bXdsUDdGUUN1VDRDcU9JQU0xVXhLNkI1Tm1zbnVJb1RTMkhFeXB5QVZ1UHNxN0JsX01HbkRZREhESE8wWkZTWEQySThpSU5CMVJiZndUT200MG5qNzNCc3ZXcFRUTExsYWRMdzE0RVVod0R5dF9zU1BTR0JVaHR3M0dVZG0xbHU0WGZUZGJ4QjVNaHZHREFB?oc=5",
+        "image_url": "",
+        "hot": true,
+        "verified": true,
+        "quick_summary": "新华网客户端这篇报道主要讲的是：塞尔维亚军工厂爆炸事故死亡人数升至16人。新华社贝尔格莱德12月18日电（记者石中玉 金丹依）塞尔维亚内务部18日发表声明表示，塞首都贝尔格莱德附近巴里奇地区军工厂爆炸事故死亡人数已升至16人。塞内务部说，遇难者包括一名消防救援人员和15名民众。塞内务部应急管理部门累计投入979名人员参与救援，事故现场明火已于16日扑灭。",
+        "key_points": [
+          "核心事件：塞尔维亚军工厂爆炸事故死亡人数升至16人",
+          "新华社贝尔格莱德12月18日电（记者石中玉 金丹依）塞尔维亚内务部18日发表声明表示，塞首都贝尔格莱德附近巴里奇地区军工厂爆炸事故死亡人数已升至16人",
+          "塞内务部说，遇难者包括一名消防救援人员和15名民众",
+          "塞内务部应急管理部门累计投入979名人员参与救援，事故现场明火已于16日扑灭"
+        ]
+      },
+      {
+        "category": "国际",
+        "title": "哈萨克斯坦应对原核试验场遗留问题获联大决议支持",
+        "summary": "中新社 阿斯塔纳12月18日电 (记者 单璐)哈萨克斯坦外交部18日发布消息称，联合国大会于当地时间17日通过了关于该国塞米巴拉金斯克地区恢复与发展问题的决议。这是自1997年联大在哈方倡议下通过首项相关决议以来，第12次就该地区通过决议。",
+        "source": "中国新闻网",
+        "published_at": "2026-12-18T23:33:16+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vXzlhQjBaUjdCV3ptelMwZmxYV0pTNW1TempfVTkxRlhkdWxhTGg1V09yb0g4dkthWEdUOGl4c3dlNlAtMW9mVGF5UEwwZkdUdGYxSG9FN1EyVldZOHRibnFGbjlvcERn?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "中国新闻网这篇报道主要讲的是：哈萨克斯坦应对原核试验场遗留问题获联大决议支持。中新社 阿斯塔纳12月18日电 (记者 单璐)哈萨克斯坦外交部18日发布消息称，联合国大会于当地时间17日通过了关于该国塞米巴拉金斯克地区恢复与发展问题的决议。这是自1997年联大在哈方倡议下通过首项相关决议以来，第12次就该地区通过决议。",
+        "key_points": [
+          "核心事件：哈萨克斯坦应对原核试验场遗留问题获联大决议支持",
+          "中新社 阿斯塔纳12月18日电 (记者 单璐)哈萨克斯坦外交部18日发布消息称，联合国大会于当地时间17日通过了关于该国塞米巴拉金斯克地区恢复与发展问题的决议",
+          "这是自1997年联大在哈方倡议下通过首项相关决议以来，第12次就该地区通过决议"
+        ]
+      },
+      {
+        "category": "国际",
+        "title": "伊外长称伊朗不会向美经济压力屈服：“只有当美国承认其失败时，这场战争才会结束”",
+        "summary": "",
+        "source": "ThePaper.cn",
+        "published_at": "2026-12-18T19:53:22+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54VmtWdVlvZVhJbUEyTVltdVVuNFlqbVpxdThBZ2RCV0c3RXM0OWkzaW83YkFrRklXQWdZcVQzRGtFanJINjdWai0zM1R5blI3SW1IcDVVQUdVWHNxMFBySA?oc=5",
+        "image_url": "",
+        "hot": true,
+        "verified": true,
+        "quick_summary": "ThePaper.cn这篇报道主要讲的是：伊外长称伊朗不会向美经济压力屈服：“只有当美国承认其失败时，这场战争才会结束”。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：伊外长称伊朗不会向美经济压力屈服：“只有当美国承认其失败时，这场战争才会结束”",
+          "后续可继续关注各方官方表态、局势是否升级，以及对能源、贸易和全球市场的外溢影响。"
+        ]
+      },
+      {
+        "category": "国际",
+        "title": "高盛警告：多重因素推高海运成本 中东冲突未解决前难回落",
+        "summary": "财联社12月18日讯（编辑周子意）华尔街投行高盛周五（12月18日）发布的一则报告写道，由于阿曼湾船对船（STS）转运需求增加、伊朗油轮船队持续遭封锁、以及穿越霍尔木兹海峡的船只仍面临风险，在多重因素作用下，高昂的海运成本可能会持续到中东冲突结束才能得到解决。 此前，受霍尔木兹海峡航运受阻影响…",
+        "source": "财联社",
+        "published_at": "2026-12-18T15:44:30+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKWVJfWFFkNVc5MEdkWTFLOE5BcUtwb0F5cVlLSXlfWjBzV1ZQdTF4bzVUZUpNS1N5QmJMWkhlWGIxenRGZVFYQw?oc=5",
+        "image_url": "",
+        "hot": true,
+        "verified": true,
+        "quick_summary": "财联社这篇报道主要讲的是：高盛警告：多重因素推高海运成本 中东冲突未解决前难回落。财联社12月18日讯（编辑 周子意） 华尔街投行 高盛周五（12月18日）发布的一则报告写道，由于 阿曼湾 船对船（STS） 转运需求增加、 伊朗油轮船队 持续遭封锁、以及穿越 霍尔木兹海峡 的船只仍面临风险，在多重因素作用下，高昂的海运成本可能会持续到中东冲突结束才能得到解决。此前，受霍尔木兹海峡航运受阻影响，波斯湾至亚洲航线的 VLCC 运价在10月一度升至约每桶37美元，较去年同期约每桶2美元的水平大幅跳升，随后虽自高位回落，但仍显著高于战前常态。荷兰国际集团（ING） 策略师近期也指出，针对商船的袭击范围已从霍尔木兹海峡延伸至阿联酋 富查伊拉 和阿曼 苏哈尔 附近的船对船转运枢纽，导致部分油轮推迟靠泊或在近海滞留，进一步拉长航程时间并抬高运营成本。根据 联合海事信息中心（JMIC） 12月上旬的评估，霍尔木兹海峡的航运威胁等级仍处于“严重”级别， 阿曼湾 则维持在“较高”级别。展望2027年运费走势，高盛预计，随着全球油轮船队逐渐适应中东地区的干扰，以及新船投入运营， 油轮运价 将在2027年趋于缓和，但仍会高于其历史平均水平，尤其是在今年上半年。",
+        "key_points": [
+          "核心事件：高盛警告：多重因素推高海运成本 中东冲突未解决前难回落",
+          "财联社12月18日讯（编辑 周子意） 华尔街投行 高盛周五（12月18日）发布的一则报告写道，由于 阿曼湾 船对船（STS） 转运需求增加、 伊朗油轮船队 持续遭封锁、以及穿越 霍尔木兹海峡 的船只仍面临风险，在多重因…",
+          "此前，受霍尔木兹海峡航运受阻影响，波斯湾至亚洲航线的 VLCC 运价在10月一度升至约每桶37美元，较去年同期约每桶2美元的水平大幅跳升，随后虽自高位回落，但仍显著高于战前常态",
+          "荷兰国际集团（ING） 策略师近期也指出，针对商船的袭击范围已从霍尔木兹海峡延伸至阿联酋 富查伊拉 和阿曼 苏哈尔 附近的船对船转运枢纽，导致部分油轮推迟靠泊或在近海滞留，进一步拉长航程时间并抬高运营成本",
+          "根据 联合海事信息中心（JMIC） 12月上旬的评估，霍尔木兹海峡的航运威胁等级仍处于“严重”级别， 阿曼湾 则维持在“较高”级别"
+        ]
+      },
+      {
+        "category": "国际",
+        "title": "以军袭击致4名联合国维和人员死亡，俄外交部：强烈谴责",
+        "summary": "",
+        "source": "凤凰网",
+        "published_at": "2026-12-18T21:20:20+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TMlZaNDBzVDNjdFpSR3BXNWNXSDNYdlNDaUNraGpLT2h5VTVQSVBVa2xSZFVqY3UzR01LVEJSanhnNjNndkxCMkhSNkc?oc=5",
+        "image_url": "",
+        "hot": true,
+        "verified": false,
+        "quick_summary": "凤凰网这篇报道主要讲的是：以军袭击致4名联合国维和人员死亡，俄外交部：强烈谴责。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：以军袭击致4名联合国维和人员死亡，俄外交部：强烈谴责",
+          "后续可继续关注各方官方表态、局势是否升级，以及对能源、贸易和全球市场的外溢影响。"
+        ]
+      },
+      {
+        "category": "国际",
+        "title": "因遇袭交通中断的克里米亚大桥部分恢复通行",
+        "summary": "新华社莫斯科12月18日电 据俄罗斯交通部和克里米亚地区官员18日发布的消息，当天早先因遇袭而交通中断的克里米亚大桥，经综合检查后，已允许滞留在大桥两头的火车上桥通行。但因调度问题，暂无后续通行计划。",
+        "source": "新华网客户端",
+        "published_at": "2026-12-18T23:48:01+08:00",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWEJ6dTBmb3NhdEtNTjRBeUFmYUxFWHd4Q1FlakJXQ3ZWeVkwQ0QzeElGVFZOdVJVd3NMclF5WlRNXzNyS2w5N29uRXNLZWJaS0NTcHBQNmE0dFF0aFN2ZmM4cUZvTjgzUmFzVkV3QWlYX2hrcTBvb1Y5VTFsWWlMMG8xMWlpczVtV2lLSUw3bVZSUF9pZEp3MWJR?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网客户端这篇报道主要讲的是：因遇袭交通中断的克里米亚大桥部分恢复通行。新华社莫斯科12月18日电 据俄罗斯交通部和克里米亚地区官员18日发布的消息，当天早先因遇袭而交通中断的克里米亚大桥，经综合检查后，已允许滞留在大桥两头的火车上桥通行。但因调度问题，暂无后续通行计划。",
+        "key_points": [
+          "核心事件：因遇袭交通中断的克里米亚大桥部分恢复通行",
+          "新华社莫斯科12月18日电 据俄罗斯交通部和克里米亚地区官员18日发布的消息，当天早先因遇袭而交通中断的克里米亚大桥，经综合检查后，已允许滞留在大桥两头的火车上桥通行",
+          "但因调度问题，暂无后续通行计划"
+        ]
+      },
+      {
+        "category": "国际",
+        "title": "爱泼斯坦案否决被推翻、卢特尼克质询 特朗普将面临的严峻挑战",
+        "summary": "",
+        "source": "BBC",
+        "published_at": "2026-12-18T17:58:44+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yQy1jN21LWmVXUDZ5SE9KRU9zV21CRHFDeXFsZFA1b0NhbmVwZTRPRUtCODZCZzNyX1piamM3NmkxRG9nQjhzc2R0Q1dFc0xURTdnNm1XanAtbkpKaXJGU2FuTVJkU2_SAWxBVV95cUxNMV94bkJPOGNITm50X3d3NWRKTm9Wa2NkOThSNDFZdF9ObFF2TmVqTFNtSnhjMFpnTlNtTXo5RG5JQnFrZzRnd3l2anNma1V6Ul8xdVZhNTBZcUh1QkFmMkpRb0cxMk12bXU0Uzk?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "BBC这篇报道主要讲的是：爱泼斯坦案否决被推翻、卢特尼克质询 特朗普将面临的严峻挑战。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：爱泼斯坦案否决被推翻、卢特尼克质询 特朗普将面临的严峻挑战",
+          "后续可继续关注各方官方表态、局势是否升级，以及对能源、贸易和全球市场的外溢影响。"
+        ]
+      }
+    ],
+    "finance": [
+      {
+        "category": "财经",
+        "title": "中国蓝观察丨“超级央行周”英欧日密集议息 人民币和A股走势受关注",
+        "summary": "",
+        "source": "新蓝网",
+        "published_at": "2026-12-18T16:57:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sX3lZNUNjdVRRQkNXcmx6OE5veTNHRGxmVlVuMU1lcUc4dlNQN29VQnRIMld2WlMwSzRYWk1TMnZIR2djTHhKVHp4eWhnbDA?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": false,
+        "quick_summary": "新蓝网这篇报道主要讲的是：中国蓝观察丨“超级央行周”英欧日密集议息 人民币和A股走势受关注。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：中国蓝观察丨“超级央行周”英欧日密集议息 人民币和A股走势受关注",
+          "后续可继续关注政策落地、市场价格反应、资金流向以及对居民和企业成本的影响。"
+        ]
+      },
+      {
+        "category": "财经",
+        "title": "日本核心CPI连续63个月上涨",
+        "summary": "日本总务省18日公布的数据显示，剔除生鲜食品后，日本11月核心消费价格指数（CPI）为103.7，同比上涨2.6%，为2025年11月以来的最高水平。至此，日本核心CPI已连续63个月同比上涨。 数据显示，能源价格上涨仍是推动物价上行的重要因素，11月能源价格同比上涨7.7%。其中，随着政府补…",
+        "source": "新华网",
+        "published_at": "2026-12-18T15:01:15+08:00",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVXk2LVpzLUNEaTlSamxYTGlRNXRZQjZHcW9wM01KV2tFM0x1M0JGMm5oR0cwMmlNcU9KMmJHYS1TdDZvRWVZdlRYdVljN0twcGRjWUtab1FDY09NODIwYjdabE9YclNWZlk4WTJuaTZ3cUZfbjlUX2xrQXdSeC1fV1FuUks0Zw?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.ltCPuv4KO7CTjypG4-E3sw&pid=News",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：日本核心CPI连续63个月上涨。日本总务省18日公布的数据显示，剔除生鲜食品后，日本11月核心消费价格指数（CPI）为103.7，同比上涨2.6%，为2025年11月以来的最高水平。数据显示，能源价格上涨仍是推动物价上行的重要因素，11月能源价格同比上涨7.7%。",
+        "key_points": [
+          "核心事件：日本核心CPI连续63个月上涨",
+          "日本总务省18日公布的数据显示，剔除生鲜食品后，日本11月核心消费价格指数（CPI）为103.7，同比上涨2.6%，为2025年11月以来的最高水平",
+          "数据显示，能源价格上涨仍是推动物价上行的重要因素，11月能源价格同比上涨7.7%"
+        ]
+      },
+      {
+        "category": "财经",
+        "title": "瓦楞原纸期货及期权在上海挂牌上市",
+        "summary": "12月18日，瓦楞原纸期货及期权在上海期货交易所（以下简称上期所）正式挂牌交易。瓦楞原纸期货于9时挂牌，瓦楞原纸期权于21时挂牌。上期所理事长田向阳表示，在品种上市的新起点，上期所将持续深化产融协同，把市场培育、交割服务、风险防控等工作做深做实，更好服务新型工业化和新质生产力发展。",
+        "source": "新华网",
+        "published_at": "2026-12-19T01:10:15+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeG5zR21TcWNPbEE0b29keVM0enBxdFB4WjktWG9wMVJRYmk0LXl0OVMzbzBxUE4xekJSaTBqb1J5dlFqaFZTbUZfelBscUFzdDlRamJSN3hKS1owT2Y0UU5rUTBoRnhmbnQyWXBlR29pbE1kYUUzXzZhaFJaM3FBVVpFLXBnVWdP?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.CfdAPCfnKE6e2EfCBN2rmg&pid=News",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：瓦楞原纸期货及期权在上海挂牌上市。12月18日，瓦楞原纸期货及期权在上海期货交易所（以下简称上期所）正式挂牌交易。瓦楞原纸期货于9时挂牌，瓦楞原纸期权于21时挂牌。上期所理事长田向阳表示，在品种上市的新起点，上期所将持续深化产融协同，把市场培育、交割服务、风险防控等工作做深做实，更好服务新型工业化和新质生产力发展。",
+        "key_points": [
+          "核心事件：瓦楞原纸期货及期权在上海挂牌上市",
+          "12月18日，瓦楞原纸期货及期权在上海期货交易所（以下简称上期所）正式挂牌交易",
+          "瓦楞原纸期货于9时挂牌，瓦楞原纸期权于21时挂牌",
+          "上期所理事长田向阳表示，在品种上市的新起点，上期所将持续深化产融协同，把市场培育、交割服务、风险防控等工作做深做实，更好服务新型工业化和新质生产力发展"
+        ]
+      },
+      {
+        "category": "财经",
+        "title": "指数化投资生态再添关键拼图 上证REITs指数将于12月21日正式发布",
+        "summary": "",
+        "source": "央广网",
+        "published_at": "2026-12-18T19:20:30+08:00",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mTnpGUURiSDh6a0pyeVY4Y3Ryd3NyZ1lJTXNvbFFZajZnRmw2dHhyMHhIMUxvend1X3NVM05qUHQ1LXdlT3hTUmFGb0Ywa1hjQUdhVi1LZFVLWFJSc2FwdEFlT2ZkRms4a1U5VHhhNEQ4OHc?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "央广网这篇报道主要讲的是：指数化投资生态再添关键拼图 上证REITs指数将于12月21日正式发布。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：指数化投资生态再添关键拼图 上证REITs指数将于12月21日正式发布",
+          "后续可继续关注政策落地、市场价格反应、资金流向以及对居民和企业成本的影响。"
+        ]
+      },
+      {
+        "category": "财经",
+        "title": "在岸人民币兑美元收盘报6.70269，较上一交易日上涨97个基点",
+        "summary": "Notice: The content above (including the videos, pictures and audios if any) is uploaded and posted by the user of Dafeng Hao, which is a social me…",
+        "source": "每日经济新闻",
+        "published_at": "2026-12-18T16:32:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nai1Ldy11TmRNUnZwblR4WGVlMnp2NTNKQTlFci1WbTc4TlF2VE1ISktNdnB1aDdsRXNRN3lWZFBpMDJHUnlLZVBnd3BTM2xreFFSOHctRzBQd3BUYXhiM3NKbExuQQ?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": false,
+        "quick_summary": "每日经济新闻这篇报道主要讲的是：在岸人民币兑美元收盘报6.70269，较上一交易日上涨97个基点。Notice: The content above (including the videos, pictures and audios if any) is uploaded and posted by the user of Dafeng Hao, which is a social me…",
+        "key_points": [
+          "核心事件：在岸人民币兑美元收盘报6.70269，较上一交易日上涨97个基点",
+          "Notice: The content above (including the videos, pictures and audios if any) is uploaded and posted by the us…",
+          "后续可继续关注政策落地、市场价格反应、资金流向以及对居民和企业成本的影响。"
+        ]
+      },
+      {
+        "category": "财经",
+        "title": "财政部明确政府会计处理：数字人民币存款纳入“银行存款”科目核算",
+        "summary": "",
+        "source": "TradingView",
+        "published_at": "2026-12-18T22:12:24+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94RXZidzdqaEhhRHJHeVZaWUszV1V4R01NUlMzekI4OWxOa1JxTzVHV0N5LUtwOVFCbTVjVWJrbGx3Nm5MMzZLRmdZZUl5QlhZcllVbHJsYXJyTUg2TkVudkJMcUxzS0k?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": false,
+        "quick_summary": "TradingView这篇报道主要讲的是：财政部明确政府会计处理：数字人民币存款纳入“银行存款”科目核算。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：财政部明确政府会计处理：数字人民币存款纳入“银行存款”科目核算",
+          "后续可继续关注政策落地、市场价格反应、资金流向以及对居民和企业成本的影响。"
+        ]
+      },
+      {
+        "category": "财经",
+        "title": "欧洲央行上调三大关键利率25个基点",
+        "summary": "新华社法兰克福12月17日电（记者尹亮单玮怡）欧洲中央银行17日召开货币政策会议，决定将欧元区三大关键利率均上调25个基点。上调后，欧元区存款机制利率、主要再融资利率和边际借贷利率分别为2.75%、2.90%和3.15%。这是欧洲央行年内第三次加息。",
+        "source": "中国网新闻中心",
+        "published_at": "2026-12-18T06:33:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kSHNZTEZ2UXhvSHdnRUZxZEdQdDVUQ1picTBSbjZPTnZGQ3hJdzlnVTgzRl9yZm5MVi1Ea1l5Tmxfd285TktKWVlBUFJkRzRpeHVUSm01Yi15Zmh1Ymk5c3dYbVlqNUJvNzdF?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.oWhd_9ae-mg6vdsUrjz7pA&pid=News",
+        "hot": false,
+        "verified": false,
+        "quick_summary": "中国网新闻中心这篇报道主要讲的是：欧洲央行上调三大关键利率25个基点。新华社法兰克福12月17日电（记者尹亮单玮怡）欧洲中央银行17日召开货币政策会议，决定将欧元区三大关键利率均上调25个基点。上调后，欧元区存款机制利率、主要再融资利率和边际借贷利率分别为2.75%、2.90%和3.15%。这是欧洲央行年内第三次加息。",
+        "key_points": [
+          "核心事件：欧洲央行上调三大关键利率25个基点",
+          "新华社法兰克福12月17日电（记者尹亮单玮怡）欧洲中央银行17日召开货币政策会议，决定将欧元区三大关键利率均上调25个基点",
+          "上调后，欧元区存款机制利率、主要再融资利率和边际借贷利率分别为2.75%、2.90%和3.15%",
+          "这是欧洲央行年内第三次加息"
+        ]
+      },
+      {
+        "category": "财经",
+        "title": "能源保供有力 绿色转型提速——透视2026年能源高质量发展成绩单",
+        "summary": "新华社北京12月18日电 题：能源保供有力绿色转型提速——透视2026年能源高质量发展成绩单 国内油气产量再创历史新高，新能源装机规模接连实现历史性跨越，全国统一电力市场建设走深走实……12月18日，2027年全国能源工作会议在北京召开，会议上的一组组数据有力彰显2026年我国能源高质量发展成…",
+        "source": "新华网",
+        "published_at": "2026-12-18T22:42:06+08:00",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OYlozeFUxVUljNmVjWHdQRDgtMk01MVoxRkVpc3h6MHpDUDNDOGlNNW85dVA4LUNUMkdaUVF4S0otS294TmpKRUY2ampnQWs0c1EyVC10ZXpFTlRuS085VVl0ZU0xWEk5LXByOGViNnEzVG5JY213?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：能源保供有力 绿色转型提速——透视2026年能源高质量发展成绩单。新华社北京12月18日电 题：能源保供有力绿色转型提速——透视2026年能源高质量发展成绩单 国内油气产量再创历史新高，新能源装机规模接连实现历史性跨越，全国统一电力市场建设走深走实……12月18日，2027年全国能源工作会议在北京召开，会议上的一组组数据有力彰显2026年我国能源高质量发展成…",
+        "key_points": [
+          "核心事件：能源保供有力 绿色转型提速——透视2026年能源高质量发展成绩单",
+          "新华社北京12月18日电 题：能源保供有力绿色转型提速——透视2026年能源高质量发展成绩单 国内油气产量再创历史新高，新能源装机规模接连实现历史性跨越，全国统一电力市场建设走深走实……12月18日，2027年全国能源…",
+          "后续可继续关注政策落地、市场价格反应、资金流向以及对居民和企业成本的影响。"
+        ]
+      },
+      {
+        "category": "财经",
+        "title": "前11个月我国邮政行业寄递业务量同比增长3%",
+        "summary": "",
+        "source": "新华网",
+        "published_at": "2026-12-18T20:41:23+08:00",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kbnc5S3ExLW1ueF9GQXJsVnFOdXJNVEs1aEFXaktoOGthUEVhdl82QVRVVlZXbWxVcElxN0ljWC03aHB4ZnpGQWFqRmY0ZDVkS2ZKQVkxbEJHdWJQVEpfckJGdU1ROV9RNEx3SWZJMmNLbHVvZkRJ?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：前11个月我国邮政行业寄递业务量同比增长3%。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：前11个月我国邮政行业寄递业务量同比增长3%",
+          "后续可继续关注政策落地、市场价格反应、资金流向以及对居民和企业成本的影响。"
+        ]
+      },
+      {
+        "category": "财经",
+        "title": "超级央行周“加息迭起”，货币政策缘何“同向不同源”？",
+        "summary": "",
+        "source": "21财经",
+        "published_at": "2026-12-18T21:15:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQalNBYU5RRXpCRGJfVGU3Q1hDUWJrd1hTZWJoWExKbHJKaFpnYlhfdVNLSm9GWUp5d3JWc3JPMnZqT0EtQm5lS1VzQnk0aFBBSG8yYk56QkMyMDEzaVYwTVg2VHZranJrRHdIYUVTZFBKaG51ajRVQk1kVnpfOHhJZDAzZGo3ckx3aUVfRQ?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": false,
+        "quick_summary": "21财经这篇报道主要讲的是：超级央行周“加息迭起”，货币政策缘何“同向不同源”？。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：超级央行周“加息迭起”，货币政策缘何“同向不同源”？",
+          "后续可继续关注政策落地、市场价格反应、资金流向以及对居民和企业成本的影响。"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "category": "科技",
+        "title": "明年7月1日前！“华尔街一哥”划出红线：抢跑后量子密码迁移",
+        "summary": "",
+        "source": "财联社",
+        "published_at": "2026-12-18T14:29:12+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTZUJiaVRYbThfZDVGNlV3LWVqbVpmWEo1a0JEekg3ZUFqcDZqTEctUXdiaDQyUlZxZVVQN0x6S25oSWRESlQyWA?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "财联社这篇报道主要讲的是：明年7月1日前！“华尔街一哥”划出红线：抢跑后量子密码迁移。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：明年7月1日前！“华尔街一哥”划出红线：抢跑后量子密码迁移",
+          "后续可继续关注技术是否真正落地、产业链影响、监管变化和商业化进展。"
+        ]
+      },
+      {
+        "category": "科技",
+        "title": "“没必要当炮灰”：中国AI企业为何不愿使用国产芯片",
+        "summary": "本月，几名赴新加坡出差的中国人工智能初创公司创始人聚在一座白色的殖民风格地标建筑——一处前天主教修道院里，喝着冰啤酒。 一位创始人给了所有人一条建议。他说，如果能弄到一台配备英伟达B300芯片的服务器，“一定拿下。” 这种服务器在中国境外的售价约为50万美元。据两位创始人称，12月初，其中国国…",
+        "source": "纽约时报中文网",
+        "published_at": "2026-12-17T08:31:59+08:00",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qRFFJLTljQmQtbVZIZXg4NVhoUE8wRmVQMDNYNDRSUXNmekxMWElZbkRaOXBsalBITXJjM183ZENuM0l4RlJDSWVjVGYwTHFYRHEzVGdJVjVCTy1LUTYtZXA2bVFiTDhlV2tpMElHYmI?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.yCBTQDmmpt0GSa8k0W3q1w&pid=News",
+        "hot": false,
+        "verified": false,
+        "quick_summary": "纽约时报中文网这篇报道主要讲的是：“没必要当炮灰”：中国AI企业为何不愿使用国产芯片。本月，几名赴新加坡出差的中国人工智能初创公司创始人聚在一座白色的殖民风格地标建筑——一处前天主教修道院里，喝着冰啤酒。一位创始人给了所有人一条建议。他说，如果能弄到一台配备英伟达B300芯片的服务器，“一定拿下。” 这种服务器在中国境外的售价约为50万美元。据两位创始人称，12月初，其中国国…",
+        "key_points": [
+          "核心事件：“没必要当炮灰”：中国AI企业为何不愿使用国产芯片",
+          "本月，几名赴新加坡出差的中国人工智能初创公司创始人聚在一座白色的殖民风格地标建筑——一处前天主教修道院里，喝着冰啤酒",
+          "一位创始人给了所有人一条建议",
+          "他说，如果能弄到一台配备英伟达B300芯片的服务器，“一定拿下",
+          "” 这种服务器在中国境外的售价约为50万美元"
+        ]
+      },
+      {
+        "category": "科技",
+        "title": "祝贺！两项中国科研成果入选《科学》年度十大突破",
+        "summary": "美国《科学》杂志17日公布其评选的2026年度十大科学突破。其中，中国科研团队在胶球研究和核钟研制方面取得的重要进展入选年度十大突破。此外，人工智能（AI）对数学研究的变革性影响获评年度头号突破。（记者：谭晶晶；视频：张淼） ...",
+        "source": "新华网",
+        "published_at": "2026-12-18T09:24:36+08:00",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PTmhRZ1k2cU1XQmZCVXVlZi1RQTlNRzZXenpFTDhRczdTajN6MlVpMGR0NXZtQmJBZ2VnUnR5Z2ZaR2lLLTFSZGRCR080bURZbHFQNk9icmxoeVFJY1dxWGR5dS1VcWdMQXJKVVFUaEV2VElpbWZ5QUhXOFNldw?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：祝贺！两项中国科研成果入选《科学》年度十大突破。美国《科学》杂志17日公布其评选的2026年度十大科学突破。其中，中国科研团队在胶球研究和核钟研制方面取得的重要进展入选年度十大突破。此外，人工智能（AI）对数学研究的变革性影响获评年度头号突破。",
+        "key_points": [
+          "核心事件：祝贺！两项中国科研成果入选《科学》年度十大突破",
+          "美国《科学》杂志17日公布其评选的2026年度十大科学突破",
+          "其中，中国科研团队在胶球研究和核钟研制方面取得的重要进展入选年度十大突破",
+          "此外，人工智能（AI）对数学研究的变革性影响获评年度头号突破"
+        ]
+      },
+      {
+        "category": "科技",
+        "title": "芯片制造商逃避监管多年，英伟达会是例外吗？",
+        "summary": "主管美国出口规则的商务部长霍华德·卢特尼克定于周四在参议院银行委员会作证，回应有关价值数十亿美元的英伟达高端芯片被走私到中国的担忧。在他出席之前，英伟达高层近几周已在国会经历了多场火药味十足的听证会。",
+        "source": "纽约时报中文网",
+        "published_at": "2026-12-18T08:47:37+08:00",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZYllXemdidFFlMlhNU0I5aWU5VmwzTmdZNmJpa1hFNDI1Ym1IdkM1LTNTem9TcmFUQnk2REQ5bGhsZXBJQ01Nd3c3TmtxYlRVRkxYSmFQXzJCTFo4U3R4M2d6TFNpSmUtMlZlLXJyVWxOemt5VXpqNg?oc=5",
+        "image_url": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-export-controls--01-wjfz/17biz-export-controls--01-wjfz-articleLarge.jpg",
+        "hot": false,
+        "verified": false,
+        "quick_summary": "纽约时报中文网这篇报道主要讲的是：芯片制造商逃避监管多年，英伟达会是例外吗？。主管美国出口规则的商务部长霍华德·卢特尼克定于周四在参议院银行委员会作证，回应有关价值数十亿美元的英伟达高端芯片被走私到中国的担忧。在他出席之前，英伟达高层近几周已在国会经历了多场火药味十足的听证会。",
+        "key_points": [
+          "核心事件：芯片制造商逃避监管多年，英伟达会是例外吗？",
+          "主管美国出口规则的商务部长霍华德·卢特尼克定于周四在参议院银行委员会作证，回应有关价值数十亿美元的英伟达高端芯片被走私到中国的担忧",
+          "在他出席之前，英伟达高层近几周已在国会经历了多场火药味十足的听证会"
+        ]
+      },
+      {
+        "category": "科技",
+        "title": "字节跳动大模型业务年化收入突破500亿人民币",
+        "summary": "中国科技巨头字节跳动加快人工智能（AI）业务商业化进程，截至今年11月底，公司大模型业务年度经常性收入（ARR）已突破500亿元（人民币，下同，97亿新元），旗下豆包大模型日均词元调用量也突破400万亿。 综合《上海证券报》《证券时报》报道，字节跳动旗下云计算服务平台火山引擎星期三（12月16…",
+        "source": "联合早报",
+        "published_at": "2026-12-17T13:29:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wdGpfTjkxMmJYMkZWTVZIOVl3bXl6amNzbjlsR19iVWptNUMzZkhkTjB4R2h4bTJpaDVRdFh5T2N0RXR2enhYUjN4QkVUNmk2UzZLeFFtSTdaLWdmQ3hLNVJQOGVaczRkQzdz?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.lLAtoXUvWgbRkK4SL0mERw&pid=News",
+        "hot": false,
+        "verified": false,
+        "quick_summary": "联合早报这篇报道主要讲的是：字节跳动大模型业务年化收入突破500亿人民币。中国科技巨头字节跳动加快人工智能（AI）业务商业化进程，截至今年11月底，公司大模型业务年度经常性收入（ARR）已突破500亿元（人民币，下同，97亿新元），旗下豆包大模型日均词元调用量也突破400万亿。综合《上海证券报》《证券时报》报道，字节跳动旗下云计算服务平台火山引擎星期三（12月16…",
+        "key_points": [
+          "核心事件：字节跳动大模型业务年化收入突破500亿人民币",
+          "中国科技巨头字节跳动加快人工智能（AI）业务商业化进程，截至今年11月底，公司大模型业务年度经常性收入（ARR）已突破500亿元（人民币，下同，97亿新元），旗下豆包大模型日均词元调用量也突破400万亿",
+          "综合《上海证券报》《证券时报》报道，字节跳动旗下云计算服务平台火山引擎星期三（12月16…"
+        ]
+      },
+      {
+        "category": "科技",
+        "title": "中国官方要求到2028年建成人形机器人产业标准体系",
+        "summary": "中国官方提出，到2028年建成系统科学、协调配套的人形机器人产业标准体系，并完成至少100项关键标准制定。 中国工业和信息化部官网消息，工信部、中央网信办、国家发改委等九部门星期五（12月18日）印发《国家人形机器人产业标准体系建设指南（2026版）》。 《指南》要求，到2028年，建成系统科…",
+        "source": "联合早报",
+        "published_at": "2026-12-18T09:52:37+08:00",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FTW5UTmIyV1pfYy1NazYxS2plbmN1RVNoMURESWZhOUNpd1dOMXdpT0ZoSm10SGNoSnI2dVpuclRMaXc5TWthUjRDbUttN3RDY2dscEVLNjNFaFNvektmS3gyS2l1T2VxQXdn?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.EWu_GeEKAtNYmdJXwJz3hg&pid=News",
+        "hot": false,
+        "verified": false,
+        "quick_summary": "联合早报这篇报道主要讲的是：中国官方要求到2028年建成人形机器人产业标准体系。中国官方提出，到2028年建成系统科学、协调配套的人形机器人产业标准体系，并完成至少100项关键标准制定。中国工业和信息化部官网消息，工信部、中央网信办、国家发改委等九部门星期五（12月18日）印发《国家人形机器人产业标准体系建设指南（2026版）》。《指南》要求，到2028年，建成系统科…",
+        "key_points": [
+          "核心事件：中国官方要求到2028年建成人形机器人产业标准体系",
+          "中国官方提出，到2028年建成系统科学、协调配套的人形机器人产业标准体系，并完成至少100项关键标准制定",
+          "中国工业和信息化部官网消息，工信部、中央网信办、国家发改委等九部门星期五（12月18日）印发《国家人形机器人产业标准体系建设指南（2026版）》",
+          "《指南》要求，到2028年，建成系统科…"
+        ]
+      },
+      {
+        "category": "科技",
+        "title": "“小学生都开始研究机器人了”: 外籍教授感叹中国基础教育体系强大丨新闻会客厅",
+        "summary": "中国教育体系如何为科技创新培养人才？近日，德国物理学家诺泍德在接受中新网“新闻会客厅”栏目采访时表示，中国拥有扎实的基础教育体系，普通学生的知识储备高于欧美平均水平，庞大的学生群体也为科研发展提供了良好的人才基础支撑。 他特别提到，中国孩子很早就开始接触无人机、机器人等科技创新，并通过动手实践…",
+        "source": "中国新闻网",
+        "published_at": "2026-12-18T17:08:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyejVsNjNIVkZRcnpab0ZjY3E4cE9ST1JCNmZVY3FNQ2xmODd4amQtSjBYa3dQVlo4UmVYWlhNZDlGSkFPbnFZTDl5MnVJMlUtNXA0NHpTT0oyd25lT0N6bU9ZZUZNajJfQk9TSzNuUDR3UC1jdUE?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "中国新闻网这篇报道主要讲的是：“小学生都开始研究机器人了”: 外籍教授感叹中国基础教育体系强大丨新闻会客厅。中国教育体系如何为科技创新培养人才？近日，德国物理学家诺泍德在接受中新网“新闻会客厅”栏目采访时表示，中国拥有扎实的基础教育体系，普通学生的知识储备高于欧美平均水平，庞大的学生群体也为科研发展提供了良好的人才基础支撑。他特别提到，中国孩子很早就开始接触无人机、机器人等科技创新，并通过动手实践培养兴趣和能力。诺泍德还提到，在哈尔滨工业大学，他所指导的第一批24名硕士生中，有23人的父母没有接受过高 ...。他特别提到，中国孩子很早就开始接触无人机、机器人等科技创新，并通过动手实践…",
+        "key_points": [
+          "核心事件：“小学生都开始研究机器人了”: 外籍教授感叹中国基础教育体系强大丨新闻会客厅",
+          "中国教育体系如何为科技创新培养人才",
+          "近日，德国物理学家诺泍德在接受中新网“新闻会客厅”栏目采访时表示，中国拥有扎实的基础教育体系，普通学生的知识储备高于欧美平均水平，庞大的学生群体也为科研发展提供了良好的人才基础支撑",
+          "他特别提到，中国孩子很早就开始接触无人机、机器人等科技创新，并通过动手实践培养兴趣和能力",
+          "诺泍德还提到，在哈尔滨工业大学，他所指导的第一批24名硕士生中，有23人的父母没有接受过高 ..."
+        ]
+      },
+      {
+        "category": "科技",
+        "title": "中国碳排放料现十年来首次下降 有望提前至2028年达峰",
+        "summary": "（北京路透电）随着可再生能源发电规模持续扩大、电动车加速普及，加上 伊朗战争 导致石油消费下降，全球最大碳排放国中国今年的碳排放量预计将出现10年来首次下降，并有望提前至2028年实现 碳达峰 。",
+        "source": "联合早报",
+        "published_at": "2026-12-17T15:08:15+08:00",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fZEEyQ1kzYWM5OGJfV3dhN1ZpT01TVFMwVlhjYjJyZlFCRW9wRFpaNV9XNzlmSm5XcEdQLTN0VXhSc3ZJeDlLbGxqUDVWN2VkWjdrOHBSa3dJZXZLTnBUSUUwTUxFNmdyUzVj?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.0g_eFRgnl3VNBCXnuc2zdw&pid=News",
+        "hot": false,
+        "verified": false,
+        "quick_summary": "联合早报这篇报道主要讲的是：中国碳排放料现十年来首次下降 有望提前至2028年达峰。（北京路透电）随着可再生能源发电规模持续扩大、电动车加速普及，加上 伊朗战争 导致石油消费下降，全球最大碳排放国中国今年的碳排放量预计将出现10年来首次下降，并有望提前至2028年实现 碳达峰 。",
+        "key_points": [
+          "核心事件：中国碳排放料现十年来首次下降 有望提前至2028年达峰",
+          "（北京路透电）随着可再生能源发电规模持续扩大、电动车加速普及，加上 伊朗战争 导致石油消费下降，全球最大碳排放国中国今年的碳排放量预计将出现10年来首次下降，并有望提前至2028年实现 碳达峰",
+          "后续可继续关注技术是否真正落地、产业链影响、监管变化和商业化进展。"
+        ]
+      },
+      {
+        "category": "科技",
+        "title": "余凯：英伟达、地平线和华为已形成“智驾芯片三强”格局",
+        "summary": "",
+        "source": "驱动之家",
+        "published_at": "2026-12-18T16:58:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43NFp0OHhLNnVtSkRUSEZ0TXVEWm9pZ2lHbk5QekFIVG9Ia1JjNmFwVUpEN0swNGprc0VyRlZweEhmTU82aGNiaGtIWndvRWFfN21yaUVBeEQ?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": false,
+        "quick_summary": "驱动之家这篇报道主要讲的是：余凯：英伟达、地平线和华为已形成“智驾芯片三强”格局。快科技12月18日消息，随着新能源汽车竞争逐渐从电动化转向智能化，作为辅助驾驶系统核心硬件的智驾芯片，已经成为汽车产业竞争的重要阵地。今日上午，地平线创始人兼CEO余凯在生态大会上表示，地平线在2026年获得坚实成长，在中高端智能驾驶芯片市场，英伟达份额持续下降、地平线份额上升，目前英伟达、地平线和华为已经形成“三强”格局。作为国产ADAS头部供应商之一，地平线已经拥有相当庞大的客户群体，截至 ...。",
+        "key_points": [
+          "核心事件：余凯：英伟达、地平线和华为已形成“智驾芯片三强”格局",
+          "快科技12月18日消息，随着新能源汽车竞争逐渐从电动化转向智能化，作为辅助驾驶系统核心硬件的智驾芯片，已经成为汽车产业竞争的重要阵地",
+          "今日上午，地平线创始人兼CEO余凯在生态大会上表示，地平线在2026年获得坚实成长，在中高端智能驾驶芯片市场，英伟达份额持续下降、地平线份额上升，目前英伟达、地平线和华为已经形成“三强”格局",
+          "作为国产ADAS头部供应商之一，地平线已经拥有相当庞大的客户群体，截至 ..."
+        ]
+      },
+      {
+        "category": "科技",
+        "title": "存储芯片行情突变！中国三大科技巨头传要求三星、SK海力士减量降价",
+        "summary": "",
+        "source": "驱动之家",
+        "published_at": "2026-12-18T16:50:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XNFo4ZjkxYXAyemlJeGM4SHJzUy0wdzhsWmJwYkpXWjhUbTBCNURtOHNlb1dBdUk4ZmxNX3JGTGN1SC1qOTNpektRay1qTGVfZG9vR3FpQXQ?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": false,
+        "quick_summary": "驱动之家这篇报道主要讲的是：存储芯片行情突变！中国三大科技巨头传要求三星、SK海力士减量降价。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：存储芯片行情突变！中国三大科技巨头传要求三星、SK海力士减量降价",
+          "后续可继续关注技术是否真正落地、产业链影响、监管变化和商业化进展。"
+        ]
+      }
+    ],
+    "society": [
+      {
+        "category": "社会",
+        "title": "中国青少年发展基金会拨付资金支援甘肃地震灾区",
+        "summary": "新华社北京12月18日电（记者王明玉）记者18日从中国青少年发展基金会获悉，中国青基会向甘肃地震灾区拨付资金30万元，捐赠御寒物资1.2万余件；同时组织各地青基会广泛动员社会各界力量，向灾区捐赠资金138万元、救灾物资3.3万余件。 据悉，甘肃白银市会宁县发生5.8级地震后，中国青基会在共青团…",
+        "source": "新华网",
+        "published_at": "2026-12-18T19:03:54+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ0w1RU9LajRVSkNPTEliV0d1ZVZUNktDQThHbXp4V3hUdlFLczJlcElVMzRHUVRtb21ENGVTM2lhVzBOTHA5RVllNmdJdTh5a1N4Ymh5bGNtcXdZTTFRT0xRT2ZRX085MlhjUWdFN21BMlYtWE9NWGVMeGhsTktpa1Vn?oc=5",
+        "image_url": "",
+        "hot": true,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：中国青少年发展基金会拨付资金支援甘肃地震灾区。新华社北京12月18日电（记者王明玉）记者18日从中国青少年发展基金会获悉，中国青基会向甘肃地震灾区拨付资金30万元，捐赠御寒物资1.2万余件；同时组织各地青基会广泛动员社会各界力量，向灾区捐赠资金138万元、救灾物资3.3万余件。据悉，甘肃白银市会宁县发生5.8级地震后，中国青基会在共青团…",
+        "key_points": [
+          "核心事件：中国青少年发展基金会拨付资金支援甘肃地震灾区",
+          "新华社北京12月18日电（记者王明玉）记者18日从中国青少年发展基金会获悉，中国青基会向甘肃地震灾区拨付资金30万元，捐赠御寒物资1.2万余件",
+          "同时组织各地青基会广泛动员社会各界力量，向灾区捐赠资金138万元、救灾物资3.3万余件",
+          "据悉，甘肃白银市会宁县发生5.8级地震后，中国青基会在共青团…"
+        ]
+      },
+      {
+        "category": "社会",
+        "title": "省委常委会召开会议认真学习贯彻习近平总书记对甘肃白银市会宁县5.8级地震作出的重要指示精神研究做好我省安全生产和防灾减灾救灾工作部署防范应对低温冰冻灾害黄坤明主持会议",
+        "summary": "",
+        "source": "南粤清风网",
+        "published_at": "2026-12-18T17:03:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtMGJ2bnBsMVNEWjQ0NzNwcTFjOXk0YjNlOHdaWFJaN29SdXpaaW5obXRpV0E5aW0tNWRqTV9DVTlPeVduRjU5R2xENlNCNGxnZ0h5WXp4SlRwS0tDQ0ZTSExSNkhseUlF?oc=5",
+        "image_url": "",
+        "hot": true,
+        "verified": false,
+        "quick_summary": "南粤清风网这篇报道主要讲的是：省委常委会召开会议认真学习贯彻习近平总书记对甘肃白银市会宁县5.8级地震作出的重要指示精神研究做好我省安全生产和防灾减灾救灾工作部署防范应对低温冰冻灾害黄坤明主持会议。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：省委常委会召开会议认真学习贯彻习近平总书记对甘肃白银市会宁县5.8级地震作出的重要指示精神研究做好我省安全生产和防灾减灾救灾工作部署防范应对低温冰冻灾害黄坤明主持会议",
+          "后续可继续关注主管部门通报、处置进展、影响范围和保障措施。"
+        ]
+      },
+      {
+        "category": "社会",
+        "title": "16:27:36【贵州启动低温雨雪凝冻灾害四级应急响应】",
+        "summary": "据气象预报，12月14日至16日，贵阳市最低气温将降至0℃以下且将出现凝冻。 其中，14日至15日，开阳县、息烽县、修文县、乌当区北部、白云区的高海拔和高山地区将出现凝冻。15日至16日，凝冻范围扩大，贵阳贵安所有区（市、县）都将出现凝冻。",
+        "source": "财联社",
+        "published_at": "2026-12-18T16:27:36+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91andXQy1VUF9ibFdySDhESXNhN1hQcFV1cGpuSGhXdjN2S05EWTBJSlRXVFhjUTUxaUZVa0dGOU5WR2JqWGhXdw?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.cImj1dExsAN99DrBwwzsmw&pid=News",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "财联社这篇报道主要讲的是：16:27:36【贵州启动低温雨雪凝冻灾害四级应急响应】。据气象预报，12月14日至16日，贵阳市最低气温将降至0℃以下且将出现凝冻。其中，14日至15日，开阳县、息烽县、修文县、乌当区北部、白云区的高海拔和高山地区将出现凝冻。15日至16日，凝冻范围扩大，贵阳贵安所有区（市、县）都将出现凝冻。",
+        "key_points": [
+          "核心事件：16:27:36【贵州启动低温雨雪凝冻灾害四级应急响应】",
+          "据气象预报，12月14日至16日，贵阳市最低气温将降至0℃以下且将出现凝冻",
+          "其中，14日至15日，开阳县、息烽县、修文县、乌当区北部、白云区的高海拔和高山地区将出现凝冻",
+          "15日至16日，凝冻范围扩大，贵阳贵安所有区（市、县）都将出现凝冻"
+        ]
+      },
+      {
+        "category": "社会",
+        "title": "南京北及南京站普速铁路系统改造工程完工",
+        "summary": "本文转自：台州日报12月17日，施工人员在南京站西作业区间内施工作业。12月17日，经过4000余名作业人员近7小时的连续奋战，南京北及南京站普速铁路系统改造工程Ⅰ级封锁施工顺利完成。本次改造施工包括沪宁合高铁南京北地区普速系统改造、南京西机辆设施搬迁工程引入南京站普速场施工、上元门过江通道接…",
+        "source": "新华网",
+        "published_at": "2026-12-17T21:15:44+08:00",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMG5KQkdsSGptQVhld3dpTEVlUDZLMjNtM1NFaFVOd1VoV2t3U01kU2o2RkdiYi1RMGx3RUxOZFppd2k2MGtYbjllYWpjdjMyNG10TVhsTlVtSVltdzl1Y0NLajlSby05YTQyLThwUHJENlB3ZjFFbGxYVTE0RFYyV2NXV1hrdw?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.0hm0dFljKuzQuR9bjX4V-A&pid=News",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：南京北及南京站普速铁路系统改造工程完工。本文转自：台州日报12月17日，施工人员在南京站西作业区间内施工作业。12月17日，经过4000余名作业人员近7小时的连续奋战，南京北及南京站普速铁路系统改造工程Ⅰ级封锁施工顺利完成。本次改造施工包括沪宁合高铁南京北地区普速系统改造、南京西机辆设施搬迁工程引入南京站普速场施工、上元门过江通道接…",
+        "key_points": [
+          "核心事件：南京北及南京站普速铁路系统改造工程完工",
+          "本文转自：台州日报12月17日，施工人员在南京站西作业区间内施工作业",
+          "12月17日，经过4000余名作业人员近7小时的连续奋战，南京北及南京站普速铁路系统改造工程Ⅰ级封锁施工顺利完成",
+          "本次改造施工包括沪宁合高铁南京北地区普速系统改造、南京西机辆设施搬迁工程引入南京站普速场施工、上元门过江通道接…"
+        ]
+      },
+      {
+        "category": "社会",
+        "title": "王毅同塔吉克斯坦外长穆赫里丁会谈",
+        "summary": "王毅欢迎穆赫里丁访华并出席中国－中亚外长第七次会晤，表示在习近平主席和拉赫蒙总统战略引领下，中塔关系保持高位运行。中方愿同塔方以明年两国建交35周年为契机，推动中塔关系迈上新台阶，愿共同筹备好第三届中国－中亚峰会。",
+        "source": "新华网客户端",
+        "published_at": "2026-12-19T00:18:01+08:00",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYW45U1lYRkp6OFc0QlAyaktoM0hxeFg4cENzMHNrNFdwc2JmeUk1VDE5cU8xd1NVbWlPbnhhUm9zQ1ZaY0puWVpORTVrblhET0xSZUFrSlMzenhuNFhVUXpIaTNLUkw5R2h6eFN1REJrS3JPRzVMSjd2a3lvakY0WHJocldzVk0wOXMtNWdXREVDM3dZbFZkbVVR?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.s5byg-g96KYMxkIkkfV42Q&pid=News",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网客户端这篇报道主要讲的是：王毅同塔吉克斯坦外长穆赫里丁会谈。王毅欢迎穆赫里丁访华并出席中国－中亚外长第七次会晤，表示在习近平主席和拉赫蒙总统战略引领下，中塔关系保持高位运行。中方愿同塔方以明年两国建交35周年为契机，推动中塔关系迈上新台阶，愿共同筹备好第三届中国－中亚峰会。",
+        "key_points": [
+          "核心事件：王毅同塔吉克斯坦外长穆赫里丁会谈",
+          "王毅欢迎穆赫里丁访华并出席中国－中亚外长第七次会晤，表示在习近平主席和拉赫蒙总统战略引领下，中塔关系保持高位运行",
+          "中方愿同塔方以明年两国建交35周年为契机，推动中塔关系迈上新台阶，愿共同筹备好第三届中国－中亚峰会"
+        ]
+      },
+      {
+        "category": "社会",
+        "title": "“中国雪乡”：冰雪旅游正火热",
+        "summary": "12月18日，游客在“中国雪乡”景区拍照留念。 时下正值旅游旺季，位于黑龙江省牡丹江市海林市的“中国雪乡”景区冰雪旅游持续升温，吸引来自世界各地的游客前来游玩。 12月18日，游客在“中国雪乡”景区拍摄烟花。 时下正值旅游旺季，位于黑龙江省牡丹江市海林市的“中国雪乡”景区冰雪旅游持续升温，吸引…",
+        "source": "新华网",
+        "published_at": "2026-12-18T23:42:55+08:00",
+        "url": "https://www.news.cn/photo/20261218/b295040241244a66a44915a91b8b4f68/c.html",
+        "image_url": "http://www.bing.com/th?id=ONUT.P-wSdF4WfIYAbJoK5mn0hA&pid=News",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：“中国雪乡”：冰雪旅游正火热。时下正值旅游旺季，位于黑龙江省牡丹江市海林市的“中国雪乡”景区冰雪旅游持续升温，吸引来自世界各地的游客前来游玩。12月18日，一名主播在“中国雪乡”景区通过网络直播推介文旅产品。12月18日，游客在“中国雪乡”景区拍照留念。12月18日，游客在“中国雪乡”景区拍摄烟花。12月18日，人们在“中国雪乡”景区游玩。",
+        "key_points": [
+          "核心事件：“中国雪乡”：冰雪旅游正火热",
+          "时下正值旅游旺季，位于黑龙江省牡丹江市海林市的“中国雪乡”景区冰雪旅游持续升温，吸引来自世界各地的游客前来游玩",
+          "12月18日，一名主播在“中国雪乡”景区通过网络直播推介文旅产品",
+          "12月18日，游客在“中国雪乡”景区拍照留念",
+          "12月18日，游客在“中国雪乡”景区拍摄烟花"
+        ]
+      },
+      {
+        "category": "社会",
+        "title": "新华时评｜扩大高水平自主开放，“自主”二字有深意",
+        "summary": "日前召开的中央经济工作会议提出“扩大高水平自主开放，努力塑造自主推动、安全韧性、合作共赢的对外开放新格局”。“自主”二字，凸显中国立足自身发展需要主动运筹国际空间、推进高水平对外开放的战略考量，传递中国以更加积极主动姿态与世界深度交融的鲜明信号。 当前，我国对外开放环境发生新变化。看国际，单边…",
+        "source": "新华网",
+        "published_at": "2026-12-18T23:41:51+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjRERDJFOXlKeHlUeWVtcGxOLTQ3X19PR3lsUzdMdXV6eXdOS2FzRGF6dkFNTDUzb2d5TzdUbWxUWjlOMEVPMEs3dWVEazlsMGsxZkg0X2F4UnRfd2M4N2hTUFFLaWtBT3k2NjJyNHRVaFFvRjJhWVJBNUZkNnRpRFU0elg0d19O?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：新华时评｜扩大高水平自主开放，“自主”二字有深意。新华社北京12月18日电 题：扩大高水平自主开放，“自主”二字有深意。日前召开的中央经济工作会议提出“扩大高水平自主开放，努力塑造自主推动、安全韧性、合作共赢的对外开放新格局”。“自主”二字，凸显中国立足自身发展需要主动运筹国际空间、推进高水平对外开放的战略考量，传递中国以更加积极主动姿态与世界深度交融的鲜明信号。国际经贸形势的深刻变化，构成自主开放的紧迫必要；国内发展条件的持续改善，为自主开放提供了坚实支撑。",
+        "key_points": [
+          "核心事件：新华时评｜扩大高水平自主开放，“自主”二字有深意",
+          "新华社北京12月18日电 题：扩大高水平自主开放，“自主”二字有深意",
+          "日前召开的中央经济工作会议提出“扩大高水平自主开放，努力塑造自主推动、安全韧性、合作共赢的对外开放新格局”",
+          "“自主”二字，凸显中国立足自身发展需要主动运筹国际空间、推进高水平对外开放的战略考量，传递中国以更加积极主动姿态与世界深度交融的鲜明信号",
+          "国际经贸形势的深刻变化，构成自主开放的紧迫必要"
+        ]
+      },
+      {
+        "category": "社会",
+        "title": "事关考研，教育部提醒",
+        "summary": "2027年普通高校招生考试报名工作已陆续启动。部分省市于10月中下旬至11月初集中开展网上报名，艺术类、体育类等考试报名与高考报名同期进行。 从往年情况来看，报名节点正是涉考诈骗的集中冒头期。一些不法分子利用家长群、志愿填报账号散布“报名失败 ...",
+        "source": "ThePaper.cn",
+        "published_at": "2026-12-18T16:42:40+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04Sl9JVEgzdXg5UkE3TXhDSDdpTlZPRkIxYUk1MHo2YmhXNGx3S0FJZzdhNzlyTWszbXh4MS1HRVVYTy01UGh0T1RXZ0lTYVRMY04yLUtzWTctQ2RiSzJxZg?oc=5",
+        "image_url": "https://inews.gtimg.com/om_ls/OIzcgV7sYhzORs15Q-hL5aKqPcYa5axlvBjlDBU6O3KnsAA_330330/0",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "ThePaper.cn这篇报道主要讲的是：事关考研，教育部提醒。2027年普通高校招生考试报名工作已陆续启动。部分省市于10月中下旬至11月初集中开展网上报名，艺术类、体育类等考试报名与高考报名同期进行。从往年情况来看，报名节点正是涉考诈骗的集中冒头期。一些不法分子利用家长群、志愿填报账号散布“报名失败 ...。",
+        "key_points": [
+          "核心事件：事关考研，教育部提醒",
+          "2027年普通高校招生考试报名工作已陆续启动",
+          "部分省市于10月中下旬至11月初集中开展网上报名，艺术类、体育类等考试报名与高考报名同期进行",
+          "从往年情况来看，报名节点正是涉考诈骗的集中冒头期",
+          "一些不法分子利用家长群、志愿填报账号散布“报名失败 ..."
+        ]
+      },
+      {
+        "category": "社会",
+        "title": "浙江今明天雨雪持续 明天局地暴雨并有大范围雨转雪",
+        "summary": "",
+        "source": "天气网",
+        "published_at": "2026-12-18T15:13:06+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HUmFGZGFpeFpTbHVyd3RVTFNWa1UzOU5pVU5XSkdoQVBUSVhVQ3JiN3lmTGpCbWd2ZVlWaG5DU0kzclJyNnBQQ2lLd21yZWx2R1h4YXNtRVdLby1SUk5lRg?oc=5",
+        "image_url": "",
+        "hot": true,
+        "verified": false,
+        "quick_summary": "天气网这篇报道主要讲的是：浙江今明天雨雪持续 明天局地暴雨并有大范围雨转雪。中国天气网讯 今天（12月18日）下午至夜间，浙江大部有明显降雨，明天雨势增强，局部有暴雨，并且下午至夜里大部地区会有雨转雪，山区部分地区降雪较强，需注意防范。",
+        "key_points": [
+          "核心事件：浙江今明天雨雪持续 明天局地暴雨并有大范围雨转雪",
+          "中国天气网讯 今天（12月18日）下午至夜间，浙江大部有明显降雨，明天雨势增强，局部有暴雨，并且下午至夜里大部地区会有雨转雪，山区部分地区降雪较强，需注意防范",
+          "后续可继续关注主管部门通报、处置进展、影响范围和保障措施。"
+        ]
+      },
+      {
+        "category": "社会",
+        "title": "第五届上海国际网络文学周开幕",
+        "summary": "",
+        "source": "新华网",
+        "published_at": "2026-12-18T23:34:58+08:00",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQakoxeFRRZWNpWkpYSnFCY3hhNVlLR2IwTWpNNGxxRGc4OUtCb3JLdFpZam02OWlOUUhhbkpUT3FFVmtEQVczNk9XQnNpYVRXWkFyRXFycDZpektBOHZuSEtRbjdvU3RPbzQxQ0JuQmdTUmhOWEg3NGVKX1FmRm9RM3QzU3NIdw?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：第五届上海国际网络文学周开幕。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：第五届上海国际网络文学周开幕",
+          "后续可继续关注主管部门通报、处置进展、影响范围和保障措施。"
+        ]
+      }
+    ],
+    "ai": [
+      {
+        "category": "AI",
+        "title": "GPT周报｜豆包工作日活1200万；OpenAI发布电脑操作智能体Skydive；OpenAI新产品掀起唇语破译热",
+        "summary": "",
+        "source": "财新",
+        "published_at": "2026-12-18T19:19:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aNXB2WnQ4UUY4cVg0Z1dkNXpUUXdPM09ydXJGQ3k5U2NPY2pZYUxyWjFkeDlkLXV5SG1oY2hNYlIwSjhsMEpIMENSZ0VXRmlGeEVKMXhqdDhnTUhydHJGclpLajk?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": false,
+        "quick_summary": "财新这篇报道主要讲的是：GPT周报｜豆包工作日活1200万；OpenAI发布电脑操作智能体Skydive；OpenAI新产品掀起唇语破译热。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：GPT周报｜豆包工作日活1200万；OpenAI发布电脑操作智能体Skydive；OpenAI新产品掀起唇语破译热",
+          "后续可继续关注官方发布、模型或产品能力、上线时间、商业化、监管与行业反馈。"
+        ]
+      },
+      {
+        "category": "AI",
+        "title": "AI智能体迭代加速 产业重心转向应用价值挖掘",
+        "summary": "",
+        "source": "新华网",
+        "published_at": "2026-12-18T08:48:39+08:00",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IeEJBY1RqcWxGZHhwZnQ4Q1FIVFQ4LWdwUlhQTnlhR0hoSDdPNkJmVXZsTXpWc1dZVkVSM3ZpaGhmckVIbzdtaTIybkJXVVBIT2hKLWZRT1VzY1VEajFuRGNhX3Nvei1oVEpDNlh3NW9Xb0hCRElzd0hLRDY?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：AI智能体迭代加速 产业重心转向应用价值挖掘。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：AI智能体迭代加速 产业重心转向应用价值挖掘",
+          "后续可继续关注官方发布、模型或产品能力、上线时间、商业化、监管与行业反馈。"
+        ]
+      },
+      {
+        "category": "AI",
+        "title": "豆包座舱助手双擎版赋能AIVA ME7提升智能出行体验",
+        "summary": "",
+        "source": "新华网",
+        "published_at": "2026-12-18T19:16:47+08:00",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZFczYlN0LUFnYnpLSzk0aEM3Z2VtXzlrNTE5TGRJd0lBZ2I3VUpVQ2tKeUllVE45cS1ENnNONnNxb3JwSVgxUmR4ckFCaS05WEE3VTlSNUFsZmJCUS1weW5YWHhIV1BtMHF0Qko4VjBtQ0V1S2p4U0lBN2g4WlRZTE5vbEc?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：豆包座舱助手双擎版赋能AIVA ME7提升智能出行体验。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：豆包座舱助手双擎版赋能AIVA ME7提升智能出行体验",
+          "后续可继续关注官方发布、模型或产品能力、上线时间、商业化、监管与行业反馈。"
+        ]
+      },
+      {
+        "category": "AI",
+        "title": "美国一AI染上“大厂病”，一天请示61435次，还招了11个智能体当“文员”走流程，马斯克吐槽：纯属添乱",
+        "summary": "",
+        "source": "中国新闻网",
+        "published_at": "2026-12-18T21:58:56+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFXzZJMmJGUTA2VlRnbXRqZFFTZmhmX05DYVVEYjRzdWhHaXIyWlExOEduVkFXeGg0bndmbktVaEl3M0k5aENOcTJUWnJ6UlZWZjRzQmFCZ215OXNpNlNUc1RFekZzdXR6?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "中国新闻网这篇报道主要讲的是：美国一AI染上“大厂病”，一天请示61435次，还招了11个智能体当“文员”走流程，马斯克吐槽：纯属添乱。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：美国一AI染上“大厂病”，一天请示61435次，还招了11个智能体当“文员”走流程，马斯克吐槽：纯属添乱",
+          "后续可继续关注官方发布、模型或产品能力、上线时间、商业化、监管与行业反馈。"
+        ]
+      },
+      {
+        "category": "AI",
+        "title": "学习进行时丨习近平主席指引智能技术发展“以人为本、向上向善”",
+        "summary": "【学习进行时】“不管是人工智能还是超级智能，都应该秉持以人为本、向上向善理念，确保其始终成为人类的可控可信工具，始终有利于生产力发展和社会进步，始终有利于提高人民生活水平，始终有利于世界和平稳定。” 日前，习近平主席在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的重要讲话中，为智能技…",
+        "source": "新华网",
+        "published_at": "2026-12-18T20:01:59+08:00",
+        "url": "https://www.news.cn/politics/xxjxs/20261218/695d669aa5c644a9a73a30b01e6ae1bc/c.html",
+        "image_url": "http://www.bing.com/th?id=ONUT.x7fj2nbtzACbUw1zzN-j_Q&pid=News",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：学习进行时丨习近平主席指引智能技术发展“以人为本、向上向善”。【学习进行时】“不管是人工智能还是超级智能，都应该秉持以人为本、向上向善理念，确保其始终成为人类的可控可信工具，始终有利于生产力发展和社会进步，始终有利于提高人民生活水平，始终有利于世界和平稳定。“以人为本、向上向善”，彰显中国发展智能技术的价值立场和负责任的大国担当。当地时间12月15日，国家主席习近平在迈阿密继续出席二十国集团领导人第二十一次峰会，围绕“能源富足”和“创新”议题发表重要讲话。2026年9月，习近平主席出席金砖国家领导人第十八次会晤第二阶段会议并发表重要讲话，强调要“秉持以人为本、向上向善理念，加快形成具有广泛共识的全球人工智能治理框架”。2026年7月，习近平主席在2026世界人工智能大会暨人工智能全球治理高级别会议开幕式上指出，各国应当秉持以人为本、向上向善理念，让人工智能成为促进共同繁荣、维护共同安全的一个重要动力源，携手构建公正合理的全球人工智能治理体系。",
+        "key_points": [
+          "核心事件：学习进行时丨习近平主席指引智能技术发展“以人为本、向上向善”",
+          "【学习进行时】“不管是人工智能还是超级智能，都应该秉持以人为本、向上向善理念，确保其始终成为人类的可控可信工具，始终有利于生产力发展和社会进步，始终有利于提高人民生活水平，始终有利于世界和平稳定",
+          "“以人为本、向上向善”，彰显中国发展智能技术的价值立场和负责任的大国担当",
+          "当地时间12月15日，国家主席习近平在迈阿密继续出席二十国集团领导人第二十一次峰会，围绕“能源富足”和“创新”议题发表重要讲话",
+          "2026年9月，习近平主席出席金砖国家领导人第十八次会晤第二阶段会议并发表重要讲话，强调要“秉持以人为本、向上向善理念，加快形成具有广泛共识的全球人工智能治理框架”"
+        ]
+      },
+      {
+        "category": "AI",
+        "title": "路透：华为力争明年AI芯片出货量倍增，存储芯片短缺构成挑战",
+        "summary": "",
+        "source": "DW.com",
+        "published_at": "2026-12-18T21:29:29+08:00",
+        "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQRk9ZTEdhSmhfSEcybnFtV0lHNnd5Z2R1SzhJSDdTZVZBOUdJNk10QURIbm1GdzhpUnBkMnVNU0w3dk5lTEszOWNENV9PaVdwR29KSHpqMWpzYlpqbHBJYlFPXzdxd1A0U3hhdk0zVlZtMjVneDlBMVJzUzR5THNEV2U0b29sN3dMdjVqWG4tNzdVZHFEa1E0V3JGTzU5dEtDME15dmtPSDJyczZPVHJhOHFkMFVFdG03ckQ2X0xKLUN5TmNqYlo5WWplOVBab1FmNVBIMmxyM1dkaDlUbFU3U0kwX2pUZU9qczh2Sm1tWmZXWnRJbzhaSXA4SEpOaTJUZGdOT3FycXdkUEpHa3BvRGVUWTZJcmxMWEVsOEdzNElnbmRON1c3dXdnQ3ZIX0M5aTBoZGdhSzQ3dTZaSmx0bnd6MTlTTld4Y3d0RW4zUnBuME41OXRBaDU3cGpwMHFTVXNWOU5LOElyTkHSAesCQVVfeXFMUGlkcmpPSk1DTUExTnBSMUtfZ2hZcmtlZ0w4b3g4VTE0ZW1UM2poUkxoeWsya0l5SmNGb0tEYXhNR2s2cEpEeGRMenBEdHpNalNCb1NtdmloTWJmY29XZEJFX05pQVRtOUNIZnF2eEtmWTM5ZzVHNmRNM2otYTBZM0RSdncxRlBKWFN0UnZJUFZ1Q3k0OVZWb1JaZU96RldUMWtmYThWTm1qTkpzekRZM0pRQzB0YzFrX2F1ZW1qeWZJNXF2cl9pX2VuSmtwcUNkYnFZS2ZhcERBLWRpWE1oMGpGU09Nb3JqOUkwMEFLSjhUT2Q5S1p3S2dvbms0clhfOEFRVkpoMGcxZWp0LUpBYkpHc0JWYmVxUlE5d2lVSUZUSEYwdXZnVXBHZkhLeXo2akVQY3MyZVdVRVZaRzdKZ3g0UVlVMkhEX3lpbThsTDlEX190cW5BdHJZdTJpcHJzMC1PeDlVSEt6MWhn?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": false,
+        "quick_summary": "DW.com这篇报道主要讲的是：路透：华为力争明年AI芯片出货量倍增，存储芯片短缺构成挑战。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：路透：华为力争明年AI芯片出货量倍增，存储芯片短缺构成挑战",
+          "后续可继续关注官方发布、模型或产品能力、上线时间、商业化、监管与行业反馈。"
+        ]
+      },
+      {
+        "category": "AI",
+        "title": "西安高新区：锚定“人工智能+”新赛道",
+        "summary": "12月16日，由中共西安市委宣传部、西安高新区党工委宣传部共同主办的“锚定前沿谋赛道 高质量发展看高新”调研采风活动在西安高新区启动。中央、省市媒体及网络自媒体代表走进园区企业生产一线，实地探访当地人工智能产业发展实践。 作为西部地区重要的科技创新策源地，西安高新区把人工智能作为战略性新兴产业…",
+        "source": "新华网",
+        "published_at": "2026-12-18T14:51:59+08:00",
+        "url": "http://www.sn.xinhuanet.com/20261218/85c4500aa7d8409fbee3705b22946b2a/c.html",
+        "image_url": "http://www.bing.com/th?id=ONUT.j1GSqN0xh9XKCk8-v4gdsQ&pid=News",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：西安高新区：锚定“人工智能+”新赛道。12月16日，由中共西安市委宣传部、西安高新区党工委宣传部共同主办的“锚定前沿谋赛道 高质量发展看高新”调研采风活动在西安高新区启动。中央、省市媒体及网络自媒体代表走进园区企业生产一线，实地探访当地人工智能产业发展实践。作为西部地区重要的科技创新策源地，西安高新区把人工智能作为战略性新兴产业优先布局方向，不断夯实算力底座，集聚创新资源，开放应用场景，补齐算法、算力、数据、人才、资本全链条要素，推动一批实验室科研成果加速走向市场应用，在“人工智能+”新赛道上积蓄发展动能。企业产品广泛应用于光伏、锂电、3C电子等高端制造领域，在光伏行业视觉检测市场占有率超过75%。依托高校科研成果转化而来的臻泰智能，将脑机接口、虚拟现实与机器人控制技术结合，为脑卒中、脊髓损伤患者开展康复训练，相关设备已进入全国500余家标杆三甲医院，惠及数十万名患者。",
+        "key_points": [
+          "核心事件：西安高新区：锚定“人工智能+”新赛道",
+          "12月16日，由中共西安市委宣传部、西安高新区党工委宣传部共同主办的“锚定前沿谋赛道 高质量发展看高新”调研采风活动在西安高新区启动",
+          "中央、省市媒体及网络自媒体代表走进园区企业生产一线，实地探访当地人工智能产业发展实践",
+          "作为西部地区重要的科技创新策源地，西安高新区把人工智能作为战略性新兴产业优先布局方向，不断夯实算力底座，集聚创新资源，开放应用场景，补齐算法、算力、数据、人才、资本全链条要素，推动一批实验室科研成果加速走向市场应用，在…",
+          "企业产品广泛应用于光伏、锂电、3C电子等高端制造领域，在光伏行业视觉检测市场占有率超过75%"
+        ]
+      },
+      {
+        "category": "AI",
+        "title": "AI颠覆生物学？Anthropic发布数百条猜想 阿莫代伊：实验成功率可达80%",
+        "summary": "",
+        "source": "财联社",
+        "published_at": "2026-12-18T15:14:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBiY3NqYkZPZmE0M2ZMV05YQ1FVQ2hTZHdnWUtHU0NMamxnU3g5S1dGZm4weU40Rk9oRW1ybE9pSlhfVnlQOTI2OA?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "财联社这篇报道主要讲的是：AI颠覆生物学？Anthropic发布数百条猜想 阿莫代伊：实验成功率可达80%。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：AI颠覆生物学？Anthropic发布数百条猜想 阿莫代伊：实验成功率可达80%",
+          "后续可继续关注官方发布、模型或产品能力、上线时间、商业化、监管与行业反馈。"
+        ]
+      },
+      {
+        "category": "AI",
+        "title": "OpenAI推出支持全双工视频的GPT-Live-1.2",
+        "summary": "",
+        "source": "东方财富",
+        "published_at": "2026-12-19T00:14:02+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LU2YyeE9BMHRGNXEyYzV5aWZLUnl5V3gwNzlrVEpDZFFRS2Z5X0VQXzlnRVI0VXFHOXg2OHVKMHVQd1JzRjlvbHRBOFFkakpZbHBpeVJ1NUdWRmx6TWF1a0VENA?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": false,
+        "quick_summary": "东方财富这篇报道主要讲的是：OpenAI推出支持全双工视频的GPT-Live-1.2。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：OpenAI推出支持全双工视频的GPT-Live-1.2",
+          "后续可继续关注官方发布、模型或产品能力、上线时间、商业化、监管与行业反馈。"
+        ]
+      },
+      {
+        "category": "AI",
+        "title": "消息人士：华为计划2027年AI芯片出货量翻番，但存储芯片短缺恐成关键瓶颈",
+        "summary": "",
+        "source": "RFI",
+        "published_at": "2026-12-18T17:31:38+08:00",
+        "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxQbUZPaEw0ZHpIcHZpRFZMcDVkdEE3MkE5UUVNUjNhZElrRDBxRVZYR1ExMUEyczg2d0NMbnQ4cFVMbGhLNGszQ1UyOWI0Y3FGa1JuRk54X1hpUWxBV0lLRnJFdzRwMG9PNWJQNFloVHYtWDl1dGRORHdqaUdjWnVkdElxZVRhZHh0eFllZzNCbWR0QXRDZU5YWFBZM0NzWHZXazVjUmRLelFyUmRMSzJlQUdWaGRvUGU2cFJEWGdFNmZTU2JjVGx1ZG9jNG9DMGNpd05sUllLNWFlUnRTYk9KSVY4VWRUX3VzNGlJd3AzUVE3VWNzYWhhTDRFNHAzV1RrOXVqQk5tZUprckFXMVAtWXh0aFZVdGY1VUQ2cHo0WVJrMFhtV2hBVXBQNUtDdmwtQUpjTDRYQTRVQVhiNFZHY3hnYTNMTjB2VE95MnpJcV9CdVQ4U3VTZ2RnakdNc2RjVUZxSGV0SFVNaFVUdGI4Y19CODJHb1BrYVF4QndLd05KVEx0R0JOekkyaXQ1YTRyUFlNUEZZc3Y4bXdHNTFNNHMxOFBMblRzcXEtZ2IzanZ1c3o4N3NnSV9PbWJiSjR2T0YyV0lqdXdNaUhqc0NIM2FFSDhnOWpSczNzLTdIN3Z2OVp6UlVabXliUFhJOG1EaF9Mbg?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": false,
+        "quick_summary": "RFI这篇报道主要讲的是：消息人士：华为计划2027年AI芯片出货量翻番，但存储芯片短缺恐成关键瓶颈。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：消息人士：华为计划2027年AI芯片出货量翻番，但存储芯片短缺恐成关键瓶颈",
+          "后续可继续关注官方发布、模型或产品能力、上线时间、商业化、监管与行业反馈。"
+        ]
+      }
+    ]
   },
   "markets": [
     {
       "name": "黄金",
       "symbol": "GC=F",
-      "price": "788.27",
+      "price": "788.36",
       "unit": "元/克",
-      "change_pct": -2.17,
-      "note": "人民币换算 · 美元兑人民币 6.6932 · Yahoo Finance 延迟行情",
+      "change_pct": -2.16,
+      "note": "人民币换算 · 美元兑人民币 6.6940 · Yahoo Finance 延迟行情",
       "previous_price": "805.79",
       "currency": "CNY"
     },
     {
       "name": "白银",
       "symbol": "SI=F",
-      "price": "9173.61",
+      "price": "9239.27",
       "unit": "元/千克",
-      "change_pct": -1.86,
-      "note": "人民币换算 · 美元兑人民币 6.6932 · Yahoo Finance 延迟行情",
+      "change_pct": -1.16,
+      "note": "人民币换算 · 美元兑人民币 6.6940 · Yahoo Finance 延迟行情",
       "previous_price": "9347.31",
       "currency": "CNY"
     },
     {
       "name": "WTI原油",
       "symbol": "CL=F",
-      "price": "537.80",
+      "price": "541.88",
       "unit": "元/桶",
-      "change_pct": -1.68,
-      "note": "人民币换算 · 美元兑人民币 6.6932 · Yahoo Finance 延迟行情",
+      "change_pct": -0.94,
+      "note": "人民币换算 · 美元兑人民币 6.6940 · Yahoo Finance 延迟行情",
       "previous_price": "547.01",
       "currency": "CNY"
     },
     {
       "name": "布伦特原油",
       "symbol": "BZ=F",
-      "price": "583.85",
+      "price": "588.54",
       "unit": "元/桶",
-      "change_pct": -2.97,
-      "note": "人民币换算 · 美元兑人民币 6.6932 · Yahoo Finance 延迟行情",
+      "change_pct": -2.19,
+      "note": "人民币换算 · 美元兑人民币 6.6940 · Yahoo Finance 延迟行情",
       "previous_price": "601.71",
       "currency": "CNY"
     },
     {
       "name": "天然气",
       "symbol": "NG=F",
-      "price": "23.89",
+      "price": "23.93",
       "unit": "元/百万英热单位",
-      "change_pct": -1.29,
-      "note": "人民币换算 · 美元兑人民币 6.6932 · Yahoo Finance 延迟行情",
+      "change_pct": -1.14,
+      "note": "人民币换算 · 美元兑人民币 6.6940 · Yahoo Finance 延迟行情",
       "previous_price": "24.21",
       "currency": "CNY"
     },
     {
       "name": "铜",
       "symbol": "HG=F",
-      "price": "80.23",
+      "price": "80.46",
       "unit": "元/千克",
-      "change_pct": 0.2,
-      "note": "人民币换算 · 美元兑人民币 6.6932 · Yahoo Finance 延迟行情",
+      "change_pct": 0.49,
+      "note": "人民币换算 · 美元兑人民币 6.6940 · Yahoo Finance 延迟行情",
       "previous_price": "80.06",
       "currency": "CNY"
     }
   ],
   "market_currency": "CNY",
-  "usd_cny": 6.6932
+  "usd_cny": 6.694
 }
