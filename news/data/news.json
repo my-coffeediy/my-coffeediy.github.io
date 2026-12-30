@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-30T03:48:32.276971+08:00",
-  "markets_updated_at": "2026-12-30T03:48:32.276971+08:00",
+  "updated_at": "2026-12-30T11:59:40.988319+08:00",
+  "markets_updated_at": "2026-12-30T11:59:40.988319+08:00",
   "top5": [
+    {
+      "title": "云南大理州巍山县发生3.1级地震，震源深度8千米",
+      "summary": "央视网报道，云南大理州巍山县发生3.1级地震，震源深度8千米。目前可确认的信息以相关部门和权威媒体后续发布为准。",
+      "category": "国内",
+      "source": "央视网",
+      "published_at": "2026-12-30T08:57:50+08:00",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yMjF3ZDNSRTF2dnJ4Tm9IeGJuRndUQ3lzNjRxampqdEFuWnhqYTlFcm1iVFFiVlVDVTdXd29Hc0ZVSDRSVE5LU2VrNm9oVXBzZFhEMzcwMXVhZ0kwRHBsTk5Nd2t0YTlZbEJfM3RtZE9UWkNFTzItYQ?oc=5",
+      "image_url": "",
+      "quick_summary": "央视网这篇报道主要讲的是：云南大理州巍山县发生3.1级地震，震源深度8千米。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+      "key_points": [
+        "核心事件：云南大理州巍山县发生3.1级地震，震源深度8千米",
+        "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
+      ]
+    },
     {
       "title": "国家统计局：2025年全国旅游及相关产业增加值占GDP比重为4.48%",
       "summary": "央视网报道，国家统计局：2025年全国旅游及相关产业增加值占GDP比重为4.48%。新华财经北京12月29日电 国家统计局12月29日发布的数据显示，经核算，2025年全国旅游及相关产业增加值为62714亿元，占国内生产总值（GDP）的比重为4.48%，比上年提高0.13个百分点。",
@@ -14,20 +28,6 @@
       "key_points": [
         "核心事件：国家统计局：2025年全国旅游及相关产业增加值占GDP比重为4.48%",
         "新华财经北京12月29日电 国家统计局12月29日发布的数据显示，经核算，2025年全国旅游及相关产业增加值为62714亿元，占国内生产总值（GDP）的比重为4.48%，比上年提高0.13个百分点",
-        "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
-      ]
-    },
-    {
-      "title": "国家统计局：2025年全国文化及相关产业增加值占GDP比重为4.75%",
-      "summary": "央视网报道，国家统计局：2025年全国文化及相关产业增加值占GDP比重为4.75%。目前可确认的信息以相关部门和权威媒体后续发布为准。",
-      "category": "国内",
-      "source": "央视网",
-      "published_at": "2026-12-29T15:26:00+08:00",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yVTNvT2EzaFU1SGlPNkZDZE4zUEJxT0JWeTVWX2hCbmxDdGc1OFVnZFpJQ050ZW16b2lOWndSTXdRRDhpMEFRV2VVa0xUSDlTR1NkeWZ2amF0VFZ3LUJ0eXpnUzgtRld3OGR6S2JORkpTaS1PdDIyMFhMNA?oc=5",
-      "image_url": "",
-      "quick_summary": "央视网这篇报道主要讲的是：国家统计局：2025年全国文化及相关产业增加值占GDP比重为4.75%。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
-      "key_points": [
-        "核心事件：国家统计局：2025年全国文化及相关产业增加值占GDP比重为4.75%",
         "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
       ]
     },
@@ -81,6 +81,22 @@
     "china": [
       {
         "category": "国内",
+        "title": "云南大理州巍山县发生3.1级地震，震源深度8千米",
+        "summary": "",
+        "source": "央视网",
+        "published_at": "2026-12-30T08:57:50+08:00",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yMjF3ZDNSRTF2dnJ4Tm9IeGJuRndUQ3lzNjRxampqdEFuWnhqYTlFcm1iVFFiVlVDVTdXd29Hc0ZVSDRSVE5LU2VrNm9oVXBzZFhEMzcwMXVhZ0kwRHBsTk5Nd2t0YTlZbEJfM3RtZE9UWkNFTzItYQ?oc=5",
+        "image_url": "",
+        "hot": true,
+        "verified": true,
+        "quick_summary": "央视网这篇报道主要讲的是：云南大理州巍山县发生3.1级地震，震源深度8千米。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：云南大理州巍山县发生3.1级地震，震源深度8千米",
+          "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
+        ]
+      },
+      {
+        "category": "国内",
         "title": "国家统计局：2025年全国旅游及相关产业增加值占GDP比重为4.48%",
         "summary": "新华财经北京12月29日电 国家统计局12月29日发布的数据显示，经核算，2025年全国旅游及相关产业增加值为62714亿元，占国内生产总值（GDP）的比重为4.48%，比上年提高0.13个百分点。",
         "source": "央视网",
@@ -99,17 +115,18 @@
       {
         "category": "国内",
         "title": "国家统计局：2025年全国文化及相关产业增加值占GDP比重为4.75%",
-        "summary": "",
+        "summary": "国家统计局12月29日消息，经核算，2025年全国文化及相关产业增加值为66494亿元，占国内生产总值（GDP）的比重为4.75%，比上年提高0.14个百分点。 分行业看，2025年，文化服务业增加值为46604亿元，占文化及相关产业增加值的比重为70.1%，比上年提高0.4个百分点；文化制造…",
         "source": "央视网",
         "published_at": "2026-12-29T15:26:00+08:00",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yVTNvT2EzaFU1SGlPNkZDZE4zUEJxT0JWeTVWX2hCbmxDdGc1OFVnZFpJQ050ZW16b2lOWndSTXdRRDhpMEFRV2VVa0xUSDlTR1NkeWZ2amF0VFZ3LUJ0eXpnUzgtRld3OGR6S2JORkpTaS1PdDIyMFhMNA?oc=5",
         "image_url": "",
         "hot": false,
         "verified": true,
-        "quick_summary": "央视网这篇报道主要讲的是：国家统计局：2025年全国文化及相关产业增加值占GDP比重为4.75%。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "quick_summary": "央视网这篇报道主要讲的是：国家统计局：2025年全国文化及相关产业增加值占GDP比重为4.75%。国家统计局12月29日消息，经核算，2025年全国文化及相关产业增加值为66494亿元，占国内生产总值（GDP）的比重为4.75%，比上年提高0.14个百分点。分行业看，2025年，文化服务业增加值为46604亿元，占文化及相关产业增加值的比重为70.1%，比上年提高0.4个百分点；",
         "key_points": [
           "核心事件：国家统计局：2025年全国文化及相关产业增加值占GDP比重为4.75%",
-          "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
+          "国家统计局12月29日消息，经核算，2025年全国文化及相关产业增加值为66494亿元，占国内生产总值（GDP）的比重为4.75%，比上年提高0.14个百分点",
+          "分行业看，2025年，文化服务业增加值为46604亿元，占文化及相关产业增加值的比重为70.1%，比上年提高0.4个百分点"
         ]
       },
       {
@@ -132,22 +149,6 @@
       },
       {
         "category": "国内",
-        "title": "波兰发生列车与罐车相撞事故致1死1伤",
-        "summary": "",
-        "source": "新华网",
-        "published_at": "2026-12-29T23:58:44+08:00",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SSW9wNkNIVEd2cWZueDQ4dE1HY1NCenFYTUJyUEhfNHlpQVNrODJpSlB5eUlaNGdqdDM4TS0zQ3hZel91enBrYmRxc3pncVczUUZBQ01DMkhLYkZYc0dJMUpfRWlLRFctcUxJblhHLWM0SGdXOVNkU3R3X25MSkU?oc=5",
-        "image_url": "https://ts2.mm.bing.net/th?id=OIP.12pLEL_Hbx6ACv-wH_IgkwAAAA&pid=15.1",
-        "hot": true,
-        "verified": true,
-        "quick_summary": "新华网这篇报道主要讲的是：波兰发生列车与罐车相撞事故致1死1伤。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
-        "key_points": [
-          "核心事件：波兰发生列车与罐车相撞事故致1死1伤",
-          "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
-        ]
-      },
-      {
-        "category": "国内",
         "title": "云南临沧市耿马县发生3.3级地震，震源深度8千米",
         "summary": "",
         "source": "央视网",
@@ -164,18 +165,18 @@
       },
       {
         "category": "国内",
-        "title": "西藏那曲市巴青县发生3.1级地震，震源深度10千米",
-        "summary": "央视网消息：中国地震台网正式测定：12月29日11时32分在西藏那曲市巴青县（北纬32.46度，东经93.99度）发生3.1级地震，震源深度10千米。",
-        "source": "央视网",
-        "published_at": "2026-12-29T11:52:12+08:00",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VdmxjcU42cHVVUGZQM19MVTllZU82eTItdF9YdDBrcEVCWXlBaUZEanZTazFuVVY0NmxwS2s4OWQ2R21aTVFFLXZYYnJwck5yRXoxTFVkOEFXNEVqOGh0X2NwZDdrZ05KUHI4OFVuWThsZldsSlU4Tg?oc=5",
-        "image_url": "http://www.bing.com/th?id=ONUT.NU6E9KGrWYi9NHS1fTtT0w&pid=News",
+        "title": "波兰发生列车与罐车相撞事故致1死1伤",
+        "summary": "",
+        "source": "新华网",
+        "published_at": "2026-12-29T23:58:44+08:00",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SSW9wNkNIVEd2cWZueDQ4dE1HY1NCenFYTUJyUEhfNHlpQVNrODJpSlB5eUlaNGdqdDM4TS0zQ3hZel91enBrYmRxc3pncVczUUZBQ01DMkhLYkZYc0dJMUpfRWlLRFctcUxJblhHLWM0SGdXOVNkU3R3X25MSkU?oc=5",
+        "image_url": "",
         "hot": true,
         "verified": true,
-        "quick_summary": "央视网这篇报道主要讲的是：西藏那曲市巴青县发生3.1级地震，震源深度10千米。19 小时之前 · 中国地震台网正式测定：12月29日11时32分在西藏那曲市巴青县（北纬32.46度，东经93.99度）发生3.1级地震，震源深 …",
+        "quick_summary": "新华网这篇报道主要讲的是：波兰发生列车与罐车相撞事故致1死1伤。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
         "key_points": [
-          "核心事件：西藏那曲市巴青县发生3.1级地震，震源深度10千米",
-          "19 小时之前 · 中国地震台网正式测定：12月29日11时32分在西藏那曲市巴青县（北纬32.46度，东经93.99度）发生3.1级地震，震源深 …"
+          "核心事件：波兰发生列车与罐车相撞事故致1死1伤",
+          "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
         ]
       },
       {
@@ -197,18 +198,66 @@
       {
         "category": "国内",
         "title": "尼日利亚东南部发生坠机事故致4人死亡",
-        "summary": "新华社阿布贾12月29日电（记者洪泽华）尼日利亚航空和航天发展部29日说，该国东南部伊莫州28日发生一起坠机事故，造成4人死亡。 尼航空和航天发展部长费斯图斯·凯亚莫在一份声明中说，一架载有5人的ERJ-145型飞机28日晚在伊莫州首府奥韦里一座货运机场附近坠毁。",
+        "summary": "来源:新华社新华社阿布贾12月29日电（记者洪泽华）尼日利亚航空和航天发展部29日说，该国东南部伊莫州28日发生一起坠机事故，造成4人死亡。尼航空和航天发展部长费斯图斯·凯亚莫在一份声明中说，一架载有5人的ERJ-145型飞机28日晚在伊莫州首府奥韦里一座货运机场附近坠毁。",
         "source": "新华网",
         "published_at": "2026-12-29T18:01:50+08:00",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TU1MwSEQyaF9pNFhROHhYTS1OY3E3c0RZWFpBN3ZFSE1ubmNmQ2NXSkhJZzZwUklXMksxWUg3dTVhQUNjQTBodUhwMmVPdWt4RmVyVTFiaWxNRnkxNHNQeHRiRGQycmZpU0Zyank0cjZjWURTVEVz?oc=5",
         "image_url": "",
         "hot": true,
         "verified": true,
-        "quick_summary": "新华网这篇报道主要讲的是：尼日利亚东南部发生坠机事故致4人死亡。新华社阿布贾12月29日电（记者洪泽华）尼日利亚航空和航天发展部29日说，该国东南部伊莫州28日发生一起坠机事故，造成4人死亡。尼航空和航天发展部长费斯图斯·凯亚莫在一份声明中说，一架载有5人的ERJ-145型飞机28日晚在伊莫州首府奥韦里一座货运机场附近坠毁。",
+        "quick_summary": "新华网这篇报道主要讲的是：尼日利亚东南部发生坠机事故致4人死亡。来源:新华社新华社阿布贾12月29日电（记者洪泽华）尼日利亚航空和航天发展部29日说，该国东南部伊莫州28日发生一起坠机事故，造成4人死亡。尼航空和航天发展部长费斯图斯·凯亚莫在一份声明中说，一架载有5人的ERJ-145型飞机28日晚在伊莫州首府奥韦里一座货运机场附近坠毁。",
         "key_points": [
           "核心事件：尼日利亚东南部发生坠机事故致4人死亡",
-          "新华社阿布贾12月29日电（记者洪泽华）尼日利亚航空和航天发展部29日说，该国东南部伊莫州28日发生一起坠机事故，造成4人死亡",
+          "来源:新华社新华社阿布贾12月29日电（记者洪泽华）尼日利亚航空和航天发展部29日说，该国东南部伊莫州28日发生一起坠机事故，造成4人死亡",
           "尼航空和航天发展部长费斯图斯·凯亚莫在一份声明中说，一架载有5人的ERJ-145型飞机28日晚在伊莫州首府奥韦里一座货运机场附近坠毁"
+        ]
+      },
+      {
+        "category": "国内",
+        "title": "蒙古国北部发生车辆坠冰事故致7死",
+        "summary": "",
+        "source": "新华网",
+        "published_at": "2026-12-29T14:41:09+08:00",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pckowZXZ5NXVTUkYteF9RTjZQVTQ0bU8xSy1SZ3ZvSnJfVTBoOFV0c0RJZTRtb0VTbXNPYUoxQnRIamtHdjczQXVEQ1lqTXRCcnZVTDNBVXluNTBueEtZb1hjZXVBUjc0RUhiSWpSYnNNTFFDY2NR?oc=5",
+        "image_url": "",
+        "hot": true,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：蒙古国北部发生车辆坠冰事故致7死。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：蒙古国北部发生车辆坠冰事故致7死",
+          "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
+        ]
+      },
+      {
+        "category": "国内",
+        "title": "从多个产业增加值占GDP比重数据透视中国经济发展韧性 数字经济表现亮眼",
+        "summary": "",
+        "source": "央视网",
+        "published_at": "2026-12-30T09:51:25+08:00",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QbnlJZW5IN3pIWHZWdElyZDZ3LUgwclk0Sm9aMkJfUXFxdTNaMU0td0R6dFM5bEMwSFFLVXVEMFVrSG44UUlUb0FoTHRfNVp0RHJLdXVpanYtR1doRTVMNGxnUVM0SlctdHFwUkpFaXl3b1hKcU5KNQ?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "央视网这篇报道主要讲的是：从多个产业增加值占GDP比重数据透视中国经济发展韧性 数字经济表现亮眼。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：从多个产业增加值占GDP比重数据透视中国经济发展韧性 数字经济表现亮眼",
+          "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
+        ]
+      },
+      {
+        "category": "国内",
+        "title": "人民币市场汇价（12月30日）",
+        "summary": "",
+        "source": "新华网",
+        "published_at": "2026-12-30T10:18:35+08:00",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tNXpaRVBiU2NucEZROEl4WUh6QkdPZHZqdVpGNmRKamZyLUNOOEJsYWxMcXVSV1lqNm9Id2NVM2M1OWxkMnE3MHBQSk9HU1p4aXVBVFJNRzc2YzVTRTVadlB5bU1yang3Mk9qVVA3ZFUyemkwU0hJ?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：人民币市场汇价（12月30日）。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：人民币市场汇价（12月30日）",
+          "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
         ]
       },
       {
@@ -230,38 +279,6 @@
       },
       {
         "category": "国内",
-        "title": "2025年全国数字经济核心产业增加值占GDP比重为11.0%",
-        "summary": "",
-        "source": "新华网",
-        "published_at": "2026-12-29T18:28:04+08:00",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUHZLOHU1Z0FQVWhsZ29qWi1wc2p2WE9NazJBMzB5Y2dMM3ljaEhsVkJOOHI3TklBVllaVXZrUFlNTTBsTjVpM3oteFc5SzdrV1lkMmpINGUtendFSG5lSWxMLWExUTZjNXBDQ1JDbWZDX1dSbnpHbjJtU3FsVDZTdHZB?oc=5",
-        "image_url": "",
-        "hot": false,
-        "verified": true,
-        "quick_summary": "新华网这篇报道主要讲的是：2025年全国数字经济核心产业增加值占GDP比重为11.0%。12 小时之前 · 经核算，2025年全国数字经济核心产业增加值为153423亿元，占国内生产总值（GDP）的比重为11.0%。",
-        "key_points": [
-          "核心事件：2025年全国数字经济核心产业增加值占GDP比重为11.0%",
-          "12 小时之前 · 经核算，2025年全国数字经济核心产业增加值为153423亿元，占国内生产总值（GDP）的比重为11.0%"
-        ]
-      },
-      {
-        "category": "国内",
-        "title": "2025年全国农业及相关产业增加值占GDP比重为14.98%",
-        "summary": "",
-        "source": "新华网",
-        "published_at": "2026-12-29T17:19:35+08:00",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUGxYUDZQcG1YeGxyalBNbnJuRDB1X29NUkZrSVF6Y3k5WlZaTkNwMDB1dWw4aWFPRTBJTHBlZllDVXpDWUZyU0VpenZFVHltTDJELUtzYS1NaDV1aVpBVDZTek94RjlQd0RwWjkzQ1JvV1g0a2w0dWxaZjdNNW9JMHN3?oc=5",
-        "image_url": "",
-        "hot": false,
-        "verified": true,
-        "quick_summary": "新华网这篇报道主要讲的是：2025年全国农业及相关产业增加值占GDP比重为14.98%。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
-        "key_points": [
-          "核心事件：2025年全国农业及相关产业增加值占GDP比重为14.98%",
-          "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
-        ]
-      },
-      {
-        "category": "国内",
         "title": "美国务院敦促美公民重新考虑赴古巴旅行计划",
         "summary": "",
         "source": "新华网",
@@ -278,36 +295,18 @@
       },
       {
         "category": "国内",
-        "title": "李强会见缅甸总统敏昂莱",
-        "summary": "",
-        "source": "zm.china-embassy.gov.cn",
-        "published_at": "2026-12-29T15:53:00+08:00",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81aDJuUXBGZWU0S0FOZy1qYmZCaDNDb2xaMDBBTVNPY2cyQjlCYjJBSTc3VGhwZG1FNnRodjJDaEc0aWVqVVJTcGJQRXl1NHNZdE1LYTJVakVjV1E4ZUFUSlZDb1lPZWluSk53NXNSeTJTakFz?oc=5",
-        "image_url": "",
-        "hot": false,
-        "verified": true,
-        "quick_summary": "zm.china-embassy.gov.cn这篇报道主要讲的是：李强会见缅甸总统敏昂莱。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
-        "key_points": [
-          "核心事件：李强会见缅甸总统敏昂莱",
-          "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
-        ]
-      },
-      {
-        "category": "国内",
-        "title": "习言道｜习近平牵挂的林场：“塞上绿洲”展新颜",
+        "title": "习言道｜外国政要眼中的习近平",
         "summary": "",
         "source": "中国新闻网",
-        "published_at": "2026-12-29T14:02:00+08:00",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ncm1GeXM5TjEtb1Rray1BNjVacl9JZHIyNURhVjlZWmtMNE5oc3F0dWhhVUhjWWc0OWliUEpQb2dWckFyOTBSc0ZjQlRsclNkdlMyWDdGbnZRUFd4azEwa1haTjFUTExXaE5pVTQ5VmJ2SFZsUHc?oc=5",
+        "published_at": "2026-12-30T09:44:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHdnpqdERReHVheGN2WlZRbHl1aXVMOE8tZ1FhZFFKSm5aemFDUnR6TTUtdUhEVTM1dFcyT2dUTjUxQXhmQldPUkxmaVk4V3pqcWFDX3R2QzlCVGZ4aGxfbUQ3ZDhKdjBockQ4ZFQ0c2loNmpjNmc?oc=5",
         "image_url": "",
         "hot": false,
         "verified": true,
-        "quick_summary": "中国新闻网这篇报道主要讲的是：习言道｜习近平牵挂的林场：“塞上绿洲”展新颜。2023年6月，习近平总书记来到内蒙古巴彦淖尔市临河区国营新华林场考察，了解“三北”防护林体系工程建设情况，并实地察看正在治理的沙地。经过三代林场人60余年接续奋斗，这片曾由沙丘、荒滩与盐碱地覆盖的“沙海”彻底换了新颜，昔日的“不毛之地”变成了“塞上绿洲”，成为了各族群众交往交流交融的幸福家园。一、凡注明来源为\"正北方网\"、\"北方新报\"、\"内蒙古日报社\"、\"内蒙古日报社融媒体原创\"的所有文字、图 ...。",
+        "quick_summary": "中国新闻网这篇报道主要讲的是：习言道｜外国政要眼中的习近平。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
         "key_points": [
-          "核心事件：习言道｜习近平牵挂的林场：“塞上绿洲”展新颜",
-          "2023年6月，习近平总书记来到内蒙古巴彦淖尔市临河区国营新华林场考察，了解“三北”防护林体系工程建设情况，并实地察看正在治理的沙地",
-          "经过三代林场人60余年接续奋斗，这片曾由沙丘、荒滩与盐碱地覆盖的“沙海”彻底换了新颜，昔日的“不毛之地”变成了“塞上绿洲”，成为了各族群众交往交流交融的幸福家园",
-          "一、凡注明来源为\"正北方网\"、\"北方新报\"、\"内蒙古日报社\"、\"内蒙古日报社融媒体原创\"的所有文字、图 ..."
+          "核心事件：习言道｜外国政要眼中的习近平",
+          "后续可继续关注相关部门正式通报、政策执行范围、时间节点以及对民生和经济运行的实际影响。"
         ]
       }
     ],
@@ -331,96 +330,70 @@
       },
       {
         "category": "国际",
-        "title": "联合国安理会就古巴局势举行紧急会议",
-        "summary": "香港中通社12月29日电美国12月28日军事打击古巴后，联合国安理会定于12月29日就古巴局势举行紧急会议。 资料图为联合国总部外景。新华社图片 据联合国官方提供的安理会议程，就古巴局势举行紧急会议定于美东时间12月29日10时举行。 据悉，会议应安理会成员俄罗斯和中国提请召开。巴西总统卢拉2…",
+        "title": "俄导弹越境、军机侵犯领空 普京罕见承认 主动致电芬兰总统避免冲突升级",
+        "summary": "据德国之声报道，普京在此次通话中还承认，一架俄罗斯安-124型运输机曾在芬兰湾上空进入芬兰领空，持续约三分钟。不过，对于波兰指控俄罗斯无人机侵犯其领空一事，普京予以否认。",
+        "source": "DW.com",
+        "published_at": "2026-12-30T01:58:21+08:00",
+        "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOSUZWcDhKcFlEdmUzeUF4eEdHMlFXazVyM3o2NWNpSm5KYXd5T09mMG9uZGgtSzBGcE5ZTUhXOWp4aTJ3djlxcFJEQVhLMThtUllIb0ZtMlJ0VzdPQXQtRGFZWVhPTmNRekpPa2k4UHpNalZHMWF5X0Zna3R2LWFsXzZtWW9CN1dCdVZwVjlITkFld0hYQktEVkJPYVFpbFY1YlRXdk9hTGtXcjAwNGpxOHZ5V2I1MEpCWVBmNzRBWXMzYXJZQ19QeHZIVFAydzZzYS1kb3FpaS1EMXVzNXlpbFkwSDI3S0hrRDhkQ1FnbFBBYmVaR29ta3FlYldmd19HdU8yenB1bGdLQmVLZmlqajJXUFJnVmNsb0dxWXJiZjg?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.u00vaE6VFXIdTC_QFeW4PA&pid=News",
+        "hot": true,
+        "verified": false,
+        "quick_summary": "DW.com这篇报道主要讲的是：俄导弹越境、军机侵犯领空 普京罕见承认 主动致电芬兰总统避免冲突升级。据德国之声报道，普京在此次通话中还承认，一架俄罗斯安-124型运输机曾在芬兰湾上空进入芬兰领空，持续约三分钟。不过，对于波兰指控俄罗斯无人机侵犯其领空一事，普京予以否认。",
+        "key_points": [
+          "核心事件：俄导弹越境、军机侵犯领空 普京罕见承认 主动致电芬兰总统避免冲突升级",
+          "据德国之声报道，普京在此次通话中还承认，一架俄罗斯安-124型运输机曾在芬兰湾上空进入芬兰领空，持续约三分钟",
+          "不过，对于波兰指控俄罗斯无人机侵犯其领空一事，普京予以否认"
+        ]
+      },
+      {
+        "category": "国际",
+        "title": "特朗普称俄乌将交换1400名战俘于31日开始新年停火- 环球新闻",
+        "summary": "",
+        "source": "东南网",
+        "published_at": "2026-12-30T10:19:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHN3NRSHdhNVgzOUMwQm1YWkM5emhNRWtIcHcwV1NPUlI0emI4T2dpLUNXcy1PV2tZS1hQTkpFWnVXNUZiY09kdi1xcUd3THNYWkJJZjJVcU9wcXNrd3hmTG1Ddw?oc=5",
+        "image_url": "",
+        "hot": true,
+        "verified": false,
+        "quick_summary": "东南网这篇报道主要讲的是：特朗普称俄乌将交换1400名战俘于31日开始新年停火- 环球新闻。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：特朗普称俄乌将交换1400名战俘于31日开始新年停火- 环球新闻",
+          "后续可继续关注各方官方表态、局势是否升级，以及对能源、贸易和全球市场的外溢影响。"
+        ]
+      },
+      {
+        "category": "国际",
+        "title": "美国会民主党人不知对古行动 欲限制总统战争权力",
+        "summary": "",
         "source": "新华网",
-        "published_at": "2026-12-30T01:32:22+08:00",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNamQxU25FTEo2UE9CSmozY1pHc0p3YXp0c04wUDNmMXFaRFd1dXZ4UzJxd0VjbUU1Rld3NXQxZE13VUZHUENJZHVYZFVOdktGT3FwaThORDR1TzM0QnZodk1FamdvaEpxSWxiWHRqbFdHM3lzeFMxXzJhVXRXWU8wcWVoQWZrQQ?oc=5",
-        "image_url": "http://www.bing.com/th?id=ONUT.-rH3G8O7h1LDr6OPqPTNLQ&pid=News",
+        "published_at": "2026-12-29T15:55:25+08:00",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvcGtlU21UNGg1V3l4OWR0ZWpYc1FvNjBHR2lyQkY2TjZOemZ0QTE2YWlPVHJKMmFITGlhMFVJRjJNWEk2UDc0eDlMbzRRUV9IWjVGMjVxUEJnZ0pRM1h5OGdfV2VEZ2NLME00VEgxRVk4bUpkam5R?oc=5",
+        "image_url": "",
         "hot": true,
         "verified": true,
-        "quick_summary": "新华网这篇报道主要讲的是：联合国安理会就古巴局势举行紧急会议。香港中通社12月29日电美国12月28日军事打击古巴后，联合国安理会定于12月29日就古巴局势举行紧急会议。新华社图片 据联合国官方提供的安理会议程，就古巴局势举行紧急会议定于美东时间12月29日10时举行。据悉，会议应安理会成员俄罗斯和中国提请召开。",
+        "quick_summary": "新华网这篇报道主要讲的是：美国会民主党人不知对古行动 欲限制总统战争权力。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
         "key_points": [
-          "核心事件：联合国安理会就古巴局势举行紧急会议",
-          "香港中通社12月29日电美国12月28日军事打击古巴后，联合国安理会定于12月29日就古巴局势举行紧急会议",
-          "新华社图片 据联合国官方提供的安理会议程，就古巴局势举行紧急会议定于美东时间12月29日10时举行",
-          "据悉，会议应安理会成员俄罗斯和中国提请召开"
+          "核心事件：美国会民主党人不知对古行动 欲限制总统战争权力",
+          "后续可继续关注各方官方表态、局势是否升级，以及对能源、贸易和全球市场的外溢影响。"
         ]
       },
       {
         "category": "国际",
-        "title": "普京：美国对古巴动武违反国际法",
-        "summary": "俄罗斯总统网站29日发布消息说，俄总统普京当天与古巴国家主席迪亚斯-卡内尔通电话。 普京表示，美国对古巴采取武力行动违反国际法基本准则，俄方坚定支持古巴政府和人民。 俄罗斯总统网站说，双方还就进一步加强双边合作进行了讨论。 该文观点仅代表作者本人，搜狐号系信息发布平台，搜狐仅提供信息存储空间服务。",
-        "source": "新华网客户端",
-        "published_at": "2026-12-30T00:01:32+08:00",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOXzNVYndzVHVBcnk2VjNvdThKQ2libGh4NkF6ci1wNEdUTVpLQWV6U0QyeFo5OXRhY0lFWlhvcTdRRWExRFZLbHFSSWRkeXZsMDE0cFhrSFpyRGZOOHZpLVJwVmdRZFNhYkFSQldteUg0MDB6ekhuUFAzMDgzUjdtOGhaV25kZjF0U09ENDdhR3JVTkhad3dCLUtR?oc=5",
-        "image_url": "https://ts1.mm.bing.net/th?id=OIP.Z50vFvIQO37bkK4NfqscHAHaEK&pid=15.1",
-        "hot": false,
-        "verified": true,
-        "quick_summary": "新华网客户端这篇报道主要讲的是：普京：美国对古巴动武违反国际法。俄罗斯总统网站29日发布消息说，俄总统普京当天与古巴国家主席迪亚斯-卡内尔通电话。普京表示，美国对古巴采取武力行动违反国际法基本准则，俄方坚定支持古巴政府和人民。俄罗斯总统网站说，双方还就进一步加强双边合作进行了讨论。该文观点仅代表作者本人，搜狐号系信息发布平台，搜狐仅提供信息存储空间服务。",
-        "key_points": [
-          "核心事件：普京：美国对古巴动武违反国际法",
-          "俄罗斯总统网站29日发布消息说，俄总统普京当天与古巴国家主席迪亚斯-卡内尔通电话",
-          "普京表示，美国对古巴采取武力行动违反国际法基本准则，俄方坚定支持古巴政府和人民",
-          "俄罗斯总统网站说，双方还就进一步加强双边合作进行了讨论",
-          "该文观点仅代表作者本人，搜狐号系信息发布平台，搜狐仅提供信息存储空间服务"
-        ]
-      },
-      {
-        "category": "国际",
-        "title": "斯洛伐克总理会晤普京 吁俄乌增加停火次数",
-        "summary": "斯洛伐克所需的天然气和石油，很大一部分仍从俄罗斯进口。菲佐政府批评欧盟试图切断俄罗斯能源供应，认为此举将推高能源成本，使以制造业为主的斯洛伐克经济丧失竞争力。",
-        "source": "联合早报",
-        "published_at": "2026-12-29T10:39:44+08:00",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wdUU3UW1lZmFPYTdEdGRtd0pBTzRNZjZOQmdBYUtHaGtxMkRjd2t4WHJJT1hDdzV0ZW4xS2o4Q1J3bnRDS2QwN0pGSkJaZzRMZVdZWWJPOUxIMS0wYnZrRk5mVzk0VWZHMGw4?oc=5",
-        "image_url": "http://www.bing.com/th?id=ONUT.mMZgK48uHZjkbS-nYbVPvg&pid=News",
+        "title": "中方在联合国批美：一年发动三次战争 多国谴责美对古军事行动",
+        "summary": "中方在联合国批美：一年发动三次战争 多国谴责美对古军事行动。当地时间29日，联合国安理会就古巴局势举行紧急会议，多方谴责美国对古巴的军事打击。美方代表在会上辩护称美军打击的目标是对美国构成直接威胁的古巴导弹和无人机项目，但未提供任何证据支持这一说法。 古巴国家主席迪亚斯-卡内尔重申，古巴将坚定…",
+        "source": "中华网",
+        "published_at": "2026-12-30T10:31:12+08:00",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OSXRsTHBwWllfVF9ta0UtNXFFbTV1VUFkcGtLeXNHUDVZbF92TTFNSFl2YU8wVmJTa1JZNEg0Q0QwcmVhMy1lb0hacE5aRlQ2dUlzbEtIaTVvd01oOFZuUFhLNUFjR05VNjhqbDV4SHk?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.8hjWRK0USkekn7kcy3XdpA&pid=News",
         "hot": true,
         "verified": false,
-        "quick_summary": "联合早报这篇报道主要讲的是：斯洛伐克总理会晤普京 吁俄乌增加停火次数。斯洛伐克总理菲佐在莫斯科会晤俄罗斯总统普京时，建议俄罗斯和乌克兰更频繁地停火和交换战俘。路透社报道，菲佐星期一（12月28日）会后在脸书发布视频说：“在讨论乌克兰战争时，我多次向俄罗斯总统建议，像过去几天和几周那样，更频繁地停火和交换战俘。彭博社报道，这是菲佐2026年第二次到莫斯科与普京会面，也是他三年来第四次访问莫斯科。自俄罗斯2022年全面入侵乌克兰以来，欧盟成员国领导人鲜少访问莫斯科。普京在会谈前对菲佐说，他理解菲佐此行是为了维持双边关系而作出的个人决定，并认为此行也有助于为俄罗斯全面恢复与欧洲各国的关系奠定基础。",
+        "quick_summary": "中华网这篇报道主要讲的是：中方在联合国批美：一年发动三次战争 多国谴责美对古军事行动。当地时间29日，联合国安理会就古巴局势举行紧急会议，多方谴责美国对古巴的军事打击。美方代表在会上辩护称美军打击的目标是对美国构成直接威胁的古巴导弹和无人机项目，但未提供任何证据支持这一说法。古巴国家主席迪亚斯-卡内尔重申，古巴将坚定决心，团结一致抵御侵略。此前一天，美国总统特朗普曾威胁说，美方已做好准备，随时可以行动。古巴国家主席迪亚斯-卡内尔重申，古巴将坚定…",
         "key_points": [
-          "核心事件：斯洛伐克总理会晤普京 吁俄乌增加停火次数",
-          "斯洛伐克总理菲佐在莫斯科会晤俄罗斯总统普京时，建议俄罗斯和乌克兰更频繁地停火和交换战俘",
-          "路透社报道，菲佐星期一（12月28日）会后在脸书发布视频说：“在讨论乌克兰战争时，我多次向俄罗斯总统建议，像过去几天和几周那样，更频繁地停火和交换战俘",
-          "彭博社报道，这是菲佐2026年第二次到莫斯科与普京会面，也是他三年来第四次访问莫斯科",
-          "自俄罗斯2022年全面入侵乌克兰以来，欧盟成员国领导人鲜少访问莫斯科"
-        ]
-      },
-      {
-        "category": "国际",
-        "title": "普京确认俄导弹进入芬兰领空 俄方将彻查",
-        "summary": "【中新网12月29日电】据俄新社当地时间28日报道，俄罗斯总统普京表示，一枚俄罗斯导弹因技术故障偏离预定路线，误入芬兰领空并落在芬兰境内，俄方将彻查此事。他已与芬兰总统斯图布通话讨论了这一事件。 据报道，普京证实涉事导弹为KH-101空射巡航导弹，并表示此事并非俄方蓄意所为。 普京称，俄军发现…",
-        "source": "Shangbao Indonesia",
-        "published_at": "2026-12-29T20:46:00+08:00",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRFl2M2hhT3dfQnZkVnZMWDJmSXNpVzVSVXpjOFEtQk8yc3ZVcnY1Mm9UT2lMTDFaWXdyY3pwYWxtY3o0OW5vRXVHMUEzTGpEVHBHWGp5c2M5TW1ZejBvSWJSSF9Lb3FmM3BCTmhuSHlqSUZrM05DTlFzN1dRS2hrdzRFcWpldw?oc=5",
-        "image_url": "http://www.bing.com/th?id=ONUT.LHQvHXgcB4Sr4-wRr06B1g&pid=News",
-        "hot": false,
-        "verified": false,
-        "quick_summary": "Shangbao Indonesia这篇报道主要讲的是：普京确认俄导弹进入芬兰领空 俄方将彻查。12月24日拍摄的芬兰皮海耶尔维一处坠落地点。（路透社） 【中新网12月29日电】据俄新社当地时间28日报道，俄罗斯总统普京表示，一枚俄罗斯导弹因技术故障偏离预定路线，误入芬兰领空并落在芬兰境内，俄方将彻查此事。据报道，普京证实涉事导弹为KH-101空射巡航导弹，并表示此事并非俄方蓄意所为。此前报道，芬兰国防军23日表示，一飞行物当天越过芬兰东部边境进入芬兰领空，随后被芬兰空军战机在该国中部皮赫蒂普达斯市东北约20公里处击落。【中新网12月29日电】据俄新社当地时间28日报道，俄罗斯总统普京表示，一枚俄罗斯导弹因技术故障偏离预定路线，误入芬兰领空并落在芬兰境内，俄方将彻查此事。",
-        "key_points": [
-          "核心事件：普京确认俄导弹进入芬兰领空 俄方将彻查",
-          "12月24日拍摄的芬兰皮海耶尔维一处坠落地点",
-          "（路透社） 【中新网12月29日电】据俄新社当地时间28日报道，俄罗斯总统普京表示，一枚俄罗斯导弹因技术故障偏离预定路线，误入芬兰领空并落在芬兰境内，俄方将彻查此事",
-          "据报道，普京证实涉事导弹为KH-101空射巡航导弹，并表示此事并非俄方蓄意所为",
-          "此前报道，芬兰国防军23日表示，一飞行物当天越过芬兰东部边境进入芬兰领空，随后被芬兰空军战机在该国中部皮赫蒂普达斯市东北约20公里处击落"
-        ]
-      },
-      {
-        "category": "国际",
-        "title": "一文读懂丨美国袭击古巴24小时",
-        "summary": "当地时间28日3时许（北京时间15时许），一连串巨响打破古巴哈瓦那港深夜的寂静，海岸线上腾起团团火光。当天，美国总统特朗普在社交媒体上称，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目。美国袭击古巴已过去24小时，这一天里，到底发生了什么？ 哈瓦那深夜巨响 新华社记者28日凌晨在古…",
-        "source": "新华网客户端",
-        "published_at": "2026-12-29T18:36:13+08:00",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR1VVclppOGV1d0VROTRHZTRoVVNzZTlfdlFQZmlMQjNCSF9TcmZwa0FzWjU4aVVaOW5OY09zRzNHU1g2NHBPVUlTOVVVMXpnSUc1djkwcG51RzJNYjdJZzhzV2x0MFF3aTBxVUlzQkp5bVRhZzRJbmN1VjJIWXY3VDc1elNQcTluRlE2T3dLOXNRemEyMnRfS3Rn?oc=5",
-        "image_url": "https://ts2.mm.bing.net/th?id=OIP.dTxQAEFnVtd0EFMwSxez1QHaE8&pid=15.1",
-        "hot": false,
-        "verified": true,
-        "quick_summary": "新华网客户端这篇报道主要讲的是：一文读懂丨美国袭击古巴24小时。当地时间28日3时许（北京时间15时许），一连串巨响打破古巴哈瓦那港深夜的寂静，海岸线上腾起团团火光。当天，美国总统特朗普在社交媒体上称，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目。美国袭击古巴已过去24小时，这一天里，到底发生了什么？哈瓦那深夜巨响 新华社记者28日凌晨在古…",
-        "key_points": [
-          "核心事件：一文读懂丨美国袭击古巴24小时",
-          "当地时间28日3时许（北京时间15时许），一连串巨响打破古巴哈瓦那港深夜的寂静，海岸线上腾起团团火光",
-          "当天，美国总统特朗普在社交媒体上称，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目",
-          "美国袭击古巴已过去24小时，这一天里，到底发生了什么",
-          "哈瓦那深夜巨响 新华社记者28日凌晨在古…"
+          "核心事件：中方在联合国批美：一年发动三次战争 多国谴责美对古军事行动",
+          "当地时间29日，联合国安理会就古巴局势举行紧急会议，多方谴责美国对古巴的军事打击",
+          "美方代表在会上辩护称美军打击的目标是对美国构成直接威胁的古巴导弹和无人机项目，但未提供任何证据支持这一说法",
+          "古巴国家主席迪亚斯-卡内尔重申，古巴将坚定决心，团结一致抵御侵略",
+          "此前一天，美国总统特朗普曾威胁说，美方已做好准备，随时可以行动"
         ]
       },
       {
@@ -428,7 +401,7 @@
         "title": "2026两岸四地回顾：习特四度会晤、军方高层整肃、重大国安判刑、九合一选举",
         "summary": "这一年，中美领导人前所未有地四度会面，中国军政高层剧烈洗牌；港澳法庭写下多个关键的国安案判决；宏福苑大火过后，人们在伤痕中持续寻找公义。与此同时，也有台股创新高、港产太空人专家升空与中国动画《牛来》意外爆红的振奋时刻。",
         "source": "BBC",
-        "published_at": "2026-12-29T19:09:49+08:00",
+        "published_at": "2026-12-30T03:30:00+08:00",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qVGU2SXdUTklEbUNaVW5sTjh5djVXdFc2Umg1Zm45SHFhbG9Ua0FXZmI3QkJiR2twSHhoWDNaY09vWXhfUHFTUnIzUjhqa0lhdmdmMUs2Qm4waXFXa0o2UExXbkRSY2PSAWxBVV95cUxQRjNqeFNYcWxhTVA1MHRKclRwa3VJekNzUG94eGprRHpyR295cFhyWHM4Zmt0Y3lReGhmdjk3RVI5RUFudGVUeUFKTGVSd3NsLXJhcXFYSFdTTVRjSGdfbmlkd1h4Tlg2aUQxMXQ?oc=5",
         "image_url": "http://www.bing.com/th?id=ONUT.QlihrKr-sWMphxoDAvMp6w&pid=News",
         "hot": false,
@@ -444,39 +417,74 @@
       },
       {
         "category": "国际",
-        "title": "特朗普选择有限度空袭古巴，但下一步行动仍不明朗",
-        "summary": "“行动规模有限且属于战术性攻击，明显是一次警告，向对方传达我们已准备好加剧内部紧张局势，藉此促成政权更迭。”曾在特朗普首个总统任期内担任美国驻古巴最高级别外交官的劳伦斯·甘宾纳（Lawrence Gumbiner）说。",
-        "source": "BBC",
-        "published_at": "2026-12-29T16:19:42+08:00",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IbDlsUDlJMTR2THd3NUtrNndVNDM4VHU3bVJGYWRucUpBcTU3NGdKTzVaZEtreVZwR2FQU25vaGg1ajAtbTZ0Q3ZCZVhabzZORDgwSzJ6MUZuYUt3R2U1bjJLdlJGSWfSAWxBVV95cUxPWXZWOGdMOVJzd1lQSk1pR2gzQnpkZGp6OENQWGxoSU5Rb1NncXRiUkxEeVVRVFEwUkp1dk9pU2lGd1gyV0t5VEd6cU1ocXNidzh4R3VUQXJNaHg0c3NoMlVnald0MXJGbVRyTFg?oc=5",
-        "image_url": "http://www.bing.com/th?id=ONUT.YoyY6ith3XF3vgXBhQ8TIQ&pid=News",
-        "hot": false,
-        "verified": true,
-        "quick_summary": "BBC这篇报道主要讲的是：特朗普选择有限度空袭古巴，但下一步行动仍不明朗。“行动规模有限且属于战术性攻击，明显是一次警告，向对方传达我们已准备好加剧内部紧张局势，藉此促成政权更迭。”曾在特朗普首个总统任期内担任美国驻古巴最高级别外交官的劳伦斯·甘宾纳（Lawrence Gumbiner）说。",
+        "title": "化学家赢得塞尔维亚总统大选，对中塞关系影响几何？",
+        "summary": "当地时间12月27日，塞尔维亚迎来新总统。 公民团体“学生再次获胜”推举的候选人、贝尔格莱德大学化学教授萨伊契奇以绝对优势在总统选举中获胜，将出任新一届总统。 现年65岁的萨伊契奇是塞尔维亚著名化学家，2018年当选塞尔维亚科学与艺术院院士，今年10月首次当选国民议会议员，在此之前还从未担任过…",
+        "source": "北京日报",
+        "published_at": "2026-12-29T07:15:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR1hsZDl6N2F6d2loMTV6R1ozd1N3NHlhNnlXaExRX1k1bGtHVzRPTV82V25sNVFJTWJ2T3R3S3hlc3dfc183Szk0cUhRS2pvaU80RXlPQU1MblFrZlhoLTBsVm5pRDNkcVg3T2xSX0tSaEpOZzcyWGpQT3dPbVJjeQ?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.g7Y3lAkPb9_RzkauO2QK2g&pid=News",
+        "hot": true,
+        "verified": false,
+        "quick_summary": "北京日报这篇报道主要讲的是：化学家赢得塞尔维亚总统大选，对中塞关系影响几何？。当地时间12月27日，塞尔维亚迎来新总统。公民团体“学生再次获胜”推举的候选人、贝尔格莱德大学化学教授萨伊契奇以绝对优势在总统选举中获胜，将出任新一届总统。现年65岁的萨伊契奇是塞尔维亚著名化学家，2018年当选塞尔维亚科学与艺术院院士，今年10月首次当选国民议会议员，在此之前还从未担任过…",
         "key_points": [
-          "核心事件：特朗普选择有限度空袭古巴，但下一步行动仍不明朗",
-          "“行动规模有限且属于战术性攻击，明显是一次警告，向对方传达我们已准备好加剧内部紧张局势，藉此促成政权更迭",
-          "”曾在特朗普首个总统任期内担任美国驻古巴最高级别外交官的劳伦斯·甘宾纳（Lawrence Gumbiner）说"
+          "核心事件：化学家赢得塞尔维亚总统大选，对中塞关系影响几何？",
+          "当地时间12月27日，塞尔维亚迎来新总统",
+          "公民团体“学生再次获胜”推举的候选人、贝尔格莱德大学化学教授萨伊契奇以绝对优势在总统选举中获胜，将出任新一届总统",
+          "现年65岁的萨伊契奇是塞尔维亚著名化学家，2018年当选塞尔维亚科学与艺术院院士，今年10月首次当选国民议会议员，在此之前还从未担任过…"
         ]
       },
       {
         "category": "国际",
-        "title": "地缘冲突延宕，中东僵局外溢｜2027世界向何处",
-        "summary": "",
-        "source": "第一财经",
-        "published_at": "2026-12-29T13:56:46+08:00",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKNW4tZnlydHduTWNIMFZKWXdoeGJEUFZ4dGVzaXM0ek1BRUhSOVIxVEIwM3FnVHE1ODB2VUFkRUVab3hFSnF6MHljdUJGTDJmUW4w?oc=5",
-        "image_url": "",
+        "title": "泽连斯基再次警告俄罗斯或在新年停火前发动大规模空袭",
+        "summary": "乌克兰总统泽连斯基周二（12月29日）再次发出警告，称俄罗斯正准备在为期48小时的新年停火协议生效前发动新一轮“大规模袭击”，并已准备了“约70枚导弹”。 泽连斯基在脸书上称：“俄罗斯正准备在新年到来及第二阶段停火开始前，对我们的城市和城镇发动新一轮大规模袭击。圣诞节停火前及停火结束后，也曾发…",
+        "source": "RFI",
+        "published_at": "2026-12-30T05:28:10+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNSWsyRUVwZHpXR0dWYzJodkw3V21WZHpnX1BWT2xlZ2ZSdHFON1lFNldpdnk5TlBiLTM1ZnN3QUx4c3hVVTNadWVmU05ZS1RLYTFudXdSTWlQQm9xZy1kZFNCLVlKZ2s4aGZLY1pCYVhHemRSNTdQZ19vZWFSZHRIMFZiVlNjaGFiYnJBLWJkU25HVXdhSmQ1U1M0QjdaVlRDbHczUE1jT0NPSVF3dzVaT29ZaTZQOERpYXFnZ3Y5YjctV0RLbFNHLVprVXFWWHZFWWJSWUtZQnFXeU9GQnIyWHFwakl5RlMzdHlkbnZFNkExaG5ONGFCMWRzR2V0eWFTU1Zaam1teFBucjhZeEhIYmJTRmpibjItYTZlajdYc2dueWx0dkFodDRSUnRzNGljcXdkSGFfazl1ejdQX3VLVzE3d1BuOGliY0V4eUpLSGJSb1gwSXVfY0JLZktUU1pOeHFDTk1nLXVZQi1fZklkSnd0M1ZHNnQ4MWx3cUNjZnZGcmFiSjlLV2g3aw?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.oqqeV8bJUK1z7MuLF_wt9Q&pid=News",
         "hot": true,
-        "verified": true,
-        "quick_summary": "第一财经这篇报道主要讲的是：地缘冲突延宕，中东僵局外溢｜2027世界向何处。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "verified": false,
+        "quick_summary": "RFI这篇报道主要讲的是：泽连斯基再次警告俄罗斯或在新年停火前发动大规模空袭。乌克兰总统泽连斯基周二（12月29日）再次发出警告，称俄罗斯正准备在为期48小时的新年停火协议生效前发动新一轮“大规模袭击”，并已准备了“约70枚导弹”。泽连斯基在脸书上称：“俄罗斯正准备在新年到来及第二阶段停火开始前，对我们的城市和城镇发动新一轮大规模袭击。圣诞节停火前及停火结束后，也曾发…",
         "key_points": [
-          "核心事件：地缘冲突延宕，中东僵局外溢｜2027世界向何处",
+          "核心事件：泽连斯基再次警告俄罗斯或在新年停火前发动大规模空袭",
+          "乌克兰总统泽连斯基周二（12月29日）再次发出警告，称俄罗斯正准备在为期48小时的新年停火协议生效前发动新一轮“大规模袭击”，并已准备了“约70枚导弹”",
+          "泽连斯基在脸书上称：“俄罗斯正准备在新年到来及第二阶段停火开始前，对我们的城市和城镇发动新一轮大规模袭击",
+          "圣诞节停火前及停火结束后，也曾发…"
+        ]
+      },
+      {
+        "category": "国际",
+        "title": "金正恩：朝鲜对美最强硬基调未变",
+        "summary": "",
+        "source": "新华网客户端",
+        "published_at": "2026-12-30T11:27:02+08:00",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV0lSRGZFdVBsVVpxUjNSNXdfUzlMYzY2eWxUWXJFUEJsaXJiWktfZDJmTDVGX1VVbTdVSHdYN2p5RXZQbFkyVDI3R0x3LWNlMUlDU2stazFxWlNtM0UtZDZrZjR3RXBmbFY3b3I0U1VQelhuZlY5akw3VTB3UXZZa0RPVEZEMUNMQ2d5MFNuQXJRSGdCdGFuMmJ3?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网客户端这篇报道主要讲的是：金正恩：朝鲜对美最强硬基调未变。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：金正恩：朝鲜对美最强硬基调未变",
           "后续可继续关注各方官方表态、局势是否升级，以及对能源、贸易和全球市场的外溢影响。"
         ]
       }
     ],
     "finance": [
+      {
+        "category": "财经",
+        "title": "人民币市场汇价（12月30日）",
+        "summary": "",
+        "source": "新华网",
+        "published_at": "2026-12-30T10:18:35+08:00",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tNXpaRVBiU2NucEZROEl4WUh6QkdPZHZqdVpGNmRKamZyLUNOOEJsYWxMcXVSV1lqNm9Id2NVM2M1OWxkMnE3MHBQSk9HU1p4aXVBVFJNRzc2YzVTRTVadlB5bU1yang3Mk9qVVA3ZFUyemkwU0hJ?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：人民币市场汇价（12月30日）。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：人民币市场汇价（12月30日）",
+          "后续可继续关注政策落地、市场价格反应、资金流向以及对居民和企业成本的影响。"
+        ]
+      },
       {
         "category": "财经",
         "title": "贸促系统多项数据折射我国外贸向好态势",
@@ -496,17 +504,68 @@
       },
       {
         "category": "财经",
-        "title": "全球央行买黄金开始挑价格了 从“市价扫货”转向“逢低挂单”",
+        "title": "从多个产业增加值占GDP比重数据透视中国经济发展韧性 数字经济表现亮眼",
         "summary": "",
-        "source": "中华网新闻",
-        "published_at": "2026-12-29T17:47:15+08:00",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11WFJ4U3pTTDFMVnpvMUFJd05ibGtMaFlUN0lFTGxDUTkxUlpzeU81TnZuZTh5Q3N3T1BiNUhQdkJYMXFSelg2Nm9RSEVIYVlBVlpIcU1mLWhtZVRjTFBMckV6ZV8tc294RlF0ZGtVay0?oc=5",
+        "source": "央视网",
+        "published_at": "2026-12-30T09:51:25+08:00",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QbnlJZW5IN3pIWHZWdElyZDZ3LUgwclk0Sm9aMkJfUXFxdTNaMU0td0R6dFM5bEMwSFFLVXVEMFVrSG44UUlUb0FoTHRfNVp0RHJLdXVpanYtR1doRTVMNGxnUVM0SlctdHFwUkpFaXl3b1hKcU5KNQ?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "央视网这篇报道主要讲的是：从多个产业增加值占GDP比重数据透视中国经济发展韧性 数字经济表现亮眼。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：从多个产业增加值占GDP比重数据透视中国经济发展韧性 数字经济表现亮眼",
+          "后续可继续关注政策落地、市场价格反应、资金流向以及对居民和企业成本的影响。"
+        ]
+      },
+      {
+        "category": "财经",
+        "title": "A股收评：创业板指冲高回落收涨0.23%，网络安全概念股全天强势",
+        "summary": "",
+        "source": "新京报",
+        "published_at": "2026-12-29T15:07:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LOTdLOUJKUTNtMnZqaWttT0tKdVltQkdZTjV6Zk9icHF4NEtTbnRpLVQ3ZU8xeVlVWnU3dXdBel9iSHlyNXZ1dk9VZjBVZml0eG5hbEJ5WU9qNlMwQ0dQTk5hcno?oc=5",
         "image_url": "",
         "hot": false,
         "verified": false,
-        "quick_summary": "中华网新闻这篇报道主要讲的是：全球央行买黄金开始挑价格了 从“市价扫货”转向“逢低挂单”。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "quick_summary": "新京报这篇报道主要讲的是：A股收评：创业板指冲高回落收涨0.23%，网络安全概念股全天强势。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
         "key_points": [
-          "核心事件：全球央行买黄金开始挑价格了 从“市价扫货”转向“逢低挂单”",
+          "核心事件：A股收评：创业板指冲高回落收涨0.23%，网络安全概念股全天强势",
+          "后续可继续关注政策落地、市场价格反应、资金流向以及对居民和企业成本的影响。"
+        ]
+      },
+      {
+        "category": "财经",
+        "title": "政策延长优化 六大行明确个人消费贷财政贴息细则",
+        "summary": "据新华社北京12月30日电 工商银行、农业银行、中国银行、建设银行、交通银行、邮储银行表示，积极落实有关要求，个人消费贷款（含信用卡分期）财政贴息政策延续实施至2027年12月31日，居民在政策实施期内发生的符合贴息条件的消费可按规定享受最长1年的贴息。 财政部、国家发展改革委等六部门12月2…",
+        "source": "新华网",
+        "published_at": "2026-12-30T11:37:45+08:00",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZVlFiRVZyUmZRSEpOVFlLd0NvR0dFaTRnTXRoUTlPVy1mcVNrc3JUWUdMOWVBMEpzMFY0NXpycEZnTnNJR2J6VkxqY09qN1haSVhoWG9hbnM1SWN2cWVIYlpMUHk0V0daOXNvOWZqd2h4Z0tEWE44?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：政策延长优化 六大行明确个人消费贷财政贴息细则。据新华社北京12月30日电 工商银行、农业银行、中国银行、建设银行、交通银行、邮储银行表示，积极落实有关要求，个人消费贷款（含信用卡分期）财政贴息政策延续实施至2027年12月31日，居民在政策实施期内发生的符合贴息条件的消费可按规定享受最长1年的贴息。财政部、国家发展改革委等六部门12月29日对外发布通知，明确自2027年1月1日起，延续并优化实施财政金融协同促内需政策。六大行表示，为最大程度便利客户，此前已签署过相关贴息服务协议的客户，适用最新贴息政策，无需重新签订协议。建设银行介绍，贴息比例为年化1个百分点，且最高不超过贷款合同利率的50%。借款人可享受的个人消费贷款和信用卡分期业务累计贴息上限为每年5000元，2027年1月1日起将统一更新已申请贴息客户额度至5000元。",
+        "key_points": [
+          "核心事件：政策延长优化 六大行明确个人消费贷财政贴息细则",
+          "据新华社北京12月30日电 工商银行、农业银行、中国银行、建设银行、交通银行、邮储银行表示，积极落实有关要求，个人消费贷款（含信用卡分期）财政贴息政策延续实施至2027年12月31日，居民在政策实施期内发生的符合贴息条…",
+          "财政部、国家发展改革委等六部门12月29日对外发布通知，明确自2027年1月1日起，延续并优化实施财政金融协同促内需政策",
+          "六大行表示，为最大程度便利客户，此前已签署过相关贴息服务协议的客户，适用最新贴息政策，无需重新签订协议",
+          "建设银行介绍，贴息比例为年化1个百分点，且最高不超过贷款合同利率的50%"
+        ]
+      },
+      {
+        "category": "财经",
+        "title": "中国央行：今日开展2115亿元隔夜逆回购操作，投标量2115亿元，中标量2115亿元，操作利率为1.25%，与此前持平。",
+        "summary": "",
+        "source": "富途牛牛",
+        "published_at": "2026-12-30T09:26:26+08:00",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGVRRERON0FIMFcxNGl2WGpodVZTNXNrUXZGMjJiU2ZoNzFxVElVWEdPUjVUY2lJOTRPRFZfNjBrYXpjZUpjNTlSeVJHZ0pfcXQwQVBmOWJoVEt5NV96eHdjZ3NGOHE0SzVUbjNYeVRyb0lnRmZqcDU2U3dWZFdKdEdjUEdNSWhtOWlWRm9OeXlEcjRaSnc?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": false,
+        "quick_summary": "富途牛牛这篇报道主要讲的是：中国央行：今日开展2115亿元隔夜逆回购操作，投标量2115亿元，中标量2115亿元，操作利率为1.25%，与此前持平。。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：中国央行：今日开展2115亿元隔夜逆回购操作，投标量2115亿元，中标量2115亿元，操作利率为1.25%，与此前持平。",
           "后续可继续关注政策落地、市场价格反应、资金流向以及对居民和企业成本的影响。"
         ]
       },
@@ -530,123 +589,77 @@
       },
       {
         "category": "财经",
-        "title": "伦敦股市29日上涨",
-        "summary": "新华社伦敦12月29日电（记者赵阳）英国伦敦股市《金融时报》100种股票平均价格指数29日报收于10945.47点，较前一交易日上涨7.47点，涨幅为0.07%。欧洲三大股指当天涨跌不一。 当天伦敦股市成分股中位于涨幅前五位的个股分别为：伊萨卡能源公司股价上涨4.03%，英国石油股价上涨2.6…",
-        "source": "新华网",
-        "published_at": "2026-12-30T03:01:46+08:00",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vVWdRZUVBeGMxMlFxYTZxdDRwZnZQaVNvM1Z3RFdYSmdGeTVMeldZc3dmTDVIZ3hDUjcyVjhsUDVyVWQtMmN1YVFuWkc2a0FJazFoMjFTWDJ1MzNMR2kzSVhfSGhXelRGZGtLTU9hazVJd3B5WDJPSWJYMkhJZEU?oc=5",
-        "image_url": "",
+        "title": "融合向新 智竞未来！中央广播电视总台首届智能机器人应用技能大展年度盛典举行",
+        "summary": "12月29日，中央广播电视总台“融合向新 智竞未来——首届智能机器人应用技能大展年度盛典”在四川成都举行。 四川省委副书记、省长施小琳出席首届智能机器人应用技能大展年度盛典外场科技展示活动。工业和信息化部副部长辛国斌，中央广播电视总台副台长齐竹泉，四川省委常委、副省长马正勇，成都市委副书记、市…",
+        "source": "央视网",
+        "published_at": "2026-12-30T08:12:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13QzEyTDhQdG5weEFScDVhb1l4RlpneVB3bU1WMFJTTmtkalZHdmVrYW5XN0VudG5wOVUteFBtSnhkeWxtWTlCZlBPWXVnWnZQR1l3dS1TX1Vnc3IxdGtaeTV3MU1ha3F3NkNGOU1ueGZwbGZ5czhZ?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.oq4jy8Vn56dANA-h-5E8xQ&pid=News",
         "hot": false,
         "verified": true,
-        "quick_summary": "新华网这篇报道主要讲的是：伦敦股市29日上涨。新华社伦敦12月29日电（记者赵阳）英国伦敦股市《金融时报》100种股票平均价格指数29日报收于10945.47点，较前一交易日上涨7.47点，涨幅为0.07%。当天伦敦股市成分股中位于涨幅前五位的个股分别为：伊萨卡能源公司股价上涨4.03%，英国石油股价上涨2.6…",
+        "quick_summary": "央视网这篇报道主要讲的是：融合向新 智竞未来！中央广播电视总台首届智能机器人应用技能大展年度盛典举行。12月29日，中央广播电视总台“融合向新 智竞未来——首届智能机器人应用技能大展年度盛典”在四川成都举行。四川省委副书记、省长施小琳出席首届智能机器人应用技能大展年度盛典外场科技展示活动。工业和信息化部副部长辛国斌，中央广播电视总台副台长齐竹泉，四川省委常委、副省长马正勇，成都市委副书记、市…",
         "key_points": [
-          "核心事件：伦敦股市29日上涨",
-          "新华社伦敦12月29日电（记者赵阳）英国伦敦股市《金融时报》100种股票平均价格指数29日报收于10945.47点，较前一交易日上涨7.47点，涨幅为0.07%",
-          "当天伦敦股市成分股中位于涨幅前五位的个股分别为：伊萨卡能源公司股价上涨4.03%，英国石油股价上涨2.6…"
+          "核心事件：融合向新 智竞未来！中央广播电视总台首届智能机器人应用技能大展年度盛典举行",
+          "12月29日，中央广播电视总台“融合向新 智竞未来——首届智能机器人应用技能大展年度盛典”在四川成都举行",
+          "四川省委副书记、省长施小琳出席首届智能机器人应用技能大展年度盛典外场科技展示活动",
+          "工业和信息化部副部长辛国斌，中央广播电视总台副台长齐竹泉，四川省委常委、副省长马正勇，成都市委副书记、市…"
+        ]
+      },
+      {
+        "category": "财经",
+        "title": "央行多工具精准调控 保障年末资金面",
+        "summary": "",
+        "source": "中国青年网",
+        "published_at": "2026-12-30T08:03:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8teUR5M1NRSzR3VjhlVXgtd1o3S0RmVWxlR3Q0Zkx0WnItUWdKVmpoYlJ2MTFmVi05cXNhcEFWcDl2VlR6SG1vbjJnUzFJbEowdjRab2dkLUY2TmtGQU94TVNUVWs?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": false,
+        "quick_summary": "中国青年网这篇报道主要讲的是：央行多工具精准调控 保障年末资金面。12月29日，央行以固定利率、数量招标方式开展了1030亿元隔夜逆回购操作，全额满足了一级交易商需求；同期，央行还以固定数量、利率招标、多重价位中标方式开展2000亿元7天期逆回购操作。在年末银行考核、财政缴款与元旦假期等多重因素叠加下，央行通过多工具精准调控，保障年末资金面平稳。",
+        "key_points": [
+          "核心事件：央行多工具精准调控 保障年末资金面",
+          "12月29日，央行以固定利率、数量招标方式开展了1030亿元隔夜逆回购操作，全额满足了一级交易商需求",
+          "同期，央行还以固定数量、利率招标、多重价位中标方式开展2000亿元7天期逆回购操作",
+          "在年末银行考核、财政缴款与元旦假期等多重因素叠加下，央行通过多工具精准调控，保障年末资金面平稳"
         ]
       },
       {
         "category": "财经",
         "title": "我国城市基础设施建设有了“十五五”路线图",
-        "summary": "新华社北京12月29日电 （记者 王优玲） 记者29日从住房城乡建设部获悉，住房城乡建设部、国家发展改革委等6部门近日联合印发《全国城市基础设施建设“十五五”规划》，明确了“十五五”时期建设现代化城市基础设施体系的时间表、任务书和路线图。 规划明确，到2030年，基本建成系统完备、高效实用、智…",
+        "summary": "",
         "source": "新华网",
         "published_at": "2026-12-30T00:08:55+08:00",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82MDlHeUZ3ZThiam9QTVhpVnZBU0hOS1hVdUFvUGRmNE5zaWE1aUVGZ05IMkt2bFNDRnpLc3J4bmZQVU5BMVlqNUxxVFlucG1ZYTZHdk9rdXlHSEtqVklLM3lQUU1mbXU5UkFyUTExdjBsWHJPSnc4?oc=5",
-        "image_url": "https://ts1.mm.bing.net/th?id=OIP.8AZUtRo71jhdf3PGMMKoDQHaDl&pid=15.1",
+        "image_url": "",
         "hot": false,
         "verified": true,
-        "quick_summary": "新华网这篇报道主要讲的是：我国城市基础设施建设有了“十五五”路线图。新华社北京12月29日电 （记者 王优玲） 记者29日从住房城乡建设部获悉，住房城乡建设部、国家发展改革委等6部门近日联合印发《全国城市基础设施建设“十五五”规划》，明确了“十五五”时期建设现代化城市基础设施体系的时间表、任务书和路线图。规划明确，到2030年，基本建成系统完备、高效实用、智能绿色、安全可靠的现代化城市基础设施体系。城市基础设施布局、结构、功能和发展模式进一步优化，整体运行效率、服务管理水平、抗风险能力全面提升，为城市高质量发展提供更加有力支撑。聚焦管网老化、反复开挖、设施衔接不够等突出问题，建设改造地下管网77万公里，实施现代化综合交通体系建设、补齐停车设施结构性短板等工程，统筹推进各类设施一体规划、协同建设，让城市“里子”更扎实，城市承载能力更强、运行更高效。住房城乡建设部提供的数据显示，截至“十四五”末，全国城市道路长度达到58.2万公里，城市轨道交通达到1.2万公里。",
+        "quick_summary": "新华网这篇报道主要讲的是：我国城市基础设施建设有了“十五五”路线图。新华社北京12月29日电（记者王优玲）记者29日从住房城乡建设部获悉，住房城乡建设部、国家发展改革委等6部门近日联合印发《全国城市基础设施建设“十五五”规划》，明确了“十五五”时期建设现代化城市基础设施体系的时间表、任务书和路线图。",
         "key_points": [
           "核心事件：我国城市基础设施建设有了“十五五”路线图",
-          "新华社北京12月29日电 （记者 王优玲） 记者29日从住房城乡建设部获悉，住房城乡建设部、国家发展改革委等6部门近日联合印发《全国城市基础设施建设“十五五”规划》，明确了“十五五”时期建设现代化城市基础设施体系的时间…",
-          "规划明确，到2030年，基本建成系统完备、高效实用、智能绿色、安全可靠的现代化城市基础设施体系",
-          "城市基础设施布局、结构、功能和发展模式进一步优化，整体运行效率、服务管理水平、抗风险能力全面提升，为城市高质量发展提供更加有力支撑",
-          "聚焦管网老化、反复开挖、设施衔接不够等突出问题，建设改造地下管网77万公里，实施现代化综合交通体系建设、补齐停车设施结构性短板等工程，统筹推进各类设施一体规划、协同建设，让城市“里子”更扎实，城市承载能力更强、运行更高效"
-        ]
-      },
-      {
-        "category": "财经",
-        "title": "上海到2028年推动2万台具身智能机器人实景应用",
-        "summary": "",
-        "source": "新华网",
-        "published_at": "2026-12-29T22:01:54+08:00",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03YXB2bHRxNER5REc1NkhfZHdJRkZxR05uUFpSa0NhZmlUYUtaUEx4TkM1cGZGckVCWFo1cHdacXNqV3NXYzRqLWlBMnhleWJReFlsdmJ5U1hXX2l6YW1NdWlsVXd0U3c3ZG5ZWDc5bE90OUZjWTVQS0NybkZzZw?oc=5",
-        "image_url": "https://ts2.mm.bing.net/th?id=OIP.KsPLuxNEvYK5nNauDFFBigHaE7&pid=15.1",
-        "hot": false,
-        "verified": true,
-        "quick_summary": "新华网这篇报道主要讲的是：上海到2028年推动2万台具身智能机器人实景应用。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
-        "key_points": [
-          "核心事件：上海到2028年推动2万台具身智能机器人实景应用",
-          "后续可继续关注政策落地、市场价格反应、资金流向以及对居民和企业成本的影响。"
-        ]
-      },
-      {
-        "category": "财经",
-        "title": "期货收评：芯片法案引爆抛售潮！沪锡暴跌超5%",
-        "summary": "经济观察网 期货收评：截至收盘大宗商品整体下跌为主，沪锡大跌5%，欧线集运跌近4%，多晶硅、红枣、苹果期货跌超3%。涨幅方面，铂涨超2%，钯、纯苯、PVC、白糖、原油和玻璃涨超1%。",
-        "source": "同花顺财经",
-        "published_at": "2026-12-29T15:07:12+08:00",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HTE43VmYySGtkRFQ3U3FVVlRJN3ZOZEk3RHZ0eDB3bkFFRXY2OFhzSzFNNXd1bU9uQk9YQ2JQeWR1MUJ0RktyRzdnc3VZX0JBSXNtelV2UHpJV1lWLWc?oc=5",
-        "image_url": "https://ts3.mm.bing.net/th?id=OIP.GSYsHEhhiwOKMRVU_7HfAQHaEK&pid=15.1",
-        "hot": true,
-        "verified": false,
-        "quick_summary": "同花顺财经这篇报道主要讲的是：期货收评：芯片法案引爆抛售潮！沪锡暴跌超5%。经济观察网 期货收评：截至收盘大宗商品整体下跌为主，沪锡大跌5%，欧线集运跌近4%，多晶硅、红枣、苹果期货跌超3%。涨幅方面，铂涨超2%，钯、纯苯、PVC、白糖、原油和玻璃涨超1%。",
-        "key_points": [
-          "核心事件：期货收评：芯片法案引爆抛售潮！沪锡暴跌超5%",
-          "经济观察网 期货收评：截至收盘大宗商品整体下跌为主，沪锡大跌5%，欧线集运跌近4%，多晶硅、红枣、苹果期货跌超3%",
-          "涨幅方面，铂涨超2%，钯、纯苯、PVC、白糖、原油和玻璃涨超1%"
-        ]
-      },
-      {
-        "category": "财经",
-        "title": "全新艾瑞泽7正式上市，6.99万元起",
-        "summary": "",
-        "source": "新华网客户端",
-        "published_at": "2026-12-29T19:56:22+08:00",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQzJmQ3FSUXZ5TjZCSGxER0FiODZSVkY4ZS1OT2c2Tm5uVXlYLVprLXBScXZFaUo4bzN2ZWx5QjZGUWFNOVBLbGREdEU3NXZPT0ZURkhYLUM5eXhYd2ZFaXlGaV9CWGl6Q2gzMEZmcGJwNXdjaWpxSERDOHBsNjU0UHI0bndEdk84MzFnM09ybEVhSVdWZWZKRTR3?oc=5",
-        "image_url": "",
-        "hot": false,
-        "verified": true,
-        "quick_summary": "新华网客户端这篇报道主要讲的是：全新艾瑞泽7正式上市，6.99万元起。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
-        "key_points": [
-          "核心事件：全新艾瑞泽7正式上市，6.99万元起",
-          "后续可继续关注政策落地、市场价格反应、资金流向以及对居民和企业成本的影响。"
-        ]
-      },
-      {
-        "category": "财经",
-        "title": "国家能源局有关负责同志就《电力领域新业态并网技术经济规范（暂行）》答记者问",
-        "summary": "",
-        "source": "新华网",
-        "published_at": "2026-12-29T19:12:02+08:00",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlU2dHpKdy1PR0hsRG5zdGRSRjlkcEtGTUR5c3Vqdm9xTVVoc2xHOGZCUGxoRjBtY0Z5SWNHVWNHblA5OWFZVU1DZDh3UHlTYXp3TDA4R2dkQ20zRFZpNklYMGk2VnA2dTdySWNqQVU0aWR0aGNKMlB6VU1SVUo2WA?oc=5",
-        "image_url": "",
-        "hot": false,
-        "verified": true,
-        "quick_summary": "新华网这篇报道主要讲的是：国家能源局有关负责同志就《电力领域新业态并网技术经济规范（暂行）》答记者问。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
-        "key_points": [
-          "核心事件：国家能源局有关负责同志就《电力领域新业态并网技术经济规范（暂行）》答记者问",
-          "后续可继续关注政策落地、市场价格反应、资金流向以及对居民和企业成本的影响。"
-        ]
-      },
-      {
-        "category": "财经",
-        "title": "比亚迪为超300万用户推送城市领航功能 承诺软件终身免费",
-        "summary": "",
-        "source": "新华网客户端",
-        "published_at": "2026-12-29T18:01:13+08:00",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMldaLXR2cTVEbkNUZm9RYy1SbTZBSHNGd1RKdHRBY1RJZC1pTTVhODFDTWFlcklUbFZhazU2a3QyNG1QUW9acWtZWHVyTUludldrZUxRem15VXNzdTlVaXpXZG9PU0dhbmZIdGJ6OGozOTFwcXMwUGk5Y2pBOXE3bkVnemJCcVAtd2tGaW9YZHdqcERnWVZ6M2tR?oc=5",
-        "image_url": "",
-        "hot": false,
-        "verified": true,
-        "quick_summary": "新华网客户端这篇报道主要讲的是：比亚迪为超300万用户推送城市领航功能 承诺软件终身免费。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
-        "key_points": [
-          "核心事件：比亚迪为超300万用户推送城市领航功能 承诺软件终身免费",
+          "新华社北京12月29日电（记者王优玲）记者29日从住房城乡建设部获悉，住房城乡建设部、国家发展改革委等6部门近日联合印发《全国城市基础设施建设“十五五”规划》，明确了“十五五”时期建设现代化城市基础设施体系的时间表、任…",
           "后续可继续关注政策落地、市场价格反应、资金流向以及对居民和企业成本的影响。"
         ]
       }
     ],
     "tech": [
+      {
+        "category": "科技",
+        "title": "中国航天装置艺术展展现艺术与科技交融之美",
+        "summary": "12月29日，由中国国家博物馆、文昌国际航天城管理局主办的“梦天之境——中国航天装置艺术展”在国博对公众展出。 “梦天之境——中国航天装置艺术展”现场。（中国国家博物馆供图） 展览循着“飞天溯梦、星汉求索、万物新生、寰宇共融”的精神脉络，汇集展出了20余件（套）使用航天残骸、退役构件创作的艺术…",
+        "source": "新华网",
+        "published_at": "2026-12-30T00:44:38+08:00",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVmdSUFExbUlLTmZ4cU9sbng4T0FzMDJpNVNmWVVGSlZLazJiVlZkN3ZFdUNDV3ZYWDVQbUxySlgxZ0JBVk1iTjFZNFE5YjFGdi0zS05xbU9VaFNzSEdxa05nbF9JQThiSUtWbkF4dEU3bFhMdTV3TDJZRm5YV0RWMUxuWQ?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.jj5jb4Zu4qEMrzZWMEO8bA&pid=News",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：中国航天装置艺术展展现艺术与科技交融之美。12月29日，由中国国家博物馆、文昌国际航天城管理局主办的“梦天之境——中国航天装置艺术展”在国博对公众展出。“梦天之境——中国航天装置艺术展”现场。（中国国家博物馆供图） 展览循着“飞天溯梦、星汉求索、万物新生、寰宇共融”的精神脉络，汇集展出了20余件（套）使用航天残骸、退役构件创作的艺术…",
+        "key_points": [
+          "核心事件：中国航天装置艺术展展现艺术与科技交融之美",
+          "12月29日，由中国国家博物馆、文昌国际航天城管理局主办的“梦天之境——中国航天装置艺术展”在国博对公众展出",
+          "“梦天之境——中国航天装置艺术展”现场",
+          "（中国国家博物馆供图） 展览循着“飞天溯梦、星汉求索、万物新生、寰宇共融”的精神脉络，汇集展出了20余件（套）使用航天残骸、退役构件创作的艺术…"
+        ]
+      },
       {
         "category": "科技",
         "title": "全球首个！中国消费级人形机器人量产再突破：元点M1累计交付5000台",
@@ -684,6 +697,24 @@
       },
       {
         "category": "科技",
+        "title": "国家航天局：99次 今年中国航天发射次数创新高",
+        "summary": "记者今天从国家航天局了解到，2026年，我国航天发射次数达到99次，创历史新高。 2026年，载人航天任务稳步推进。神舟二十三、二十四号载人飞船成功发射， 来自香港特别行政区的航天员黎家盈首次飞天，巴基斯坦航天员穆罕默德·齐尚·阿里成为首位进入中国空间站的外籍航天员，首次中外航天员联合飞行顺利…",
+        "source": "中国新闻网",
+        "published_at": "2026-12-30T10:41:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zRVZJMDdadWVzM1N2bGE5Znc2ZGVtQzl0THNudWxXdWxDQ1p2X1ZrdUVkRS0xMGt4UEpnRE9ucjYyT2hzN2NzTzVqT19scWVfU3BfMW02RWZldHlpaWpENGtsU01nbVBsNmN1dGpTWm5lRVhRanc?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.wV7Twa_L5Yk4M_qmSSIb_Q&pid=News",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "中国新闻网这篇报道主要讲的是：国家航天局：99次 今年中国航天发射次数创新高。记者今天从国家航天局了解到，2026年，我国航天发射次数达到99次，创历史新高。2026年，载人航天任务稳步推进。神舟二十三、二十四号载人飞船成功发射， 来自香港特别行政区的航天员黎家盈首次飞天，巴基斯坦航天员穆罕默德·齐尚·阿里成为首位进入中国空间站的外籍航天员，首次中外航天员联合飞行顺利…",
+        "key_points": [
+          "核心事件：国家航天局：99次 今年中国航天发射次数创新高",
+          "记者今天从国家航天局了解到，2026年，我国航天发射次数达到99次，创历史新高",
+          "2026年，载人航天任务稳步推进",
+          "神舟二十三、二十四号载人飞船成功发射， 来自香港特别行政区的航天员黎家盈首次飞天，巴基斯坦航天员穆罕默德·齐尚·阿里成为首位进入中国空间站的外籍航天员，首次中外航天员联合飞行顺利…"
+        ]
+      },
+      {
+        "category": "科技",
         "title": "中国2026年航天发射99次 创历史新高",
         "summary": "",
         "source": "联合早报",
@@ -700,53 +731,66 @@
       },
       {
         "category": "科技",
-        "title": "国产AI大模型开始自己设计芯片！MiniMax用7款国产EDA完成55nm加速器设计",
-        "summary": "快科技12月29日消息，国产大模型企业MiniMax近日联合华大九天及中国科学院计算技术研究所ChipGPT团队，利用M4大模型和7款国产EDA工具，完成了一款基于55nm工艺的AI专用加速器设计。 根据项目团队评估，在32K上下文、相同延迟上限的特定稀疏注意力计算任务中，该加速器方案的能效最…",
-        "source": "驱动之家",
-        "published_at": "2026-12-29T16:01:00+08:00",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oMmwyS2h1ZVZnSmxVRW9nYjlNMHhYYmg3dzU5TVI1WFYzel9mN3pOcGxVSzVDaFdnZWpJdzRiNzhxMEZVRkJfLVBtZmg0dTlaeHcwQVVwTjE?oc=5",
-        "image_url": "http://www.bing.com/th?id=ONUT.9ykbdXGNjrTozMg6d2JwVQ&pid=News",
-        "hot": false,
-        "verified": false,
-        "quick_summary": "驱动之家这篇报道主要讲的是：国产AI大模型开始自己设计芯片！MiniMax用7款国产EDA完成55nm加速器设计。快科技12月29日消息，国产大模型企业MiniMax近日联合华大九天及中国科学院计算技术研究所ChipGPT团队，利用M4大模型和7款国产EDA工具，完成了一款基于55nm工艺的AI专用加速器设计。根据项目团队评估，在32K上下文、相同延迟上限的特定稀疏注意力计算任务中，该加速器方案的能效最…",
-        "key_points": [
-          "核心事件：国产AI大模型开始自己设计芯片！MiniMax用7款国产EDA完成55nm加速器设计",
-          "快科技12月29日消息，国产大模型企业MiniMax近日联合华大九天及中国科学院计算技术研究所ChipGPT团队，利用M4大模型和7款国产EDA工具，完成了一款基于55nm工艺的AI专用加速器设计",
-          "根据项目团队评估，在32K上下文、相同延迟上限的特定稀疏注意力计算任务中，该加速器方案的能效最…"
-        ]
-      },
-      {
-        "category": "科技",
-        "title": "日媒：中国三大AI巨头向华为昇腾芯片靠拢！国产技术抱团挑战英伟达",
+        "title": "美国加强AI环保监管与出口管制 学者：恐冲击台湾出口",
         "summary": "",
-        "source": "驱动之家",
-        "published_at": "2026-12-29T15:03:00+08:00",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4c1hHUGxhQW1VQ29JUTFVd1JwaTF4UllFeFlGdUc3cUlhUnZDSkJrXy1ZQUJnXzBWZHM4N1lsWnNaWkJncnYzYy0tZUEySEtCck52ZmEtcXI?oc=5",
-        "image_url": "",
+        "source": "联合早报",
+        "published_at": "2026-12-28T23:45:12+08:00",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aa1ZFVDNReHR5MThvTXZNRlhPUUQ2M29MNGxPbUZIWFVDTHdILUhIbW4yZ2s4UHJQNHZzdnNqT0VRNlFOSlNXQkxfY1hieXNoeUxjYTBFb0daaWZhZXAxY0NteFNSRUVnWF9v?oc=5",
+        "image_url": "https://ts1.mm.bing.net/th?id=OIP.U-fvW7uO1qlpSbtr9IS5lQHaF-&pid=15.1",
         "hot": false,
         "verified": false,
-        "quick_summary": "驱动之家这篇报道主要讲的是：日媒：中国三大AI巨头向华为昇腾芯片靠拢！国产技术抱团挑战英伟达。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "quick_summary": "联合早报这篇报道主要讲的是：美国加强AI环保监管与出口管制 学者：恐冲击台湾出口。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
         "key_points": [
-          "核心事件：日媒：中国三大AI巨头向华为昇腾芯片靠拢！国产技术抱团挑战英伟达",
+          "核心事件：美国加强AI环保监管与出口管制 学者：恐冲击台湾出口",
           "后续可继续关注技术是否真正落地、产业链影响、监管变化和商业化进展。"
         ]
       },
       {
         "category": "科技",
-        "title": "五角大楼将中国存储芯片巨头移出“涉军”名单",
-        "summary": "在美国进一步限制中国获取先进技术之际，美国防部宣布将中国存储芯片巨头长鑫存储移出所谓“涉军企业”名单。这一最新变动或为全球硬件巨头采购其产品扫除部分障碍。 美国防部28日在联邦公报中披露这一新举措，并表示，将长鑫存储移出名单的决定，源自美国一家上诉法院8月18日就另一家中企禾赛科技作出的裁决。…",
-        "source": "ThePaper.cn",
-        "published_at": "2026-12-30T00:03:00+08:00",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TNGJjeHpLaXlTTGdrbmtZc2xYZ0hRWTZrZVBpcEZmUXdNSXBIeGhVVGRpdjJGUko1R2gxT2xtamNOcjF6Y2puNERJTmE5UUNFdjBYaFNZaXpTbWgzWG52bw?oc=5",
-        "image_url": "http://www.bing.com/th?id=ONUT.VUgqJ_8OHaTq33sxbXvdMg&pid=News",
+        "title": "特朗普称不会签署针对中国的“芯片出口管制法案”，并表示台湾是中国的一部分，民进党当局指责特朗普发表“错误言论”，国台办回应",
+        "summary": "",
+        "source": "极目新闻",
+        "published_at": "2026-12-30T10:59:21+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBneXNBaDhFcDBDVVRpMVhkUHlxMm92VFBkZ3RCdm1XZTNKSmtFd2lscXRqUl9fcHdQQWFzc0p6OUFVU3NwbG43eGxsN2pVMnl2SWJfQzhoVk03UEE?oc=5",
+        "image_url": "",
         "hot": false,
-        "verified": true,
-        "quick_summary": "ThePaper.cn这篇报道主要讲的是：五角大楼将中国存储芯片巨头移出“涉军”名单。在美国进一步限制中国获取先进技术之际，美国防部宣布将中国存储芯片巨头长鑫存储移出所谓“涉军企业”名单。这一最新变动或为全球硬件巨头采购其产品扫除部分障碍。美国防部28日在联邦公报中披露这一新举措，并表示，将长鑫存储移出名单的决定，源自美国一家上诉法院8月18日就另一家中企禾赛科技作出的裁决。",
+        "verified": false,
+        "quick_summary": "极目新闻这篇报道主要讲的是：特朗普称不会签署针对中国的“芯片出口管制法案”，并表示台湾是中国的一部分，民进党当局指责特朗普发表“错误言论”，国台办回应。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
         "key_points": [
-          "核心事件：五角大楼将中国存储芯片巨头移出“涉军”名单",
-          "在美国进一步限制中国获取先进技术之际，美国防部宣布将中国存储芯片巨头长鑫存储移出所谓“涉军企业”名单",
-          "这一最新变动或为全球硬件巨头采购其产品扫除部分障碍",
-          "美国防部28日在联邦公报中披露这一新举措，并表示，将长鑫存储移出名单的决定，源自美国一家上诉法院8月18日就另一家中企禾赛科技作出的裁决"
+          "核心事件：特朗普称不会签署针对中国的“芯片出口管制法案”，并表示台湾是中国的一部分，民进党当局指责特朗普发表“错误言论”，国台办回应",
+          "后续可继续关注技术是否真正落地、产业链影响、监管变化和商业化进展。"
+        ]
+      },
+      {
+        "category": "科技",
+        "title": "99次！2026年中国航天发射次数创历史新高：明年预计突破100次",
+        "summary": "",
+        "source": "新浪财经",
+        "published_at": "2026-12-29T15:32:38+08:00",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGSkY0czVGTmU3ZmJpVnhuX01MNGNRVzVGQ2xpNlNTYWV3d3BheHRmV1pGSGU1OEFEZHU0S3lkSDljQUMtbVJqLTI1cnRfNnpDRG96OGoyRFBxekxBX0MyYk9oSVJxT1M2c09HMzlVUEoyWk01X0ROTmtVY1NITlU?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": false,
+        "quick_summary": "新浪财经这篇报道主要讲的是：99次！2026年中国航天发射次数创历史新高：明年预计突破100次。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：99次！2026年中国航天发射次数创历史新高：明年预计突破100次",
+          "后续可继续关注技术是否真正落地、产业链影响、监管变化和商业化进展。"
+        ]
+      },
+      {
+        "category": "科技",
+        "title": "中国商业航天再进一步！吉利星座72颗卫星部署完成",
+        "summary": "",
+        "source": "凤凰网",
+        "published_at": "2026-12-29T14:15:15+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wMFhtZTZvTkcwZ0pyUE5rN3lTWHFGdUJBeGV1aFZFZzF3LWE4UFhSZmRCcGk5QWVnZnJON2dyVy15X0hCZ19jdkZHZko?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": false,
+        "quick_summary": "凤凰网这篇报道主要讲的是：中国商业航天再进一步！吉利星座72颗卫星部署完成。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：中国商业航天再进一步！吉利星座72颗卫星部署完成",
+          "后续可继续关注技术是否真正落地、产业链影响、监管变化和商业化进展。"
         ]
       },
       {
@@ -764,70 +808,90 @@
           "核心事件：2026年中国航天发射次数达99次 创历史新高",
           "后续可继续关注技术是否真正落地、产业链影响、监管变化和商业化进展。"
         ]
-      },
-      {
-        "category": "科技",
-        "title": "联播一瞬丨2026中国航天“名场面”，一帧比一帧燃！",
-        "summary": "",
-        "source": "央广网",
-        "published_at": "2026-12-29T17:51:12+08:00",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZRGI2a2FiSGRNX2YxVGs2ZXpwR1M4VmM2OFc4WDdyUzZPcHBYZkJLem5HSUw3UnVUOHVfbFJtbUpJOHNyTGU5Mk9OZDF3bnpyV3BGTlNtd3h1Q2wwTTNfSTZPWXVlYzFWa2tfalVmMm8?oc=5",
-        "image_url": "",
-        "hot": false,
-        "verified": true,
-        "quick_summary": "央广网这篇报道主要讲的是：联播一瞬丨2026中国航天“名场面”，一帧比一帧燃！。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
-        "key_points": [
-          "核心事件：联播一瞬丨2026中国航天“名场面”，一帧比一帧燃！",
-          "后续可继续关注技术是否真正落地、产业链影响、监管变化和商业化进展。"
-        ]
-      },
-      {
-        "category": "科技",
-        "title": "美国加强AI环保监管与出口管制 学者：恐冲击台湾出口",
-        "summary": "",
-        "source": "联合早报",
-        "published_at": "2026-12-28T23:45:12+08:00",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aa1ZFVDNReHR5MThvTXZNRlhPUUQ2M29MNGxPbUZIWFVDTHdILUhIbW4yZ2s4UHJQNHZzdnNqT0VRNlFOSlNXQkxfY1hieXNoeUxjYTBFb0daaWZhZXAxY0NteFNSRUVnWF9v?oc=5",
-        "image_url": "",
-        "hot": false,
-        "verified": false,
-        "quick_summary": "联合早报这篇报道主要讲的是：美国加强AI环保监管与出口管制 学者：恐冲击台湾出口。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
-        "key_points": [
-          "核心事件：美国加强AI环保监管与出口管制 学者：恐冲击台湾出口",
-          "后续可继续关注技术是否真正落地、产业链影响、监管变化和商业化进展。"
-        ]
-      },
-      {
-        "category": "科技",
-        "title": "美国加强芯片管制预计将扩大对华AI领先优势",
-        "summary": "",
-        "source": "纽约时报中文网",
-        "published_at": "2026-12-28T08:55:42+08:00",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QOU5hcWpFNXcwZVJSLXJsM3YzQV8wTVBaa1NvRlh5ell0TDI0bmNsc21rY21BMk4zZVZydnZxdkVpWFFlNDZvZDdmRG01anIyQkt2Y3V2OXNabE1xR2k0WHRJY0FxVm10SFpFeEhkOEdBaUtX?oc=5",
-        "image_url": "",
-        "hot": false,
-        "verified": false,
-        "quick_summary": "纽约时报中文网这篇报道主要讲的是：美国加强芯片管制预计将扩大对华AI领先优势。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
-        "key_points": [
-          "核心事件：美国加强芯片管制预计将扩大对华AI领先优势",
-          "后续可继续关注技术是否真正落地、产业链影响、监管变化和商业化进展。"
-        ]
       }
     ],
     "society": [
       {
         "category": "社会",
-        "title": "【关注会宁5.8级地震】织出新希望",
+        "title": "银巴铁路正式开通运营",
+        "summary": "12月28日，K9668次动车组首发列车准备驶出巴彦浩特站。 12月28日上午，K9668次动车组列车从内蒙古阿拉善盟巴彦浩特站缓缓驶出，银川至巴彦浩特铁路正式通车运营。作为国家“八纵八横”高铁网京兰通道的重要延伸，以及国内首条时速200公里单线高速铁路，银巴铁路的开通标志着巴彦浩特镇正式结束…",
+        "source": "国务院国有资产监督管理委员会",
+        "published_at": "2026-12-30T08:45:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yQmZrbUg3bGl2WmxGX2FSZHVNeFpsN2JOd25aTFNXbFpCWThXYmpFb2h6WVBRMXNMX1VMUHJ5dTE2aFBhTXdsSndkalVrMkdScmZQY2EtR2ZxQWVqZldpTHNZYTlyTGYyMllpOE1RS24tdw?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.qvIXcJE68dAX_tUs0ou1-g&pid=News",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "国务院国有资产监督管理委员会这篇报道主要讲的是：银巴铁路正式开通运营。12月28日，K9668次动车组首发列车准备驶出巴彦浩特站。12月28日上午，K9668次动车组列车从内蒙古阿拉善盟巴彦浩特站缓缓驶出，银川至巴彦浩特铁路正式通车运营。作为国家“八纵八横”高铁网京兰通道的重要延伸，以及国内首条时速200公里单线高速铁路，银巴铁路的开通标志着巴彦浩特镇正式结束…",
+        "key_points": [
+          "核心事件：银巴铁路正式开通运营",
+          "12月28日，K9668次动车组首发列车准备驶出巴彦浩特站",
+          "12月28日上午，K9668次动车组列车从内蒙古阿拉善盟巴彦浩特站缓缓驶出，银川至巴彦浩特铁路正式通车运营",
+          "作为国家“八纵八横”高铁网京兰通道的重要延伸，以及国内首条时速200公里单线高速铁路，银巴铁路的开通标志着巴彦浩特镇正式结束…"
+        ]
+      },
+      {
+        "category": "社会",
+        "title": "【关注会宁5.8级地震】日子被安排得妥妥帖帖",
         "summary": "",
-        "source": "凤凰网",
-        "published_at": "2026-12-29T15:05:00+08:00",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TbFgtTVRiaDdLSXlNUXpldERIYUdNYTB3cDhhTEZDQTFZVEQ4TFdxRE9JYTJ2cE9ISEtwOTVTcmZFbWRmSHY4UW9YZWg?oc=5",
+        "source": "每日甘肃网",
+        "published_at": "2026-12-30T08:19:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55RnBYSkNqWnBaR01jbHRuQ3oxZmZMNFVZVUJGNVB4NXRqcDhnNFBCMUpKX3FDal9OOVVxeThtbEZHOHVoUHp1eHU4dXNibm5kTC1fN2JDSGZOZUZ3WjV5bmdXU0ZOZGU4MUZUeUFFMGJTODg?oc=5",
         "image_url": "",
         "hot": true,
         "verified": false,
-        "quick_summary": "凤凰网这篇报道主要讲的是：【关注会宁5.8级地震】织出新希望。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "quick_summary": "每日甘肃网这篇报道主要讲的是：【关注会宁5.8级地震】日子被安排得妥妥帖帖。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
         "key_points": [
-          "核心事件：【关注会宁5.8级地震】织出新希望",
+          "核心事件：【关注会宁5.8级地震】日子被安排得妥妥帖帖",
+          "后续可继续关注主管部门通报、处置进展、影响范围和保障措施。"
+        ]
+      },
+      {
+        "category": "社会",
+        "title": "民进党当局歪曲抹黑“一国两制” 国台办回应",
+        "summary": "",
+        "source": "新华网",
+        "published_at": "2026-12-30T10:52:27+08:00",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yb3dpb0VlZmNGV1MzaG9DRXIwVVo1TUlCTlhNNDMzTGZ0T2VuZnBGcUxWa0NtNWJlMUIwR2VlYU80NWo1dTcyZk5uOWdJQTZteW9fRnpUbVc5bGRGX0FyUVJ1REN0eWpkc1dGU3JFWDdkeWM5ZnpZ?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：民进党当局歪曲抹黑“一国两制” 国台办回应。12月30日，国务院台办举行例行新闻发布会。有记者问，台陆委会近日就“一国两制”称，大陆不可能容许统一后台湾拥有言论和结社自由，也不可能让台湾维持正常的选举制度。台湾不会成为另外一个香港或澳门。",
+        "key_points": [
+          "核心事件：民进党当局歪曲抹黑“一国两制” 国台办回应",
+          "12月30日，国务院台办举行例行新闻发布会",
+          "有记者问，台陆委会近日就“一国两制”称，大陆不可能容许统一后台湾拥有言论和结社自由，也不可能让台湾维持正常的选举制度",
+          "台湾不会成为另外一个香港或澳门"
+        ]
+      },
+      {
+        "category": "社会",
+        "title": "“典”观2026丨2026刷屏海外的“China+”",
+        "summary": "",
+        "source": "新华网客户端",
+        "published_at": "2026-12-30T09:36:59+08:00",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPamE1Yy1ZbkQ1RGtFY09sdEhDVHVVZGZWeWtwRnJieEh1WXQ1M05rQ2t2U2xReEhZZlh3ZFB0RGN3dVVjblBhWldqeXpKNWhWdTNqRkY1RG51cl9lcXVHQTJGVVByZ3NfNllEbE1SYTNZbWpEYXdfUFV1UU1uMGNpVnlkLUtRWGtxQUxhV1A1M2tqZXl3a1lieFJR?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网客户端这篇报道主要讲的是：“典”观2026丨2026刷屏海外的“China+”。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：“典”观2026丨2026刷屏海外的“China+”",
+          "后续可继续关注主管部门通报、处置进展、影响范围和保障措施。"
+        ]
+      },
+      {
+        "category": "社会",
+        "title": "新华社权威快报丨2027年1月新规来了",
+        "summary": "",
+        "source": "新华网",
+        "published_at": "2026-12-30T09:12:23+08:00",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZEVSMmdMUmlvUnJiLXBYcUhfWEVCclc5S0ZsUERJTUNBdjJ0aWxnME4weXIwbEhGdkU0bngyQl9iVEZwR0VvTG0tZ0F2U1pVMnRJMzFUOE90Q2VUck5yRVgtbkJJcGVzWUl4VmhyX3VubzRQcWs2MDFkYTNaM3BtaGdYcw?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：新华社权威快报丨2027年1月新规来了。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：新华社权威快报丨2027年1月新规来了",
           "后续可继续关注主管部门通报、处置进展、影响范围和保障措施。"
         ]
       },
@@ -838,7 +902,7 @@
         "source": "新华网",
         "published_at": "2026-12-30T00:24:43+08:00",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTXRCUFM2bFJ0WjlhT05IUTdJXzgyXzlXY1NIYS1ua0NHbE1PMmFycDhFZ0x2a3RJUHluX3lPb3V3SW9JaV9xWmdXZ3hXa0Zrc2xpcWZra3A2dEhfVGZuUFdZVFA3aWFNcHpYVkVlUDBfMFcwTTBEVE92UXJ2bXZnMWFfYw?oc=5",
-        "image_url": "http://www.bing.com/th?id=ONUT.ULiHh_a7R2silLMbL_jjzQ&pid=News",
+        "image_url": "http://www.bing.com/th?id=ONUT.i4UO_a2IZZ0y7-esh21avA&pid=News",
         "hot": false,
         "verified": true,
         "quick_summary": "新华网这篇报道主要讲的是：广州白云机场年旅客吞吐量突破9000万人次。新华社广州12月29日电（记者田建川）29日，随着一架南航国产大飞机C919“大美湾区号”降落，广州白云国际机场年旅客吞吐量突破9000万人次，实现历史性跨越。2019年，白云机场年旅客吞吐量突破7000万人次。2025年12月，白云机场年旅客吞吐量突破8000万人次。",
@@ -851,90 +915,18 @@
       },
       {
         "category": "社会",
-        "title": "一技之长成就精彩——第48届世界技能大赛获奖选手代表讲述奋斗故事",
-        "summary": "12月29日，国务院新闻办公室在北京举行“新征程上的奋斗者”中外记者见面会，第48届世界技能大赛获奖选手代表围绕“技能改变世界 技能照亮前程”与中外记者见面交流。新华社记者 张笑宇 摄 新华社北京12月29日电 题：一技之长成就精彩——第48届世界技能大赛获奖选手代表讲述奋斗故事 新华社记者张…",
+        "title": "赵乐际同全国人大常委会会议列席代表座谈时强调 围绕大局依法履职 充分发挥代表作用",
+        "summary": "中共中央政治局常委、全国人大常委会委员长赵乐际29日下午同列席十四届全国人大常委会第二十六次会议的全国人大代表座谈交流。他强调，人大代表要深入学习贯彻党的二十届五中全会、中央经济工作会议精神，依法履行代表职责，推动人大工作高质量发展。 12月29日下午，中共中央政治局常委、全国人大常委会委员长…",
         "source": "新华网",
-        "published_at": "2026-12-30T00:07:53+08:00",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMFVaUEhhd3pfaGhQMXlIZGhDR3A5ZnVSekEtdS1BcVliWnBNbkd2VmFYbVo1YXhPMk1senQtSzdwamFMaGg3alVsMDFVRFBiQXkxVkhnSnh4Q2YtSW1vOE1SU0t3SlpGLWo2bExqMnpILUE4dXMtUG9ZU1VmY2RYZm5lVQ?oc=5",
-        "image_url": "http://www.bing.com/th?id=ONUT.DAFU66pNioiutgKXE30tZw&pid=News",
+        "published_at": "2026-12-29T22:14:14+08:00",
+        "url": "https://www.news.cn/politics/leaders/20261229/abbb1e2227634683a0fd021aa41bad08/c.html",
+        "image_url": "http://www.bing.com/th?id=ONUT.xh7ee6xXVxYlEDp9XgtKjQ&pid=News",
         "hot": false,
         "verified": true,
-        "quick_summary": "新华网这篇报道主要讲的是：一技之长成就精彩——第48届世界技能大赛获奖选手代表讲述奋斗故事。12月29日，国务院新闻办公室在北京举行“新征程上的奋斗者”中外记者见面会，第48届世界技能大赛获奖选手代表围绕“技能改变世界 技能照亮前程”与中外记者见面交流。",
+        "quick_summary": "新华网这篇报道主要讲的是：赵乐际同全国人大常委会会议列席代表座谈时强调 围绕大局依法履职 充分发挥代表作用。1 天前 · 新华社北京12月29日电 中共中央政治局常委、全国人大常委会委员长赵乐际29日下午同列席十四届全国人大常委会第二十六 …",
         "key_points": [
-          "核心事件：一技之长成就精彩——第48届世界技能大赛获奖选手代表讲述奋斗故事",
-          "12月29日，国务院新闻办公室在北京举行“新征程上的奋斗者”中外记者见面会，第48届世界技能大赛获奖选手代表围绕“技能改变世界 技能照亮前程”与中外记者见面交流",
-          "后续可继续关注主管部门通报、处置进展、影响范围和保障措施。"
-        ]
-      },
-      {
-        "category": "社会",
-        "title": "中央广电总台公布2027年春晚分会场",
-        "summary": "本文转自：新华网新华社北京12月29日电中央广播电视总台12月29日在京公布2027年春节联欢晚会分会场——山西太原、江西南昌、广东广州、甘肃敦煌将携手北京主会场，以各具特色的文艺表达讴歌时代，展现神州大地多姿多彩的新春图景。中央广电总台相关负责人介绍，分会场是总台春晚的重要组成部分，集中展示…",
-        "source": "新华网客户端",
-        "published_at": "2026-12-29T22:06:29+08:00",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcVFwRTVlV0VDSjIzb2tlY2gzNC1tWXd4ZTZDNm1paDYtT3R5WGxNSXFfRFB0UlZ4VElLNnpZbkxXdVNVRW85R29nUXNBQUcxUnZLSU5DSmotQVpWSXlFZGVaZjZSS25jRTdtVmQxNWNNZXpTRnVRWWZOS25YSHFsemdNdGViTDNqbmNpNzh3bUNCN0YzNmpIZEVn?oc=5",
-        "image_url": "http://www.bing.com/th?id=ONUT.T5HxrAeR1KPBrWwD73IQFg&pid=News",
-        "hot": false,
-        "verified": true,
-        "quick_summary": "新华网客户端这篇报道主要讲的是：中央广电总台公布2027年春晚分会场。本文转自：新华网新华社北京12月29日电中央广播电视总台12月29日在京公布2027年春节联欢晚会分会场——山西太原、江西南昌、广东广州、甘肃敦煌将携手北京主会场，以各具特色的文艺表达讴歌时代，展现神州大地多姿多彩的新春图景。中央广电总台相关负责人介绍，分会场是总台春晚的重要组成部分，集中展示…",
-        "key_points": [
-          "核心事件：中央广电总台公布2027年春晚分会场",
-          "本文转自：新华网新华社北京12月29日电中央广播电视总台12月29日在京公布2027年春节联欢晚会分会场——山西太原、江西南昌、广东广州、甘肃敦煌将携手北京主会场，以各具特色的文艺表达讴歌时代，展现神州大地多姿多彩的新…",
-          "中央广电总台相关负责人介绍，分会场是总台春晚的重要组成部分，集中展示…"
-        ]
-      },
-      {
-        "category": "社会",
-        "title": "中领馆提醒墨西哥下加利福尼亚州中国公民注意防范持续强降雨及次生灾害",
-        "summary": "央视网消息：据“中国驻蒂华纳总领馆”微信公众号消息，受第16号、17号冷锋及厄尔尼诺现象影响，墨西哥国家气象局及下加利福尼亚州政府发布相关预警，自2026年12月29日起至2027年1月4日，下加州将持续出现降雨天气，并可能引发积水、内涝、山体滑坡、道路中断及电线脱落等次生灾害。中国驻蒂华纳总…",
-        "source": "央视网",
-        "published_at": "2026-12-29T09:53:36+08:00",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sbFBUTExDcXFuRHdvaU1iSmZ6dGtMWldFb3A4NDF3SGZiblpUY2F5aDJOOWM4YWpjVlJqZEVJSlVtdVdjenltMnJqbjV6NWFqUkdzcTFxRVUzUlh4ZUtLYXZKZTQxMjlydmdhWUZLNnBpS0RYX2g5Ng?oc=5",
-        "image_url": "",
-        "hot": false,
-        "verified": true,
-        "quick_summary": "央视网这篇报道主要讲的是：中领馆提醒墨西哥下加利福尼亚州中国公民注意防范持续强降雨及次生灾害。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
-        "key_points": [
-          "核心事件：中领馆提醒墨西哥下加利福尼亚州中国公民注意防范持续强降雨及次生灾害",
-          "后续可继续关注主管部门通报、处置进展、影响范围和保障措施。"
-        ]
-      },
-      {
-        "category": "社会",
-        "title": "中国方案夯实柬泰和平基础",
-        "summary": "自2025年12月27日达成停火协议以来，在中国和国际社会的共同努力下，柬泰两国边境局势总体趋稳，紧张态势逐步缓和。双方解决争议的方式从军事对抗回归外交谈判。双边议题的重心也逐步转向边境治理、经贸往来、青年交流、人道主义事务等“后冲突”问题。从安宁茶叙到抚仙湖会晤，再到北京茶叙，中国始终以自己…",
-        "source": "新华网",
-        "published_at": "2026-12-29T21:23:07+08:00",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83NWxsYnNkTHY3aFp6NUtXbVhGLWItcmpCRVNRT1oyMHhRaDdlaHI1R2tCZFRwLUZ3dXZaS0ZCRjVhN29JWThkN0dtWnI3a1o5WDAwYTV2cUI1OFJWVkI1R0VIcy1IbDVYOXIzOWxETzBrX3UxZVFPYWtUenJyUQ?oc=5",
-        "image_url": "",
-        "hot": false,
-        "verified": true,
-        "quick_summary": "新华网这篇报道主要讲的是：中国方案夯实柬泰和平基础。自2025年12月27日达成停火协议以来，在中国和国际社会的共同努力下，柬泰两国边境局势总体趋稳，紧张态势逐步缓和。双方解决争议的方式从军事对抗回归外交谈判。双边议题的重心也逐步转向边境治理、经贸往来、青年交流、人道主义事务等“后冲突”问题。从安宁茶叙到抚仙湖会晤，再到北京茶叙，中国始终以自己…",
-        "key_points": [
-          "核心事件：中国方案夯实柬泰和平基础",
-          "自2025年12月27日达成停火协议以来，在中国和国际社会的共同努力下，柬泰两国边境局势总体趋稳，紧张态势逐步缓和",
-          "双方解决争议的方式从军事对抗回归外交谈判",
-          "双边议题的重心也逐步转向边境治理、经贸往来、青年交流、人道主义事务等“后冲突”问题",
-          "从安宁茶叙到抚仙湖会晤，再到北京茶叙，中国始终以自己…"
-        ]
-      },
-      {
-        "category": "社会",
-        "title": "李强会见缅甸总统敏昂莱",
-        "summary": "李强表示，中缅是山水相连的友好邻邦。今年6月，习近平主席同总统先生举行会晤，为新形势下推进中缅命运共同体建设指明方向。中方将发展对缅关系置于周边外交重要位置，支持缅甸走符合本国国情的发展道路，维护自身主权、安全和发展利益。中方愿同缅方进一步巩固政治互信，拓展务实合作，推动中缅命运共同体建设不断…",
-        "source": "新华网",
-        "published_at": "2026-12-29T21:12:21+08:00",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcVFkTXFqci0yV0R3S2Raa1hBb3dWNlotSnY4RFE3ZEFpdWxkTGgwdlIwRW8ySndBdXE3OGc2T0I0MTlESk1VVlZPWDRSZVZNdzlBZGhsT3NSMjlTREwtUFJTaGdhT0d2R1VVT3FUVjFac3JzOVdsbG9veUFicmdlU09yV0tOVWE5QW1zYWdn?oc=5",
-        "image_url": "http://www.bing.com/th?id=ONUT._m9T8RGwd8w-L73URwAdqA&pid=News",
-        "hot": false,
-        "verified": true,
-        "quick_summary": "新华网这篇报道主要讲的是：李强会见缅甸总统敏昂莱。李强表示，中缅是山水相连的友好邻邦。今年6月，习近平主席同总统先生举行会晤，为新形势下推进中缅命运共同体建设指明方向。中方将发展对缅关系置于周边外交重要位置，支持缅甸走符合本国国情的发展道路，维护自身主权、安全和发展利益。中方愿同缅方进一步巩固政治互信，拓展务实合作，推动中缅命运共同体建设不断…",
-        "key_points": [
-          "核心事件：李强会见缅甸总统敏昂莱",
-          "李强表示，中缅是山水相连的友好邻邦",
-          "今年6月，习近平主席同总统先生举行会晤，为新形势下推进中缅命运共同体建设指明方向",
-          "中方将发展对缅关系置于周边外交重要位置，支持缅甸走符合本国国情的发展道路，维护自身主权、安全和发展利益",
-          "中方愿同缅方进一步巩固政治互信，拓展务实合作，推动中缅命运共同体建设不断…"
+          "核心事件：赵乐际同全国人大常委会会议列席代表座谈时强调 围绕大局依法履职 充分发挥代表作用",
+          "1 天前 · 新华社北京12月29日电 中共中央政治局常委、全国人大常委会委员长赵乐际29日下午同列席十四届全国人大常委会第二十六 …"
         ]
       },
       {
@@ -955,36 +947,33 @@
       },
       {
         "category": "社会",
-        "title": "福建：传统产业“转”出新天地",
+        "title": "上海通报5起违反中央八项规定精神问题",
         "summary": "",
         "source": "新华网",
-        "published_at": "2026-12-29T17:13:17+08:00",
-        "url": "https://www.xinhuanet.com/fortune/20261229/c79ed2cf535849fba53f0d2f79c70e3b/c.html",
+        "published_at": "2026-12-29T18:23:15+08:00",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNFVqSzNyb3BqNlVYVnFFOWVuS0ZCcXZPYVIyek0xMWZxYUFrNlhLSC1WODE2aGJNZHZCTTBzZERkUnBoeGdUN09ZQzg5dmJsUV9lcFc4bE9wOUFpNWUzX1N4ZGZleVdIUEMxazk4U3NOOTZqVl9qd3VEeDRFN0NMUDRXZw?oc=5",
         "image_url": "",
         "hot": false,
         "verified": true,
-        "quick_summary": "新华网这篇报道主要讲的是：福建：传统产业“转”出新天地。福建经济以实体经济为主，传统产业量大面广，这是优势，也是根基。在日前举行的福建省委经济工作会议上，福建省明确要紧紧依靠结构性调整优化实现转型发展，以壮士断腕的决心和勇气推进传统产业转型升级，强科技、聚链条、去低效，让“老树”在阵痛中发出新芽。在九牧集团的5G智能马桶工厂，车间内，各种物料智能传递，电子显示屏实时显示车间运行情况，产业工人与机器人在流水线上各司其职、精准作业。”九牧集团董事长林孝发说，在很多人看来，卫浴行业是传统行业，而九牧坚持自主创新，在全球设有16个研发中心，以每年不低于销售额10%的研发投入，不断抢占市场。推进科技赋能产业升级，正是福建传统产业“焕新”的关键之举。",
+        "quick_summary": "新华网这篇报道主要讲的是：上海通报5起违反中央八项规定精神问题。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
         "key_points": [
-          "核心事件：福建：传统产业“转”出新天地",
-          "福建经济以实体经济为主，传统产业量大面广，这是优势，也是根基",
-          "在日前举行的福建省委经济工作会议上，福建省明确要紧紧依靠结构性调整优化实现转型发展，以壮士断腕的决心和勇气推进传统产业转型升级，强科技、聚链条、去低效，让“老树”在阵痛中发出新芽",
-          "在九牧集团的5G智能马桶工厂，车间内，各种物料智能传递，电子显示屏实时显示车间运行情况，产业工人与机器人在流水线上各司其职、精准作业",
-          "”九牧集团董事长林孝发说，在很多人看来，卫浴行业是传统行业，而九牧坚持自主创新，在全球设有16个研发中心，以每年不低于销售额10%的研发投入，不断抢占市场"
+          "核心事件：上海通报5起违反中央八项规定精神问题",
+          "后续可继续关注主管部门通报、处置进展、影响范围和保障措施。"
         ]
       },
       {
         "category": "社会",
-        "title": "文旅新探丨2026新探：山河有信，阅见中国",
+        "title": "党的二十届五中全会主要文件外文版和民族文版出版发行",
         "summary": "",
         "source": "新华网",
-        "published_at": "2026-12-29T16:52:31+08:00",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeFB2b2xIa29lRm01eWRNaW5DaEU1dXNIQnMyOU9FWExiRTYxd2dBelhYa0ZJSEdEdXk2dk1mOXlPSGoxMllNSnZ2NjMwbkxrSTEtTE4yZFpxSnVDdDJrTFROclNCaXdrWVdlMEJMX2dKd1dxUklVQXVsTkw5V3dtS3ltOA?oc=5",
+        "published_at": "2026-12-29T17:23:53+08:00",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ0J4RFhRXzBaUXlqd050TEZIR0I5X0h3eDJWbXU5ckJZUGNQMUxCV0lGaFRCb1pOUldWVGpGNWZPdEZwYzVDZDNGeXN6M3J0cTRTMFdSWVAwYXl6QmpXaUdOaG54MkR4QlZ4c2FvLVBDQlIzaktES1d4QWM5bXMzbmFkZw?oc=5",
         "image_url": "",
         "hot": false,
         "verified": true,
-        "quick_summary": "新华网这篇报道主要讲的是：文旅新探丨2026新探：山河有信，阅见中国。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "quick_summary": "新华网这篇报道主要讲的是：党的二十届五中全会主要文件外文版和民族文版出版发行。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
         "key_points": [
-          "核心事件：文旅新探丨2026新探：山河有信，阅见中国",
+          "核心事件：党的二十届五中全会主要文件外文版和民族文版出版发行",
           "后续可继续关注主管部门通报、处置进展、影响范围和保障措施。"
         ]
       }
@@ -1009,148 +998,153 @@
       },
       {
         "category": "AI",
-        "title": "360发布金融行业专项AI安全防护方案",
-        "summary": "近日，针对第三方支付机构的银企直连系统遭遇黑客借助AI工具发起的攻击，360依托“仪天阵”“破阵子”等AI安全能力，完成攻击识别和自动化追踪，系统还原AI攻击的完整链路，并发布面向金融机构的专项AI安全解决方案。 此次追查中，360通过“仪天阵”AI蜜罐捕获攻击活动，并锁定了攻击者使用的AI自…",
-        "source": "新华网",
-        "published_at": "2026-12-29T17:08:01+08:00",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5iZnZLQnRjd3gwOTBTNVpvS3g1UGhyYW1LOWNJLThKYWxwVHEyaXBjbkZ6cEVOOVlzaDhQWHowZF9fUFNMQUphMFU5WXJGaGQ0a3BXbGNpc2MwM29fdTRjMk0yaGRCSUxXTmIxWTNtRld1ZlZ6TmRHT05mNGg?oc=5",
-        "image_url": "",
+        "title": "美科技公司发起1000美元预算限额测试，DeepSeek击败Anthropic和OpenAI",
+        "summary": "近日， 美国金融 科技公司Ramp首席经济学家Ara Kharazian在社交媒体发文称，由于 网络安全 等相关情况，他们给了OpenAI、 Anthropic 和DeepSeek旗下模型各1000美元的限额，用于扫描Ramp的一个关键基础设施代码库。",
+        "source": "经济观察网",
+        "published_at": "2026-12-30T10:30:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKb3dCb3dzcFMxT3NpZU5ucFVUNUdIUDAwb2lWTWZkWnQyRGRPMGpsencxQnEyaUJxY2dqbTdCTWtvMnRaRk1ha1FoQnpiZS1Ra1BNZ3ZOLVA?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.-rYPR5LUmthfTEq08iBcVA&pid=News",
         "hot": false,
-        "verified": true,
-        "quick_summary": "新华网这篇报道主要讲的是：360发布金融行业专项AI安全防护方案。近日，针对第三方支付机构的银企直连系统遭遇黑客借助AI工具发起的攻击，360依托“仪天阵”“破阵子”等AI安全能力，完成攻击识别和自动化追踪，系统还原AI攻击的完整链路，并发布面向金融机构的专项AI安全解决方案。此次追查中，360通过“仪天阵”AI蜜罐捕获攻击活动，并锁定了攻击者使用的AI自…",
+        "verified": false,
+        "quick_summary": "经济观察网这篇报道主要讲的是：美科技公司发起1000美元预算限额测试，DeepSeek击败Anthropic和OpenAI。近日， 美国金融 科技公司Ramp首席经济学家Ara Kharazian在社交媒体发文称，由于 网络安全 等相关情况，他们给了OpenAI、 Anthropic 和DeepSeek旗下模型各1000美元的限额，用于扫描Ramp的一个关键基础设施代码库。",
         "key_points": [
-          "核心事件：360发布金融行业专项AI安全防护方案",
-          "近日，针对第三方支付机构的银企直连系统遭遇黑客借助AI工具发起的攻击，360依托“仪天阵”“破阵子”等AI安全能力，完成攻击识别和自动化追踪，系统还原AI攻击的完整链路，并发布面向金融机构的专项AI安全解决方案",
-          "此次追查中，360通过“仪天阵”AI蜜罐捕获攻击活动，并锁定了攻击者使用的AI自…"
-        ]
-      },
-      {
-        "category": "AI",
-        "title": "中国人寿联合复旦发布AI保险报告：三重拐点叠加 AI从效率工具转向战略基础设施",
-        "summary": "",
-        "source": "新华网客户端",
-        "published_at": "2026-12-29T14:20:55+08:00",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVVp3Yk9qbUxwRGdVNFVGNjR3N3JHV1d5LV9rZHZ4SEJSOGIzdHBleWxRWEszTnU1WVQwR2YzbEx2UWJvNGZXT2tzcWlYM3Vsd3JMU1kyMy1pTlhPQ1JwbWx1d0JrYVhGX1ZYTnVLcDZsdHhZWGRtR2lEZ3B6c1ZlMDNIX1g0ZnFWMkdtTFFvWHNGZGVkenZ5RVlB?oc=5",
-        "image_url": "",
-        "hot": false,
-        "verified": true,
-        "quick_summary": "新华网客户端这篇报道主要讲的是：中国人寿联合复旦发布AI保险报告：三重拐点叠加 AI从效率工具转向战略基础设施。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
-        "key_points": [
-          "核心事件：中国人寿联合复旦发布AI保险报告：三重拐点叠加 AI从效率工具转向战略基础设施",
+          "核心事件：美科技公司发起1000美元预算限额测试，DeepSeek击败Anthropic和OpenAI",
+          "近日， 美国金融 科技公司Ramp首席经济学家Ara Kharazian在社交媒体发文称，由于 网络安全 等相关情况，他们给了OpenAI、 Anthropic 和DeepSeek旗下模型各1000美元的限额，用于扫描…",
           "后续可继续关注官方发布、模型或产品能力、上线时间、商业化、监管与行业反馈。"
         ]
       },
       {
         "category": "AI",
-        "title": "机器人软件公司Physical Intelligence融资估值达206亿美元，大模型加速进入具身智能",
+        "title": "看懂垂域大模型：AI不是只有聊天这一种打开方式",
+        "summary": "山东立足产业禀赋，在人工智能赋能制造业领域先行探索垂直领域大模型发展，培育出海若、天智、星际、云鼎、星港、尚智、奇智孔明七个头部大模型，犹如“齐鲁七星”，覆盖工业制造、冶金、矿山、港航等领域，是山东推动科技创新与产业创新深度融合的生动注脚。",
+        "source": "新华网",
+        "published_at": "2026-12-30T09:12:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XTUlLYU5TTnFxOUU5aHdEV0Z1TFB6MzFmd0VyYXVITDBnR3oxNUV6UERvRXk5dWhOZHQ3bjJSdHI1Zl9IS1JNaFZ0ZzRvbHJvNFg4TWxRLWl4TzYtT004SjBsZHVOOVFLdlE0bmRFLU9kV3hfN3JuZlNCTmE?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网这篇报道主要讲的是：看懂垂域大模型：AI不是只有聊天这一种打开方式。山东立足产业禀赋，在人工智能赋能制造业领域先行探索垂直领域大模型发展，培育出海若、天智、星际、云鼎、星港、尚智、奇智孔明七个头部大模型，犹如“齐鲁七星”，覆盖工业制造、冶金、矿山、港航等领域，是山东推动科技创新与产业创新深度融合的生动注脚。",
+        "key_points": [
+          "核心事件：看懂垂域大模型：AI不是只有聊天这一种打开方式",
+          "山东立足产业禀赋，在人工智能赋能制造业领域先行探索垂直领域大模型发展，培育出海若、天智、星际、云鼎、星港、尚智、奇智孔明七个头部大模型，犹如“齐鲁七星”，覆盖工业制造、冶金、矿山、港航等领域，是山东推动科技创新与产业创…",
+          "后续可继续关注官方发布、模型或产品能力、上线时间、商业化、监管与行业反馈。"
+        ]
+      },
+      {
+        "category": "AI",
+        "title": "奥尔特曼等五大AI巨头将齐赴国会！美国监管风向或迎转变",
         "summary": "",
-        "source": "虎嗅网",
-        "published_at": "2026-12-29T23:14:51+08:00",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHQ3lhaDRHWmxwOEk3elBwYmV6ajFjb0lOQnZqMU9ZWEdZRlJSMEYtc3h2WThCQVF2UUZNRGlmSlRUSk44T0dfSUN0b3lrSUJETkhzUA?oc=5",
+        "source": "财联社电报",
+        "published_at": "2026-12-30T11:03:43+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBMTC1rVUVCS2hUam5FcXVDMWlEUEhoWUc3amNsZ1BxSUp5MVJQSk5EY3dVbmFyQVVmSlpwcTJBSjJTazdBR0E?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "财联社电报这篇报道主要讲的是：奥尔特曼等五大AI巨头将齐赴国会！美国监管风向或迎转变。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：奥尔特曼等五大AI巨头将齐赴国会！美国监管风向或迎转变",
+          "后续可继续关注官方发布、模型或产品能力、上线时间、商业化、监管与行业反馈。"
+        ]
+      },
+      {
+        "category": "AI",
+        "title": "甲骨文借款至多160亿美元 用于购买OpenAI的数据中心芯片",
+        "summary": "据报道，两名知情人士透露，甲骨文已安排借入近160亿美元，用于购买OpenAI自主设计的数据中心芯片。",
+        "source": "东方财富",
+        "published_at": "2026-12-30T11:00:58+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OdUd5VFR3T0l6ZXhpN3M3Tm1pM0RfNG5uWHd0cnNpZzA4VndJV1U1VnVYVXFIc3ZRZlpvV3dJUWFWZzdYR181Q3dwZ2pJVldyM2FRTVh3ekMwbW9acUdyclJJQVJFQQ?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.nYSmuBCPJQYfxWCVs-nxeA&pid=News",
+        "hot": false,
+        "verified": false,
+        "quick_summary": "东方财富这篇报道主要讲的是：甲骨文借款至多160亿美元 用于购买OpenAI的数据中心芯片。据报道，两名知情人士透露，甲骨文已安排借入近160亿美元，用于购买OpenAI自主设计的数据中心芯片。",
+        "key_points": [
+          "核心事件：甲骨文借款至多160亿美元 用于购买OpenAI的数据中心芯片",
+          "据报道，两名知情人士透露，甲骨文已安排借入近160亿美元，用于购买OpenAI自主设计的数据中心芯片",
+          "后续可继续关注官方发布、模型或产品能力、上线时间、商业化、监管与行业反馈。"
+        ]
+      },
+      {
+        "category": "AI",
+        "title": "“AI+学术”如何趋利避害（新知）",
+        "summary": "",
+        "source": "人民日报",
+        "published_at": "2026-12-30T10:14:24+08:00",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tSm96N3diaEQ1eTMzWE9xMndQa3JVOE8zTHM3WWxxVDZpWWNwWmpPdlhwc3RqYjNlMVdXaWlCdmlTZnVuNzQwS0JtcEJRdGRTNmwtbTZPd0s1Y3p1cGNQV0poQzJrelJsM3ZnWTZrV1RlLXFBY28yTHdxYWU5V3M?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "人民日报这篇报道主要讲的是：“AI+学术”如何趋利避害（新知）。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：“AI+学术”如何趋利避害（新知）",
+          "后续可继续关注官方发布、模型或产品能力、上线时间、商业化、监管与行业反馈。"
+        ]
+      },
+      {
+        "category": "AI",
+        "title": "“中国故事”AI影创产业高峰对话在杭州举行",
+        "summary": "",
+        "source": "新华网浙江",
+        "published_at": "2026-12-30T09:18:26+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMHVUMnR1cUcxckRhY2s5eDliYkxFLXh6TzBSSm1jMW56MVl0bDFVMFAyU2w5MGZYZzRDVzcwb211QjBLR2w0Z2hTNzZxT1JpalMyMkJRZkRZM3dfUVo2d2k1X1RKR0ZZTWtYRGZKSmRMMS1LdldJX2pnMG5jZkRqSndR?oc=5",
+        "image_url": "",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "新华网浙江这篇报道主要讲的是：“中国故事”AI影创产业高峰对话在杭州举行。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "key_points": [
+          "核心事件：“中国故事”AI影创产业高峰对话在杭州举行",
+          "后续可继续关注官方发布、模型或产品能力、上线时间、商业化、监管与行业反馈。"
+        ]
+      },
+      {
+        "category": "AI",
+        "title": "新闻1＋1丨2026年度字词 为何指向“人工智能”？",
+        "summary": "2026海内外年度关键字或词为何大多与“人工智能”有关？2026改变的不仅是“人工智能”的能力上限，更是人与“人工智能”的相对位置。本期《新闻1+1》关注：2026年度字词，为何指向“人工智能”？",
+        "source": "央视网",
+        "published_at": "2026-12-30T07:10:05+08:00",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBY0hnWVV4bTJJLW82bGYyT2lXM2h2MnNYNlRvMWhIR05EQkttZTd3a2FTWUxSSXdWbDUzbUx3QjlWaktnOUZUODkybGQwWWdHMUp4amdQZFVYdnNSaGJtNDM1YXdZMFRHcFVFNng5S2pVTFhyQWlQMQ?oc=5",
+        "image_url": "http://www.bing.com/th?id=ONUT.3_e9YhFKC5opzvk3YAa4Ow&pid=News",
+        "hot": false,
+        "verified": true,
+        "quick_summary": "央视网这篇报道主要讲的是：新闻1＋1丨2026年度字词 为何指向“人工智能”？。近日，由国家语言资源监测与研究中心、商务印书馆联合主办的“汉语盘点2026”活动揭晓，2026年度国内字和国内词，分别是“智”和“词元（token）”，国际字和国际词分别是“人”和“人工智能治理”。2026海内外年度关键字或词为何大多与“人工智能”有关？2026改变的不仅是“人工智能”的能力上限，更是人与“人工智能”的相对位置。",
+        "key_points": [
+          "核心事件：新闻1＋1丨2026年度字词 为何指向“人工智能”？",
+          "近日，由国家语言资源监测与研究中心、商务印书馆联合主办的“汉语盘点2026”活动揭晓，2026年度国内字和国内词，分别是“智”和“词元（token）”，国际字和国际词分别是“人”和“人工智能治理”",
+          "2026海内外年度关键字或词为何大多与“人工智能”有关",
+          "2026改变的不仅是“人工智能”的能力上限，更是人与“人工智能”的相对位置"
+        ]
+      },
+      {
+        "category": "AI",
+        "title": "谷歌称黑客窃取了两款Gemini模型的代码",
+        "summary": "",
+        "source": "华尔街日报中文网",
+        "published_at": "2026-12-30T07:33:00+08:00",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHBaOXo0a0tjZVBEc3d6VGc2UUZLNmNEaW1xQmh4eVNJRzBrdjZXWW5iNDJBb2gtY3lPYU9OaDRyemRvVVk1dTZIcEp4RzloMzdUdF9LVWZiZ0FjQ2QtVUtPeW93SF9ESVhleGJyXzgyUENJX1dUV203Z1BDTXg1dXpoTWZCNVpnd3VnTnJSRGZlQzF5?oc=5",
         "image_url": "",
         "hot": false,
         "verified": false,
-        "quick_summary": "虎嗅网这篇报道主要讲的是：机器人软件公司Physical Intelligence融资估值达206亿美元，大模型加速进入具身智能。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "quick_summary": "华尔街日报中文网这篇报道主要讲的是：谷歌称黑客窃取了两款Gemini模型的代码。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
         "key_points": [
-          "核心事件：机器人软件公司Physical Intelligence融资估值达206亿美元，大模型加速进入具身智能",
+          "核心事件：谷歌称黑客窃取了两款Gemini模型的代码",
           "后续可继续关注官方发布、模型或产品能力、上线时间、商业化、监管与行业反馈。"
         ]
       },
       {
         "category": "AI",
-        "title": "专家探讨AI赋能教育：守住文化根脉与育人初心",
+        "title": "“大模型训练搬上天”尚不现实，王兴兴看好的太空算力卡在哪？",
         "summary": "",
-        "source": "新华网广东",
-        "published_at": "2026-12-29T18:16:47+08:00",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTWg2UXhDQjZBYzhGd3IyanVHYkNSbHJuek5BeEdEUjF5X01NX1dqSENKeWs1MDNROXBrd2tXaThWc0FYbDlhWUhYMENMY09yWmNlTHlmdGE4RUY2N2pURTN4WkFTb3I0cnhXUDc4X2xWR2c0a2RERDNFZ1MyaWdNSjVB?oc=5",
+        "source": "东方财富",
+        "published_at": "2026-12-30T08:33:45+08:00",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Mb2ttcUwwTk90YmJYeGptUEJNWERNNXJvZHZacmQwU3JTUGZ3U0NrcUNQZHM2czRFNUF6OXZtVUtiUTVLU1NhRmZlTWtzbS1IZkxZTHJ2YkRtenEtcjZ3UjdxMA?oc=5",
         "image_url": "",
         "hot": false,
-        "verified": true,
-        "quick_summary": "新华网广东这篇报道主要讲的是：专家探讨AI赋能教育：守住文化根脉与育人初心。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
+        "verified": false,
+        "quick_summary": "东方财富这篇报道主要讲的是：“大模型训练搬上天”尚不现实，王兴兴看好的太空算力卡在哪？。“人类文明在某种意义上会在未来几年变成星际文明，这个概率我觉得非常大。”12月10日，宇树科技创始人王兴兴在国际人工智能开放创新会议上作出这一判断：具身智能的“GPT时刻”已接近临界点；太空算力的价值不只是算力本身，更在于能让人类文明变成 ...。",
         "key_points": [
-          "核心事件：专家探讨AI赋能教育：守住文化根脉与育人初心",
-          "后续可继续关注官方发布、模型或产品能力、上线时间、商业化、监管与行业反馈。"
-        ]
-      },
-      {
-        "category": "AI",
-        "title": "青少好课：以教研打磨课程 用AI陪伴学习过程",
-        "summary": "",
-        "source": "新华网客户端",
-        "published_at": "2026-12-29T17:36:13+08:00",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcldCUHpKcVAyZnRBX1ppQ2FRS21OYXVEZDlIb3Y1aTJqemVidE5LNU1aVlpGMnhqajViVzBuOE5CWjRmS1NNczVlMDFEckZ0b2FVV2RIc21WTVJ5S0h6WlRTaVR1MVNZN0liM3VGc2kxd0UxcEluaXgxaU1fUlJ4aFBGcGI2N2xULXJnTTlZVG5Ed2FpNDRxZWxn?oc=5",
-        "image_url": "",
-        "hot": false,
-        "verified": true,
-        "quick_summary": "新华网客户端这篇报道主要讲的是：青少好课：以教研打磨课程 用AI陪伴学习过程。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
-        "key_points": [
-          "核心事件：青少好课：以教研打磨课程 用AI陪伴学习过程",
-          "后续可继续关注官方发布、模型或产品能力、上线时间、商业化、监管与行业反馈。"
-        ]
-      },
-      {
-        "category": "AI",
-        "title": "筑牢AI基础设施信任底座 硅基流动首家通过中国信通院ZDR专项评测",
-        "summary": "",
-        "source": "新华网",
-        "published_at": "2026-12-29T17:15:48+08:00",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUS21JRG1rOHY5Z0F3cjZOdWFOaW1XV2w3YzdzRXJTWXYyQ3dSdHcwVjBQZDd3TzJXTW8tNFljN1RZSDBvR1hUMFhXVExwcVVfTC0yOVBvd0RrUm5XU2hiWlVvTGQ3SXVUd0FtR1F3LVRIOGpEZ0x4MVA1dm0?oc=5",
-        "image_url": "",
-        "hot": false,
-        "verified": true,
-        "quick_summary": "新华网这篇报道主要讲的是：筑牢AI基础设施信任底座 硅基流动首家通过中国信通院ZDR专项评测。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
-        "key_points": [
-          "核心事件：筑牢AI基础设施信任底座 硅基流动首家通过中国信通院ZDR专项评测",
-          "后续可继续关注官方发布、模型或产品能力、上线时间、商业化、监管与行业反馈。"
-        ]
-      },
-      {
-        "category": "AI",
-        "title": "好课在线：谈AI在教学中的应用",
-        "summary": "人工智能的发展推动护理专业教学评价向智能化方向转变。传统评价方式在客观性、过程性及个体化反馈方面存在不足，智能评价通过融合自然语言处理、计算机视觉、机器学习及生成式人工智能等技术，可实现对护理专业学生认知、技能、应激状态及沟通能力 ...",
-        "source": "新华网客户端",
-        "published_at": "2026-12-29T17:11:13+08:00",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORnBhdWRXYkx0NzU4UU1YQkN2cVMzYXNDbjh3eURwLV84N09UcnVfZklCUDJJaDhVOE5Id0lQUG9RNkJxWFZIc1lObnQtN2hFU0hPcHM0b1JYdkY5aHZ3bWh2bmdrbkdTRnE5dFNORzd4WHVrc3pZM1ZvNDVmRUh6MEdYUjZSVTdVRDdvMnNCcXZpWE1HaXFHNmhR?oc=5",
-        "image_url": "",
-        "hot": false,
-        "verified": true,
-        "quick_summary": "新华网客户端这篇报道主要讲的是：好课在线：谈AI在教学中的应用。人工智能的发展推动护理专业教学评价向智能化方向转变。传统评价方式在客观性、过程性及个体化反馈方面存在不足，智能评价通过融合自然语言处理、计算机视觉、机器学习及生成式人工智能等技术，可实现对护理专业学生认知、技能、应激状态及沟通能力 ...。",
-        "key_points": [
-          "核心事件：好课在线：谈AI在教学中的应用",
-          "人工智能的发展推动护理专业教学评价向智能化方向转变",
-          "传统评价方式在客观性、过程性及个体化反馈方面存在不足，智能评价通过融合自然语言处理、计算机视觉、机器学习及生成式人工智能等技术，可实现对护理专业学生认知、技能、应激状态及沟通能力 ..."
-        ]
-      },
-      {
-        "category": "AI",
-        "title": "AI让银行可以更好地读懂每一门小微生意",
-        "summary": "",
-        "source": "新华网",
-        "published_at": "2026-12-29T17:11:08+08:00",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12ZEY3Zm5HcUlSVUNZQldNbGZuOEx3LUx1Uk9zZXl4cEZCNDFJcVh0bi1UUHZBQVp6eFVPSG1PR0syRkR0U0hpYVk0aEZOdW5DMXhSTWRZdjVrU1FHMDJsQ0ZBU190M05nOUxYRWhhcEF0dmFsbm1oUEpTTzk?oc=5",
-        "image_url": "",
-        "hot": false,
-        "verified": true,
-        "quick_summary": "新华网这篇报道主要讲的是：AI让银行可以更好地读懂每一门小微生意。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
-        "key_points": [
-          "核心事件：AI让银行可以更好地读懂每一门小微生意",
-          "后续可继续关注官方发布、模型或产品能力、上线时间、商业化、监管与行业反馈。"
-        ]
-      },
-      {
-        "category": "AI",
-        "title": "通辽200MW/800MWh储能电站并网 远景AI储能助力蒙东高标准并网",
-        "summary": "",
-        "source": "新华网",
-        "published_at": "2026-12-29T16:38:49+08:00",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOHZlWW1abXB5MFFIWDlQb1JJajB3S1lEQzJyQnhCQ2VNQzVHTmdQdVJsYzIydUhrczFBX19JQnhLcjBsbGo0Nl84bzJNaFgwSVFtNjRPdmNVVWFRNXFTbk45RVhmMk50b3JESi1EOGpFV3k2a2JrR19EZGdGcFNKNg?oc=5",
-        "image_url": "",
-        "hot": false,
-        "verified": true,
-        "quick_summary": "新华网这篇报道主要讲的是：通辽200MW/800MWh储能电站并网 远景AI储能助力蒙东高标准并网。目前能稳定核实到的正文信息有限，因此这里暂不补写未经来源支持的细节；可通过原报道继续查看完整内容。",
-        "key_points": [
-          "核心事件：通辽200MW/800MWh储能电站并网 远景AI储能助力蒙东高标准并网",
-          "后续可继续关注官方发布、模型或产品能力、上线时间、商业化、监管与行业反馈。"
+          "核心事件：“大模型训练搬上天”尚不现实，王兴兴看好的太空算力卡在哪？",
+          "“人类文明在某种意义上会在未来几年变成星际文明，这个概率我觉得非常大",
+          "”12月10日，宇树科技创始人王兴兴在国际人工智能开放创新会议上作出这一判断：具身智能的“GPT时刻”已接近临界点",
+          "太空算力的价值不只是算力本身，更在于能让人类文明变成 ..."
         ]
       }
     ]
@@ -1159,64 +1153,64 @@
     {
       "name": "黄金",
       "symbol": "GC=F",
-      "price": "760.35",
+      "price": "762.64",
       "unit": "元/克",
-      "change_pct": -2.11,
-      "note": "人民币换算 · 美元兑人民币 6.6609 · Yahoo Finance 延迟行情",
+      "change_pct": -1.82,
+      "note": "人民币换算 · 美元兑人民币 6.6635 · Yahoo Finance 延迟行情",
       "previous_price": "776.75",
       "currency": "CNY"
     },
     {
       "name": "白银",
       "symbol": "SI=F",
-      "price": "8818.82",
+      "price": "8831.90",
       "unit": "元/千克",
-      "change_pct": -1.55,
-      "note": "人民币换算 · 美元兑人民币 6.6609 · Yahoo Finance 延迟行情",
+      "change_pct": -1.41,
+      "note": "人民币换算 · 美元兑人民币 6.6635 · Yahoo Finance 延迟行情",
       "previous_price": "8957.88",
       "currency": "CNY"
     },
     {
       "name": "WTI原油",
       "symbol": "CL=F",
-      "price": "525.41",
+      "price": "522.15",
       "unit": "元/桶",
-      "change_pct": -1.92,
-      "note": "人民币换算 · 美元兑人民币 6.6609 · Yahoo Finance 延迟行情",
+      "change_pct": -2.53,
+      "note": "人民币换算 · 美元兑人民币 6.6635 · Yahoo Finance 延迟行情",
       "previous_price": "535.68",
       "currency": "CNY"
     },
     {
       "name": "布伦特原油",
       "symbol": "BZ=F",
-      "price": "580.03",
+      "price": "575.99",
       "unit": "元/桶",
-      "change_pct": -4.04,
-      "note": "人民币换算 · 美元兑人民币 6.6609 · Yahoo Finance 延迟行情",
+      "change_pct": -4.71,
+      "note": "人民币换算 · 美元兑人民币 6.6635 · Yahoo Finance 延迟行情",
       "previous_price": "604.47",
       "currency": "CNY"
     },
     {
       "name": "天然气",
       "symbol": "NG=F",
-      "price": "18.42",
+      "price": "18.64",
       "unit": "元/百万英热单位",
-      "change_pct": -8.01,
-      "note": "人民币换算 · 美元兑人民币 6.6609 · Yahoo Finance 延迟行情",
+      "change_pct": -6.91,
+      "note": "人民币换算 · 美元兑人民币 6.6635 · Yahoo Finance 延迟行情",
       "previous_price": "20.03",
       "currency": "CNY"
     },
     {
       "name": "铜",
       "symbol": "HG=F",
-      "price": "79.66",
+      "price": "80.03",
       "unit": "元/千克",
-      "change_pct": -0.11,
-      "note": "人民币换算 · 美元兑人民币 6.6609 · Yahoo Finance 延迟行情",
+      "change_pct": 0.35,
+      "note": "人民币换算 · 美元兑人民币 6.6635 · Yahoo Finance 延迟行情",
       "previous_price": "79.75",
       "currency": "CNY"
     }
   ],
   "market_currency": "CNY",
-  "usd_cny": 6.6609
+  "usd_cny": 6.6635
 }
